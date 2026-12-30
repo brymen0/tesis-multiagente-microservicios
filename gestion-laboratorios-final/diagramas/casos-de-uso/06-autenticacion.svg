@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1142" height="366" viewBox="0 -30 1142 366">
+<title>Casos de uso, área Autenticacion</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="-30" width="1142" height="366" fill="#ffffff"/>
+<text x="12" y="-10" class="title">Casos de uso, área Autenticacion</text>
+<rect class="boundary" x="126" y="67" width="606.65" height="145" rx="8"/><text x="136" y="87" class="title">Sistema de Gestión de Laboratorios</text>
+<ellipse class="box" cx="233.5" cy="167" rx="91.5" ry="29"/><text x="233.5" y="163.0" text-anchor="middle">UC-001 Autenticar</text><text x="233.5" y="179.0" text-anchor="middle">usuario</text>
+<ellipse class="box" cx="616.15" cy="130" rx="100.49999999999999" ry="29"/><text x="616.1" y="126.0" text-anchor="middle">UC-022 Validar</text><text x="616.1" y="142.0" text-anchor="middle">docentes y técnicos</text>
+<circle cx="59" cy="147" r="7" class="box"/><line x1="59" y1="154" x2="59" y2="168" class="edge"/><line x1="48" y1="159" x2="70" y2="159" class="edge"/><line x1="59" y1="168" x2="50" y2="180" class="edge"/><line x1="59" y1="168" x2="68" y2="180" class="edge"/><text x="59.0" y="194.0" text-anchor="middle">Usuario</text>
+<rect class="box" x="913.6333333333333" y="192" width="196.79999999999998" height="48"/><text x="1012.0" y="210.0" text-anchor="middle" class="small">«actor»</text><text x="1012.0" y="226.0" text-anchor="middle" class="title">Directorio institucional</text>
+<rect class="box" x="913.6333333333333" y="116" width="203.99999999999997" height="48"/><text x="1015.6" y="134.0" text-anchor="middle" class="small">«actor»</text><text x="1015.6" y="150.0" text-anchor="middle" class="title">Sistema de Talento Humano</text>
+<rect class="ghost" x="913.6333333333333" y="24" width="203.99999999999997" height="64" rx="10"/><text x="1015.6" y="44.0" text-anchor="middle" class="small">UC-004 Registrar préstamo</text><text x="1015.6" y="60.0" text-anchor="middle" class="small">de equipo</text><text x="1015.6" y="76.0" text-anchor="middle" class="small">(área Préstamos)</text>
+<path d="M72.0,160.0 L142.0,167.0" class="edge"/>
+<path d="M913.6,216.0 L862.4,177.0 L324.9,168.5" class="edge"/>
+<path d="M913.6,140.0 L716.6,130.0" class="edge"/>
+<path d="M515.6,130.0 L375.3,130.0 L304.1,148.6" class="edge dashed" marker-end="url(#open)"/><rect class="elabelbg" x="375.25" y="112" width="92.39999999999999" height="15"/><text x="421.4" y="123.0" text-anchor="middle" class="elabel">«extend» (1)</text>
+<path d="M667.8,105.1 L770.0,56.0 L913.6,56.0" class="edge dashed" marker-end="url(#open)"/><rect class="elabelbg" x="769.9833333333333" y="38" width="92.39999999999999" height="15"/><text x="816.2" y="49.0" text-anchor="middle" class="elabel">«extend» (2)</text>
+<text x="12" y="290.0" class="small">Condiciones de «extend»:</text><text x="12" y="306.0" class="small">(1) UC-022 extiende UC-001: el usuario que se autentica es docente o técnico de laboratorio</text><text x="12" y="322.0" class="small">(2) UC-022 extiende UC-004: el solicitante del préstamo es docente</text>
+</svg>

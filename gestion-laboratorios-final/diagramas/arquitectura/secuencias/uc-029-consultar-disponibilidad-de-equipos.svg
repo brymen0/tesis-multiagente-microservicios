@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="881" height="336" viewBox="0 0 881 336">
+<title>UC-029 — Consultar disponibilidad de equipos</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="0" width="881" height="336" fill="#ffffff"/>
+<text x="14" y="22" class="title">UC-029 — Consultar disponibilidad de equipos</text>
+
+<rect class="frame" x="10" y="44" width="860.5999999999999" height="276"/>
+<path class="box" d="M10,44 L98.8,44 L98.8,58 L90.8,66 L10,66 Z"/><text x="18" y="59" class="title">sd UC-029</text>
+<line class="edge dashed" x1="95" y1="112" x2="95" y2="312"/>
+<rect class="box" x="40" y="68" width="110" height="44"/>
+<text x="95" y="94" text-anchor="middle">Gateway</text>
+<line class="edge dashed" x1="437.4" y1="112" x2="437.4" y2="312"/>
+<rect class="box" x="364.2" y="68" width="146.39999999999998" height="44"/>
+<text x="437.4" y="94" text-anchor="middle">InventarioService</text>
+<line class="edge dashed" x1="772.5999999999999" y1="112" x2="772.5999999999999" y2="312"/>
+<rect class="box" x="688.5999999999999" y="68" width="168" height="44"/>
+<text x="772.5999999999999" y="94" text-anchor="middle">MantenimientoService</text>
+<rect class="activation" x="767.5999999999999" y="208" width="10" height="38"/>
+<rect class="activation" x="432.4" y="154" width="10" height="130"/>
+<line class="edge" x1="95" y1="154" x2="432.4" y2="154" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="166" y="121" width="200.39999999999998" height="14"/><text x="266.2" y="132" text-anchor="middle" class="elabel">consultarDisponibilidadEquipo(</text><rect class="elabelbg" x="127.12" y="137" width="278.15999999999997" height="14"/><text x="266.2" y="148" text-anchor="middle" class="elabel">equipoId: String): DisponibilidadEquipoDto</text>
+<line class="edge" x1="442.4" y1="208" x2="767.5999999999999" y2="208" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="495.08000000000004" y="175" width="219.83999999999997" height="14"/><text x="605" y="186" text-anchor="middle" class="elabel">consultarMantenimientosPorEquipo(</text><rect class="elabelbg" x="469.15999999999997" y="191" width="271.68" height="14"/><text x="605" y="202" text-anchor="middle" class="elabel">equipoId: String): List&lt;MantenimientoDto&gt;</text>
+<line class="edge dashed" x1="767.5999999999999" y1="246" x2="442.4" y2="246" marker-end="url(#open)"/>
+<rect class="elabelbg" x="530.72" y="229" width="148.55999999999997" height="14"/><text x="605" y="240" text-anchor="middle" class="elabel">List&lt;MantenimientoDto&gt;</text>
+<line class="edge dashed" x1="432.4" y1="284" x2="95" y2="284" marker-end="url(#open)"/>
+<rect class="elabelbg" x="188.68" y="267" width="155.04" height="14"/><text x="266.2" y="278" text-anchor="middle" class="elabel">DisponibilidadEquipoDto</text>
+
+</svg>

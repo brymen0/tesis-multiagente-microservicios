@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="647" height="235" viewBox="0 -40 647 235">
+<title>Servicio ReservasService: casos de uso</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="-40" width="647" height="235" fill="#ffffff"/>
+<text x="12" y="-20" class="title">Servicio ReservasService: casos de uso</text>
+<rect class="service" x="8" y="-10" width="260" height="194" rx="8"/><text x="18" y="10" class="title">ReservasService</text>
+<ellipse class="box" cx="155.99999999999997" cy="139" rx="96" ry="29"/><text x="156.0" y="135.0" text-anchor="middle">UC-010 Reservar</text><text x="156.0" y="151.0" text-anchor="middle">equipos y espacios</text>
+<ellipse class="box" cx="138" cy="53" rx="113.99999999999999" ry="29"/><text x="138.0" y="49.0" text-anchor="middle">UC-011 Liberar reserva</text><text x="138.0" y="65.0" text-anchor="middle">no retirada</text>
+<rect class="ghost" x="418.8" y="107" width="203.99999999999997" height="64" rx="10"/><text x="520.8" y="127.0" text-anchor="middle" class="small">UC-029 Consultar</text><text x="520.8" y="143.0" text-anchor="middle" class="small">disponibilidad de equipos</text><text x="520.8" y="159.0" text-anchor="middle" class="small">(InventarioService)</text>
+<path d="M252.0,139.0 L300.0,139.0 L418.8,139.0" class="edge dashed" marker-end="url(#open)"/><rect class="elabelbg" x="300" y="142" width="70.8" height="15"/><text x="335.4" y="153.0" text-anchor="middle" class="elabel">«include»</text>
+
+</svg>

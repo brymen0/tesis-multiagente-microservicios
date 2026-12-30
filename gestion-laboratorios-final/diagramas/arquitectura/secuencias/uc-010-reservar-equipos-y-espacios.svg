@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="849" height="478" viewBox="0 0 849 478">
+<title>UC-010 — Reservar equipos y espacios</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="0" width="849" height="478" fill="#ffffff"/>
+<text x="14" y="22" class="title">UC-010 — Reservar equipos y espacios</text>
+
+<rect class="frame" x="10" y="44" width="828.2" height="418"/>
+<path class="box" d="M10,44 L98.8,44 L98.8,58 L90.8,66 L10,66 Z"/><text x="18" y="59" class="title">sd UC-010</text>
+<line class="edge dashed" x1="95" y1="112" x2="95" y2="454"/>
+<rect class="box" x="40" y="68" width="110" height="44"/>
+<text x="95" y="94" text-anchor="middle">Gateway</text>
+<line class="edge dashed" x1="408.59999999999997" y1="112" x2="408.59999999999997" y2="454"/>
+<rect class="box" x="342.59999999999997" y="68" width="132" height="44"/>
+<text x="408.59999999999997" y="94" text-anchor="middle">ReservasService</text>
+<line class="edge dashed" x1="751" y1="112" x2="751" y2="454"/>
+<rect class="box" x="677.8" y="68" width="146.39999999999998" height="44"/>
+<text x="751" y="94" text-anchor="middle">InventarioService</text>
+<rect class="frame" x="79" y="172" width="487.19999999999993" height="52"/>
+<path class="box" d="M79,172 L122.6,172 L122.6,184 L115.6,191 L79,191 Z"/><text x="86" y="186" class="title">opt</text>
+<rect class="frame" x="79" y="328" width="379.19999999999993" height="66"/>
+<path class="box" d="M79,328 L122.6,328 L122.6,340 L115.6,347 L79,347 Z"/><text x="86" y="342" class="title">alt</text>
+<line class="edge dashed" x1="79" y1="364" x2="458.19999999999993" y2="364"/>
+<rect class="activation" x="746" y="272" width="10" height="38"/>
+<rect class="activation" x="403.59999999999997" y="154" width="10" height="272"/>
+<line class="edge" x1="95" y1="154" x2="403.59999999999997" y2="154" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="171.04" y="121" width="161.51999999999998" height="14"/><text x="251.79999999999998" y="132" text-anchor="middle" class="elabel">reservarEquiposEspacios(</text><rect class="elabelbg" x="125.68" y="137" width="252.23999999999998" height="14"/><text x="251.79999999999998" y="148" text-anchor="middle" class="elabel">solicitud: ReservaRequest): ReservaDto</text>
+<line class="edge" x1="413.59999999999997" y1="272" x2="746" y2="272" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="479.59999999999997" y="239" width="200.39999999999998" height="14"/><text x="579.8" y="250" text-anchor="middle" class="elabel">consultarDisponibilidadEquipo(</text><rect class="elabelbg" x="440.71999999999997" y="255" width="278.15999999999997" height="14"/><text x="579.8" y="266" text-anchor="middle" class="elabel">equipoId: String): DisponibilidadEquipoDto</text>
+<line class="edge dashed" x1="746" y1="310" x2="413.59999999999997" y2="310" marker-end="url(#open)"/>
+<rect class="elabelbg" x="502.28" y="293" width="155.04" height="14"/><text x="579.8" y="304" text-anchor="middle" class="elabel">DisponibilidadEquipoDto</text>
+<line class="edge dashed" x1="403.59999999999997" y1="426" x2="95" y2="426" marker-end="url(#open)"/>
+<rect class="elabelbg" x="216.39999999999998" y="409" width="70.8" height="14"/><text x="251.79999999999998" y="420" text-anchor="middle" class="elabel">ReservaDto</text>
+<rect class="elabelbg" x="129.6" y="174" width="423.59999999999997" height="16"/><text x="132.6" y="186">[el solicitante es docente y reserva múltiples unidades de</text><rect class="elabelbg" x="129.6" y="190" width="308.4" height="16"/><text x="132.6" y="202">equipos para todo un grupo de estudiantes]</text><rect class="elabelbg" x="129.6" y="330" width="315.59999999999997" height="16"/><text x="132.6" y="342">[los equipos solicitados están disponibles]</text><rect class="elabelbg" x="86" y="366" width="207.59999999999997" height="16"/><text x="89" y="378">[no hay equipos disponibles]</text>
+</svg>

@@ -1,0 +1,49 @@
+GUION F3 - Entrevista al laboratorista (para grabar o sintetizar; NO es una fuente de entrada)
+Laboratorio de Electronica. 26-10-2026. Aprox. 14 min. Leer natural, con las muletillas.
+Lo que entra al sistema es el audio, no este guion.
+
+Entrevistador: Gracias por el tiempo. Cuénteme cómo manejan hoy los equipos del laboratorio.
+
+Laboratorista: Bueno, eh, todo en un Excel que armé yo hace años. Ahí tengo cada bien con su código, marca, modelo, serie, dónde está en el laboratorio. Pero no tiene foto y a veces no sé si el equipo está o no está.
+
+Laboratorista: Lo del activo fijo, o sea, el código de activo, ese lo copié de una lista que nos dio el financiero. Si pudieran subir todo ese Excel de una al sistema, sería lo mejor, porque a mano son como cuatrocientos equipos.
+
+Entrevistador: ¿Y cómo prestan un equipo ahora?
+
+Laboratorista: Viene el estudiante, me deja la cédula o el carné, anoto en un cuaderno qué se lleva y la hora, y cuando devuelve le reviso que esté completo y anoto. Lo ideal sería pegar un código QR a cada equipo y leerlo con el celular, y que sea rápido: escanear el equipo, escanear al estudiante y listo, en pocos pasos, porque en la hora pico hay fila.
+
+Laboratorista: Algunos equipos son para usar aquí nomás, como los osciloscopios, y los de llevar, los multímetros, las fuentes pequeñas, esos se pueden llevar a casa. Y a los de llevar yo les doy tres días, o sea, a los tres días tienen que haber devuelto.
+
+Laboratorista: Y a cada estudiante le presto un equipo a la vez. Uno solo. Si quiere otro, primero devuelve el que tiene.
+
+Entrevistador: ¿Cómo saben quién tiene qué en un momento dado?
+
+Laboratorista: Ahí está el problema, tengo que revisar el cuaderno página por página. Yo quisiera poder ver en la pantalla qué equipos están afuera y quién los tiene, hasta cuándo, sin buscar.
+
+Laboratorista: A veces armamos kits, por ejemplo de microcontroladores, que trae la placa, el cable, la protoboard. Se presta todo junto y ahí me confundo, porque a veces falta una pieza y no sé cuál era.
+
+Entrevistador: ¿Y cuando un equipo vuelve con problemas?
+
+Laboratorista: Lo anoto en el cuaderno, en una hoja aparte, qué se rompió y quién lo tenía. Y a veces los chicos me mandan una foto por WhatsApp de cómo se dañó, ahí la guardo, pero se pierde.
+
+Laboratorista: Si alguien devuelve dañado o con alguna pieza faltando, no le presto nada hasta que se arregle el asunto con el jefe. Eso lo hago yo a mi criterio.
+
+Entrevistador: ¿Reservan equipos?
+
+Laboratorista: Los profesores a veces me avisan por correo que quieren equipos para tal día. Yo los aparto. Pero si no vienen a retirar en como quince minutos, pues se los doy a otro, porque si no se pierde la hora.
+
+Entrevistador: ¿Qué más le gustaría que hiciera el sistema?
+
+Laboratorista: Que avise al estudiante: que cuando se acerque la fecha le llegue un correo recordándole que devuelva, un día antes. Ah, y que me avise a mí cuando alguien reserve. Ahorita me entero cuando abro el correo.
+
+Laboratorista: Y el mantenimiento, que es otro dolor de cabeza. A las fuentes hay que darles mantenimiento cada tantas horas de uso, no por fecha. Pero nadie cuenta las horas de uso. Sería buenísimo que el sistema las contara.
+
+Entrevistador: ¿Algo más que le moleste del laboratorio en general?
+
+Laboratorista: Uy, el aire acondicionado, no funciona, esto es un horno y los equipos se calientan. Y los proyectores que pedimos hace un año y nunca llegaron, ¿no?
+
+Entrevistador: Sí, lo anoto. ¿Quién más usa el cuaderno?
+
+Laboratorista: Solo yo y el técnico que me ayuda. El jefe del laboratorio mira el cuaderno de vez en cuando y a veces autoriza algún préstamo especial.
+
+Entrevistador: Perfecto, gracias.

@@ -1,0 +1,1441 @@
+{
+ "modularity": {
+  "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+  "date": "2026-11-24 14:26:52.589000",
+  "decompositions": {
+   "clustering": {
+    "run": 1,
+    "n_groups": 5,
+    "uml": {
+     "q": 0.2449,
+     "edges": 7,
+     "cross": 0
+    },
+    "flow": {
+     "q": -0.0823,
+     "edges": 28,
+     "cross": 24
+    },
+    "full": {
+     "q": 0.0478,
+     "edges": 35,
+     "cross": 24
+    },
+    "sizes": [
+     7,
+     7,
+     4,
+     4,
+     3
+    ],
+    "ned": 0.56,
+    "ned_range": [
+     5,
+     10
+    ],
+    "service_dependencies": {
+     "services": 5,
+     "dependencies": 12,
+     "cycles": 1,
+     "groups": [
+      [
+       "GRP-001",
+       "GRP-002",
+       "GRP-003",
+       "GRP-005"
+      ]
+     ],
+     "services_in_cycles": 4
+    },
+    "random": {
+     "n": 5000,
+     "seed": 7,
+     "sizes": [
+      7,
+      7,
+      3,
+      4,
+      4
+     ],
+     "uml": {
+      "observed": 0.2449,
+      "mean": -0.1226,
+      "sd": 0.1187,
+      "p95": 0.0816,
+      "max": 0.4184,
+      "p": 0.0026,
+      "z": 3.1
+     },
+     "flow": {
+      "observed": -0.0823,
+      "mean": -0.0699,
+      "sd": 0.0605,
+      "p95": 0.0344,
+      "max": 0.1614,
+      "p": 0.56409,
+      "z": -0.21
+     },
+     "full": {
+      "observed": 0.0478,
+      "mean": -0.0688,
+      "sd": 0.0527,
+      "p95": 0.0184,
+      "max": 0.129,
+      "p": 0.0156,
+      "z": 2.21
+     }
+    }
+   },
+   "areas": {
+    "run": 2,
+    "n_groups": 6,
+    "uml": {
+     "q": 0.102,
+     "edges": 7,
+     "cross": 4
+    },
+    "flow": {
+     "q": 0.0619,
+     "edges": 28,
+     "cross": 20
+    },
+    "full": {
+     "q": 0.0927,
+     "edges": 35,
+     "cross": 24
+    },
+    "sizes": [
+     6,
+     6,
+     5,
+     4,
+     2,
+     2
+    ],
+    "ned": 0.68,
+    "ned_range": [
+     5,
+     10
+    ],
+    "service_dependencies": {
+     "services": 6,
+     "dependencies": 11,
+     "cycles": 1,
+     "groups": [
+      [
+       "InventarioService",
+       "MantenimientoService",
+       "PrestamosService",
+       "ReservasService"
+      ]
+     ],
+     "services_in_cycles": 4
+    },
+    "random": {
+     "n": 5000,
+     "seed": 7,
+     "sizes": [
+      2,
+      4,
+      5,
+      6,
+      6,
+      2
+     ],
+     "uml": {
+      "observed": 0.102,
+      "mean": -0.1292,
+      "sd": 0.1099,
+      "p95": 0.0714,
+      "max": 0.3163,
+      "p": 0.03339,
+      "z": 2.1
+     },
+     "flow": {
+      "observed": 0.0619,
+      "mean": -0.0685,
+      "sd": 0.0573,
+      "p95": 0.0281,
+      "max": 0.1945,
+      "p": 0.0152,
+      "z": 2.27
+     },
+     "full": {
+      "observed": 0.0927,
+      "mean": -0.0688,
+      "sd": 0.0494,
+      "p95": 0.0151,
+      "max": 0.1233,
+      "p": 0.001,
+      "z": 3.27
+     }
+    }
+   }
+  },
+  "dependency_cycles": {
+   "services": 6,
+   "dependencies": 10,
+   "cycles": 1,
+   "groups": [
+    [
+     "InventarioService",
+     "MantenimientoService"
+    ]
+   ],
+   "services_in_cycles": 2
+  },
+  "id": "23ed43be-617a-4908-9141-92024c6b472c",
+  "measurements": {
+   "modularity": 0.102,
+   "modularity_full": 0.0927,
+   "silhouette": 0.0425,
+   "lcom": 0.8,
+   "wsic": 7,
+   "cbm": 1,
+   "cycles": 1,
+   "sdbi": null
+  },
+  "notes": [
+   "Operaciones canónicas expuestas deduplicadas por operation_id; inbound externos incluidos; internas/outbound excluidas de WSIC/LCOM. No comparable sin declarar esta versión.",
+   "D-028: modularity_full usa procedencia funcional consumer_uc→related_uc para comparar particiones de casos; no mide la topología consumidor→dueño de contratos."
+  ],
+  "services": [
+   {
+    "service_name": "AutenticacionService",
+    "wsic": 3,
+    "lcom": 0.6667,
+    "cbm": 0,
+    "sdbi": null
+   },
+   {
+    "service_name": "InventarioService",
+    "wsic": 6,
+    "lcom": 0.75,
+    "cbm": 0.3333,
+    "sdbi": null
+   },
+   {
+    "service_name": "MantenimientoService",
+    "wsic": 7,
+    "lcom": 0.75,
+    "cbm": 0.3333,
+    "sdbi": null
+   },
+   {
+    "service_name": "PrestamosService",
+    "wsic": 6,
+    "lcom": 0.8,
+    "cbm": 0.8,
+    "sdbi": null
+   },
+   {
+    "service_name": "ReportesService",
+    "wsic": 6,
+    "lcom": 0.7917,
+    "cbm": 1,
+    "sdbi": null
+   },
+   {
+    "service_name": "ReservasService",
+    "wsic": 3,
+    "lcom": 0.3333,
+    "cbm": 0.3333,
+    "sdbi": null
+   }
+  ]
+ },
+ "clustering": [
+  {
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "run": 1,
+   "alternatives": [
+    {
+     "k": 9,
+     "silhouette": 0.1398
+    },
+    {
+     "k": 10,
+     "silhouette": 0.1363
+    },
+    {
+     "k": 8,
+     "silhouette": 0.1292
+    }
+   ],
+   "area_source": "model",
+   "candidates": [
+    {
+     "k": 2,
+     "silhouette": 0.0847,
+     "modularity": 0.0,
+     "max_group": 18
+    },
+    {
+     "k": 3,
+     "silhouette": 0.0864,
+     "modularity": 0.2449,
+     "max_group": 11
+    },
+    {
+     "k": 4,
+     "silhouette": 0.0985,
+     "modularity": 0.2449,
+     "max_group": 8
+    },
+    {
+     "k": 5,
+     "silhouette": 0.105,
+     "modularity": 0.2449,
+     "max_group": 7
+    },
+    {
+     "k": 6,
+     "silhouette": 0.1162,
+     "modularity": 0.2449,
+     "max_group": 7
+    },
+    {
+     "k": 7,
+     "silhouette": 0.1248,
+     "modularity": 0.2449,
+     "max_group": 7
+    },
+    {
+     "k": 8,
+     "silhouette": 0.1292,
+     "modularity": 0.3776,
+     "max_group": 5
+    },
+    {
+     "k": 9,
+     "silhouette": 0.1398,
+     "modularity": 0.3776,
+     "max_group": 5
+    },
+    {
+     "k": 10,
+     "silhouette": 0.1363,
+     "modularity": 0.4184,
+     "max_group": 4
+    }
+   ],
+   "date": "2026-11-24 13:52:15.535000",
+   "gap_k": 2,
+   "granularity_k": 4,
+   "groups": [
+    {
+     "group_id": "GRP-001",
+     "area": null,
+     "use_case_ids": [
+      "UC-003",
+      "UC-015",
+      "UC-016",
+      "UC-017",
+      "UC-018",
+      "UC-023",
+      "UC-024"
+     ],
+     "object_ids": [
+      "C-UC-003-c",
+      "C-UC-003-d",
+      "C-UC-003-i",
+      "C-UC-015-c",
+      "C-UC-015-i",
+      "C-UC-016-c",
+      "C-UC-016-i",
+      "C-UC-017-c",
+      "C-UC-017-i",
+      "C-UC-018-c",
+      "C-UC-018-d",
+      "C-UC-018-i",
+      "C-UC-023-c",
+      "C-UC-023-i",
+      "C-UC-024-c",
+      "C-UC-024-i"
+     ],
+     "areas_breakdown": {
+      "Reportes": 4,
+      "Inventario": 3
+     },
+     "service_name": null
+    },
+    {
+     "group_id": "GRP-002",
+     "area": null,
+     "use_case_ids": [
+      "UC-001",
+      "UC-004",
+      "UC-005",
+      "UC-006",
+      "UC-010",
+      "UC-022",
+      "UC-029"
+     ],
+     "object_ids": [
+      "C-UC-001-c",
+      "C-UC-001-d",
+      "C-UC-001-i",
+      "C-UC-004-c",
+      "C-UC-004-i",
+      "C-UC-005-c",
+      "C-UC-005-d",
+      "C-UC-005-i",
+      "C-UC-006-c",
+      "C-UC-006-d",
+      "C-UC-006-i",
+      "C-UC-010-c",
+      "C-UC-010-d",
+      "C-UC-010-i",
+      "C-UC-022-c",
+      "C-UC-022-d",
+      "C-UC-022-i",
+      "C-UC-029-c",
+      "C-UC-029-i"
+     ],
+     "areas_breakdown": {
+      "Préstamos": 3,
+      "Autenticacion": 2,
+      "Inventario": 1,
+      "Reservas": 1
+     },
+     "service_name": null
+    },
+    {
+     "group_id": "GRP-003",
+     "area": null,
+     "use_case_ids": [
+      "UC-014",
+      "UC-027",
+      "UC-028"
+     ],
+     "object_ids": [
+      "C-UC-014-c",
+      "C-UC-014-d",
+      "C-UC-014-i",
+      "C-UC-027-c",
+      "C-UC-027-i",
+      "C-UC-028-c",
+      "C-UC-028-i"
+     ],
+     "areas_breakdown": {
+      "Mantenimiento": 3
+     },
+     "service_name": null
+    },
+    {
+     "group_id": "GRP-004",
+     "area": null,
+     "use_case_ids": [
+      "UC-008",
+      "UC-019",
+      "UC-020",
+      "UC-026"
+     ],
+     "object_ids": [
+      "C-UC-004-d",
+      "C-UC-008-c",
+      "C-UC-008-i",
+      "C-UC-019-c",
+      "C-UC-019-i",
+      "C-UC-020-c",
+      "C-UC-020-i",
+      "C-UC-025-d",
+      "C-UC-026-c",
+      "C-UC-026-i"
+     ],
+     "areas_breakdown": {
+      "Reportes": 2,
+      "Mantenimiento": 1,
+      "Préstamos": 1
+     },
+     "service_name": null
+    },
+    {
+     "group_id": "GRP-005",
+     "area": null,
+     "use_case_ids": [
+      "UC-007",
+      "UC-009",
+      "UC-011",
+      "UC-025"
+     ],
+     "object_ids": [
+      "C-UC-007-c",
+      "C-UC-007-i",
+      "C-UC-009-c",
+      "C-UC-009-i",
+      "C-UC-011-c",
+      "C-UC-011-i",
+      "C-UC-025-c",
+      "C-UC-025-i"
+     ],
+     "areas_breakdown": {
+      "Préstamos": 2,
+      "Mantenimiento": 1,
+      "Reservas": 1
+     },
+     "service_name": null
+    }
+   ],
+   "human_decision_ref": null,
+   "id": "CLUST-963b1c1e-ae8d-437b-beb9-60c96f136f02-1",
+   "k_range": {
+    "min_size": 5.0,
+    "max_size": 10.0,
+    "lo": 3,
+    "hi": 5,
+    "max_group_rule": true
+   },
+   "metrics": {
+    "silhouette": 0.105,
+    "modularity": 0.2449,
+    "cross_relations": 0,
+    "n_groups": 5,
+    "sizes": [
+     7,
+     7,
+     4,
+     4,
+     3
+    ],
+    "agreement_with_areas": {
+     "ari": 0.2047,
+     "nmi": 0.5051
+    }
+   },
+   "model": "intfloat/multilingual-e5-small",
+   "model_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+   "module": "architecture",
+   "moves": null,
+   "notes": [
+    "Pesos efectivos (texto/estructura/datos) tras normalizar: 0.61/0.21/0.18.",
+    "Texto de embeddings 'nd': 15 a 47 palabras por caso."
+   ],
+   "params": {
+    "k_min": 2,
+    "k_max": 10,
+    "text": "nd",
+    "weights": {
+     "embedding": 0.7,
+     "structural": 0.2,
+     "data": 0.1
+    }
+   },
+   "phase": "3",
+   "proposed_k": 5,
+   "seed": 42,
+   "selected_k": 5,
+   "strategy": "clustering",
+   "target_size": 7.0
+  },
+  {
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "run": 2,
+   "alternatives": [],
+   "area_source": "model",
+   "candidates": [],
+   "date": "2026-11-24 13:52:28.363000",
+   "gap_k": null,
+   "granularity_k": null,
+   "groups": [
+    {
+     "group_id": "GRP-001",
+     "area": "Autenticacion",
+     "use_case_ids": [
+      "UC-001",
+      "UC-022"
+     ],
+     "object_ids": [
+      "C-UC-001-c",
+      "C-UC-001-d",
+      "C-UC-001-i",
+      "C-UC-022-c",
+      "C-UC-022-d",
+      "C-UC-022-i"
+     ],
+     "areas_breakdown": {
+      "Autenticacion": 2
+     },
+     "service_name": "AutenticacionService"
+    },
+    {
+     "group_id": "GRP-002",
+     "area": "Inventario",
+     "use_case_ids": [
+      "UC-003",
+      "UC-023",
+      "UC-024",
+      "UC-029"
+     ],
+     "object_ids": [
+      "C-UC-003-c",
+      "C-UC-003-d",
+      "C-UC-003-i",
+      "C-UC-023-c",
+      "C-UC-023-i",
+      "C-UC-024-c",
+      "C-UC-024-i",
+      "C-UC-029-c",
+      "C-UC-029-i"
+     ],
+     "areas_breakdown": {
+      "Inventario": 4
+     },
+     "service_name": "InventarioService"
+    },
+    {
+     "group_id": "GRP-003",
+     "area": "Mantenimiento",
+     "use_case_ids": [
+      "UC-014",
+      "UC-025",
+      "UC-026",
+      "UC-027",
+      "UC-028"
+     ],
+     "object_ids": [
+      "C-UC-014-c",
+      "C-UC-014-d",
+      "C-UC-014-i",
+      "C-UC-025-c",
+      "C-UC-025-d",
+      "C-UC-025-i",
+      "C-UC-026-c",
+      "C-UC-026-i",
+      "C-UC-027-c",
+      "C-UC-027-i",
+      "C-UC-028-c",
+      "C-UC-028-i"
+     ],
+     "areas_breakdown": {
+      "Mantenimiento": 5
+     },
+     "service_name": "MantenimientoService"
+    },
+    {
+     "group_id": "GRP-004",
+     "area": "Préstamos",
+     "use_case_ids": [
+      "UC-004",
+      "UC-005",
+      "UC-006",
+      "UC-007",
+      "UC-008",
+      "UC-009"
+     ],
+     "object_ids": [
+      "C-UC-004-c",
+      "C-UC-004-d",
+      "C-UC-004-i",
+      "C-UC-005-c",
+      "C-UC-005-d",
+      "C-UC-005-i",
+      "C-UC-006-c",
+      "C-UC-006-d",
+      "C-UC-006-i",
+      "C-UC-007-c",
+      "C-UC-007-i",
+      "C-UC-008-c",
+      "C-UC-008-i",
+      "C-UC-009-c",
+      "C-UC-009-i"
+     ],
+     "areas_breakdown": {
+      "Préstamos": 6
+     },
+     "service_name": "PrestamosService"
+    },
+    {
+     "group_id": "GRP-005",
+     "area": "Reportes",
+     "use_case_ids": [
+      "UC-015",
+      "UC-016",
+      "UC-017",
+      "UC-018",
+      "UC-019",
+      "UC-020"
+     ],
+     "object_ids": [
+      "C-UC-015-c",
+      "C-UC-015-i",
+      "C-UC-016-c",
+      "C-UC-016-i",
+      "C-UC-017-c",
+      "C-UC-017-i",
+      "C-UC-018-c",
+      "C-UC-018-d",
+      "C-UC-018-i",
+      "C-UC-019-c",
+      "C-UC-019-i",
+      "C-UC-020-c",
+      "C-UC-020-i"
+     ],
+     "areas_breakdown": {
+      "Reportes": 6
+     },
+     "service_name": "ReportesService"
+    },
+    {
+     "group_id": "GRP-006",
+     "area": "Reservas",
+     "use_case_ids": [
+      "UC-010",
+      "UC-011"
+     ],
+     "object_ids": [
+      "C-UC-010-c",
+      "C-UC-010-d",
+      "C-UC-010-i",
+      "C-UC-011-c",
+      "C-UC-011-i"
+     ],
+     "areas_breakdown": {
+      "Reservas": 2
+     },
+     "service_name": "ReservasService"
+    }
+   ],
+   "human_decision_ref": null,
+   "id": "CLUST-963b1c1e-ae8d-437b-beb9-60c96f136f02-2",
+   "k_range": null,
+   "metrics": {
+    "silhouette": 0.0425,
+    "modularity": 0.102,
+    "cross_relations": 4,
+    "n_groups": 6,
+    "sizes": [
+     6,
+     6,
+     5,
+     4,
+     2,
+     2
+    ],
+    "agreement_with_areas": null
+   },
+   "model": "intfloat/multilingual-e5-small",
+   "model_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+   "module": "architecture",
+   "moves": null,
+   "notes": [
+    "Pesos efectivos (texto/estructura/datos) tras normalizar: 0.61/0.21/0.18.",
+    "Texto de embeddings 'nd': 15 a 47 palabras por caso."
+   ],
+   "params": {
+    "k_min": 2,
+    "k_max": 10,
+    "text": "nd",
+    "weights": {
+     "embedding": 0.7,
+     "structural": 0.2,
+     "data": 0.1
+    }
+   },
+   "phase": "3",
+   "proposed_k": 6,
+   "seed": 42,
+   "selected_k": 6,
+   "strategy": "areas",
+   "target_size": 7.0
+  }
+ ],
+ "boundary_plan": {
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "services": [
+   {
+    "group_id": "GRP-001",
+    "service_name": "AutenticacionService",
+    "alias": "S_4752502d303031",
+    "use_case_ids": [
+     "UC-001",
+     "UC-022"
+    ]
+   },
+   {
+    "group_id": "GRP-002",
+    "service_name": "InventarioService",
+    "alias": "S_4752502d303032",
+    "use_case_ids": [
+     "UC-003",
+     "UC-023",
+     "UC-024",
+     "UC-029"
+    ]
+   },
+   {
+    "group_id": "GRP-003",
+    "service_name": "MantenimientoService",
+    "alias": "S_4752502d303033",
+    "use_case_ids": [
+     "UC-014",
+     "UC-025",
+     "UC-026",
+     "UC-027",
+     "UC-028"
+    ]
+   },
+   {
+    "group_id": "GRP-004",
+    "service_name": "PrestamosService",
+    "alias": "S_4752502d303034",
+    "use_case_ids": [
+     "UC-004",
+     "UC-005",
+     "UC-006",
+     "UC-007",
+     "UC-008",
+     "UC-009"
+    ]
+   },
+   {
+    "group_id": "GRP-005",
+    "service_name": "ReportesService",
+    "alias": "S_4752502d303035",
+    "use_case_ids": [
+     "UC-015",
+     "UC-016",
+     "UC-017",
+     "UC-018",
+     "UC-019",
+     "UC-020"
+    ]
+   },
+   {
+    "group_id": "GRP-006",
+    "service_name": "ReservasService",
+    "alias": "S_4752502d303036",
+    "use_case_ids": [
+     "UC-010",
+     "UC-011"
+    ]
+   }
+  ],
+  "external_systems": [
+   {
+    "external_system_id": "EXT:directorio%20institucional",
+    "name": "Directorio institucional",
+    "alias": "E_4558543a6469726563746f72696f253230696e737469747563696f6e616c"
+   },
+   {
+    "external_system_id": "EXT:sistema%20academico",
+    "name": "Sistema académico",
+    "alias": "E_4558543a73697374656d6125323061636164656d69636f"
+   },
+   {
+    "external_system_id": "EXT:sistema%20de%20activos%20fijos",
+    "name": "Sistema de activos fijos",
+    "alias": "E_4558543a73697374656d61253230646525323061637469766f7325323066696a6f73"
+   },
+   {
+    "external_system_id": "EXT:sistema%20de%20talento%20humano",
+    "name": "Sistema de Talento Humano",
+    "alias": "E_4558543a73697374656d61253230646525323074616c656e746f25323068756d616e6f"
+   }
+  ],
+  "links": [
+   {
+    "port_id": "PORT:GRP-001/EXT%3Adirectorio%2520institucional:outbound",
+    "alias": "P_504f52543a4752502d3030312f4558542533416469726563746f72696f2532353230696e737469747563696f6e616c3a6f7574626f756e64",
+    "group_id": "GRP-001",
+    "external_system_id": "EXT:directorio%20institucional",
+    "direction": "outbound",
+    "interaction_ids": [
+     "UC-001/EXT-001"
+    ]
+   },
+   {
+    "port_id": "PORT:GRP-001/EXT%3Asistema%2520de%2520talento%2520humano:outbound",
+    "alias": "P_504f52543a4752502d3030312f45585425334173697374656d6125323532306465253235323074616c656e746f253235323068756d616e6f3a6f7574626f756e64",
+    "group_id": "GRP-001",
+    "external_system_id": "EXT:sistema%20de%20talento%20humano",
+    "direction": "outbound",
+    "interaction_ids": [
+     "UC-022/EXT-001"
+    ]
+   },
+   {
+    "port_id": "PORT:GRP-002/EXT%3Asistema%2520de%2520activos%2520fijos:outbound",
+    "alias": "P_504f52543a4752502d3030322f45585425334173697374656d6125323532306465253235323061637469766f73253235323066696a6f733a6f7574626f756e64",
+    "group_id": "GRP-002",
+    "external_system_id": "EXT:sistema%20de%20activos%20fijos",
+    "direction": "outbound",
+    "interaction_ids": [
+     "UC-023/EXT-001",
+     "UC-024/EXT-001"
+    ]
+   },
+   {
+    "port_id": "PORT:GRP-004/EXT%3Asistema%2520academico:outbound",
+    "alias": "P_504f52543a4752502d3030342f45585425334173697374656d61253235323061636164656d69636f3a6f7574626f756e64",
+    "group_id": "GRP-004",
+    "external_system_id": "EXT:sistema%20academico",
+    "direction": "outbound",
+    "interaction_ids": [
+     "UC-004/EXT-001"
+    ]
+   }
+  ],
+  "activations": [
+   {
+    "trigger_id": "UC-009/TR-001",
+    "use_case_id": "UC-009",
+    "group_id": "GRP-004",
+    "kind": "temporal",
+    "actor_id": "ACT-012",
+    "req_id": "REQ-C-048",
+    "description": "El temporizador dispara el envío del recordatorio 24 horas antes de la fecha de vencimiento.",
+    "name": "Temporizador",
+    "alias": "T_55432d3030392f54522d303031"
+   },
+   {
+    "trigger_id": "UC-011/TR-001",
+    "use_case_id": "UC-011",
+    "group_id": "GRP-006",
+    "kind": "temporal",
+    "actor_id": "ACT-012",
+    "req_id": "REQ-C-043",
+    "description": "El temporizador dispara la verificación 30 minutos después de la hora reservada.",
+    "name": "Temporizador",
+    "alias": "T_55432d3031312f54522d303031"
+   },
+   {
+    "trigger_id": "UC-014/TR-001",
+    "use_case_id": "UC-014",
+    "group_id": "GRP-003",
+    "kind": "temporal",
+    "actor_id": "ACT-012",
+    "req_id": "REQ-C-027",
+    "description": "El temporizador dispara la verificación de avisos de mantenimiento preventivo.",
+    "name": "Temporizador",
+    "alias": "T_55432d3031342f54522d303031"
+   }
+  ],
+  "triggers": [
+   {
+    "trigger_id": "UC-001/TR-001",
+    "use_case_id": "UC-001",
+    "group_id": "GRP-001",
+    "kind": "human",
+    "actor_id": "ACT-007",
+    "req_id": "REQ-C-041",
+    "description": "El usuario inicia sesión con su cuenta institucional."
+   },
+   {
+    "trigger_id": "UC-003/TR-001",
+    "use_case_id": "UC-003",
+    "group_id": "GRP-002",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-065",
+    "description": "El técnico de laboratorio inicia la generación de etiquetas QR."
+   },
+   {
+    "trigger_id": "UC-004/TR-001",
+    "use_case_id": "UC-004",
+    "group_id": "GRP-004",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-061",
+    "description": "El técnico de laboratorio inicia el registro del préstamo de un equipo."
+   },
+   {
+    "trigger_id": "UC-005/TR-001",
+    "use_case_id": "UC-005",
+    "group_id": "GRP-004",
+    "kind": "human",
+    "actor_id": "ACT-001",
+    "req_id": "REQ-C-062",
+    "description": "El estudiante se identifica con su propia cuenta para retirar el equipo reservado."
+   },
+   {
+    "trigger_id": "UC-006/TR-001",
+    "use_case_id": "UC-006",
+    "group_id": "GRP-004",
+    "kind": "human",
+    "actor_id": "ACT-002",
+    "req_id": "REQ-C-045",
+    "description": "El docente o el jefe de laboratorio aprueba desde el celular (aplicación web) la solicitud de préstamo del equipo restringido."
+   },
+   {
+    "trigger_id": "UC-007/TR-001",
+    "use_case_id": "UC-007",
+    "group_id": "GRP-004",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-063",
+    "description": "El técnico de laboratorio inicia el registro de la devolución de un equipo."
+   },
+   {
+    "trigger_id": "UC-008/TR-001",
+    "use_case_id": "UC-008",
+    "group_id": "GRP-004",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-047",
+    "description": "El técnico de laboratorio solicita la consulta de pendientes de devolución."
+   },
+   {
+    "trigger_id": "UC-009/TR-001",
+    "use_case_id": "UC-009",
+    "group_id": "GRP-004",
+    "kind": "temporal",
+    "actor_id": "ACT-012",
+    "req_id": "REQ-C-048",
+    "description": "El temporizador dispara el envío del recordatorio 24 horas antes de la fecha de vencimiento."
+   },
+   {
+    "trigger_id": "UC-010/TR-001",
+    "use_case_id": "UC-010",
+    "group_id": "GRP-006",
+    "kind": "human",
+    "actor_id": "ACT-002",
+    "req_id": "REQ-C-042",
+    "description": "El docente o el estudiante solicita reservar equipos y espacios con fecha y hora de uso previstas."
+   },
+   {
+    "trigger_id": "UC-011/TR-001",
+    "use_case_id": "UC-011",
+    "group_id": "GRP-006",
+    "kind": "temporal",
+    "actor_id": "ACT-012",
+    "req_id": "REQ-C-043",
+    "description": "El temporizador dispara la verificación 30 minutos después de la hora reservada."
+   },
+   {
+    "trigger_id": "UC-014/TR-001",
+    "use_case_id": "UC-014",
+    "group_id": "GRP-003",
+    "kind": "temporal",
+    "actor_id": "ACT-012",
+    "req_id": "REQ-C-027",
+    "description": "El temporizador dispara la verificación de avisos de mantenimiento preventivo."
+   },
+   {
+    "trigger_id": "UC-015/TR-001",
+    "use_case_id": "UC-015",
+    "group_id": "GRP-005",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-030",
+    "description": "El técnico de laboratorio solicita el reporte del historial de un equipo."
+   },
+   {
+    "trigger_id": "UC-016/TR-001",
+    "use_case_id": "UC-016",
+    "group_id": "GRP-005",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-031",
+    "description": "El técnico de laboratorio solicita el reporte del nivel de uso de los equipos en un periodo."
+   },
+   {
+    "trigger_id": "UC-017/TR-001",
+    "use_case_id": "UC-017",
+    "group_id": "GRP-005",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-032",
+    "description": "El técnico de laboratorio solicita el reporte de equipos con mantenimiento vencido."
+   },
+   {
+    "trigger_id": "UC-018/TR-001",
+    "use_case_id": "UC-018",
+    "group_id": "GRP-005",
+    "kind": "human",
+    "actor_id": "ACT-004",
+    "req_id": "REQ-C-033",
+    "description": "El jefe de laboratorio solicita el reporte de indicadores de uso."
+   },
+   {
+    "trigger_id": "UC-019/TR-001",
+    "use_case_id": "UC-019",
+    "group_id": "GRP-005",
+    "kind": "human",
+    "actor_id": "ACT-004",
+    "req_id": "REQ-C-039",
+    "description": "El jefe de laboratorio solicita consultar los préstamos del laboratorio."
+   },
+   {
+    "trigger_id": "UC-020/TR-001",
+    "use_case_id": "UC-020",
+    "group_id": "GRP-005",
+    "kind": "human",
+    "actor_id": "ACT-005",
+    "req_id": "REQ-C-080",
+    "description": "La autoridad de facultad solicita el consolidado de la facultad."
+   },
+   {
+    "trigger_id": "UC-023/TR-001",
+    "use_case_id": "UC-023",
+    "group_id": "GRP-002",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-008",
+    "description": "El técnico de laboratorio inicia el registro de un equipo en el inventario."
+   },
+   {
+    "trigger_id": "UC-024/TR-001",
+    "use_case_id": "UC-024",
+    "group_id": "GRP-002",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-009",
+    "description": "El técnico de laboratorio inicia la carga masiva del inventario desde un archivo Excel."
+   },
+   {
+    "trigger_id": "UC-025/TR-001",
+    "use_case_id": "UC-025",
+    "group_id": "GRP-003",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-022",
+    "description": "El técnico de laboratorio inicia el registro de un daño de equipo."
+   },
+   {
+    "trigger_id": "UC-026/TR-001",
+    "use_case_id": "UC-026",
+    "group_id": "GRP-003",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-020",
+    "description": "El técnico de laboratorio inicia el cierre del caso de daño."
+   },
+   {
+    "trigger_id": "UC-027/TR-001",
+    "use_case_id": "UC-027",
+    "group_id": "GRP-003",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-078",
+    "description": "El técnico de laboratorio inicia la programación del mantenimiento preventivo de un equipo."
+   },
+   {
+    "trigger_id": "UC-028/TR-001",
+    "use_case_id": "UC-028",
+    "group_id": "GRP-003",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-028",
+    "description": "El técnico de laboratorio inicia el registro de un mantenimiento realizado."
+   },
+   {
+    "trigger_id": "UC-029/TR-001",
+    "use_case_id": "UC-029",
+    "group_id": "GRP-002",
+    "kind": "human",
+    "actor_id": "ACT-003",
+    "req_id": "REQ-C-046",
+    "description": "El usuario solicita conocer la disponibilidad de un equipo."
+   }
+  ],
+  "interactions": [
+   {
+    "interaction_id": "UC-001/EXT-001",
+    "use_case_id": "UC-001",
+    "group_id": "GRP-001",
+    "external_system_id": "EXT:directorio%20institucional",
+    "port_id": "PORT:GRP-001/EXT%3Adirectorio%2520institucional:outbound",
+    "direction": "outbound",
+    "flow": "main",
+    "step": 2,
+    "req_id": "REQ-C-055",
+    "text": "El sistema valida la cuenta contra el directorio institucional."
+   },
+   {
+    "interaction_id": "UC-004/EXT-001",
+    "use_case_id": "UC-004",
+    "group_id": "GRP-004",
+    "external_system_id": "EXT:sistema%20academico",
+    "port_id": "PORT:GRP-004/EXT%3Asistema%2520academico:outbound",
+    "direction": "outbound",
+    "flow": "main",
+    "step": 5,
+    "req_id": "REQ-C-056",
+    "text": "El sistema valida con el sistema académico la matrícula, carrera y asignaturas del estudiante."
+   },
+   {
+    "interaction_id": "UC-022/EXT-001",
+    "use_case_id": "UC-022",
+    "group_id": "GRP-001",
+    "external_system_id": "EXT:sistema%20de%20talento%20humano",
+    "port_id": "PORT:GRP-001/EXT%3Asistema%2520de%2520talento%2520humano:outbound",
+    "direction": "outbound",
+    "flow": "main",
+    "step": 1,
+    "req_id": "REQ-C-057",
+    "text": "El sistema solicita al sistema de Talento Humano validar el contrato o vínculo vigente del docente o técnico."
+   },
+   {
+    "interaction_id": "UC-023/EXT-001",
+    "use_case_id": "UC-023",
+    "group_id": "GRP-002",
+    "external_system_id": "EXT:sistema%20de%20activos%20fijos",
+    "port_id": "PORT:GRP-002/EXT%3Asistema%2520de%2520activos%2520fijos:outbound",
+    "direction": "outbound",
+    "flow": "main",
+    "step": 3,
+    "req_id": "REQ-C-010",
+    "text": "El sistema obtiene del sistema de activos fijos el código de activo del equipo."
+   },
+   {
+    "interaction_id": "UC-024/EXT-001",
+    "use_case_id": "UC-024",
+    "group_id": "GRP-002",
+    "external_system_id": "EXT:sistema%20de%20activos%20fijos",
+    "port_id": "PORT:GRP-002/EXT%3Asistema%2520de%2520activos%2520fijos:outbound",
+    "direction": "outbound",
+    "flow": "main",
+    "step": 3,
+    "req_id": "REQ-C-010",
+    "text": "El sistema obtiene del sistema de activos fijos el código de activo de cada equipo."
+   }
+  ]
+ },
+ "contracts": [
+  {
+   "consumer": "PrestamosService",
+   "provider": "MantenimientoService",
+   "use_cases": [
+    "UC-025"
+   ]
+  },
+  {
+   "consumer": "PrestamosService",
+   "provider": "AutenticacionService",
+   "use_cases": [
+    "UC-022"
+   ]
+  },
+  {
+   "consumer": "PrestamosService",
+   "provider": "InventarioService",
+   "use_cases": [
+    "UC-029"
+   ]
+  },
+  {
+   "consumer": "ReservasService",
+   "provider": "InventarioService",
+   "use_cases": [
+    "UC-029"
+   ]
+  },
+  {
+   "consumer": "PrestamosService",
+   "provider": "ReservasService",
+   "use_cases": []
+  },
+  {
+   "consumer": "MantenimientoService",
+   "provider": "InventarioService",
+   "use_cases": []
+  },
+  {
+   "consumer": "ReportesService",
+   "provider": "PrestamosService",
+   "use_cases": []
+  },
+  {
+   "consumer": "ReportesService",
+   "provider": "MantenimientoService",
+   "use_cases": []
+  },
+  {
+   "consumer": "ReportesService",
+   "provider": "ReservasService",
+   "use_cases": []
+  },
+  {
+   "consumer": "InventarioService",
+   "provider": "MantenimientoService",
+   "use_cases": []
+  },
+  {
+   "consumer": "Gateway",
+   "provider": "AutenticacionService",
+   "use_cases": [
+    "UC-001"
+   ]
+  },
+  {
+   "consumer": "Gateway",
+   "provider": "InventarioService",
+   "use_cases": [
+    "UC-003",
+    "UC-023",
+    "UC-024",
+    "UC-029"
+   ]
+  },
+  {
+   "consumer": "Gateway",
+   "provider": "MantenimientoService",
+   "use_cases": [
+    "UC-025",
+    "UC-026",
+    "UC-027",
+    "UC-028"
+   ]
+  },
+  {
+   "consumer": "Gateway",
+   "provider": "PrestamosService",
+   "use_cases": [
+    "UC-004",
+    "UC-005",
+    "UC-006",
+    "UC-007",
+    "UC-008"
+   ]
+  },
+  {
+   "consumer": "Gateway",
+   "provider": "ReportesService",
+   "use_cases": [
+    "UC-015",
+    "UC-016",
+    "UC-017",
+    "UC-018",
+    "UC-019",
+    "UC-020"
+   ]
+  },
+  {
+   "consumer": "Gateway",
+   "provider": "ReservasService",
+   "use_cases": [
+    "UC-010"
+   ]
+  }
+ ],
+ "use_cases": [
+  {
+   "id": "UC-001",
+   "nombre": "Autenticar usuario",
+   "area": "Autenticacion"
+  },
+  {
+   "id": "UC-003",
+   "nombre": "Generar e imprimir etiquetas QR",
+   "area": "Inventario"
+  },
+  {
+   "id": "UC-004",
+   "nombre": "Registrar préstamo de equipo",
+   "area": "Préstamos"
+  },
+  {
+   "id": "UC-005",
+   "nombre": "Retirar equipo reservado",
+   "area": "Préstamos"
+  },
+  {
+   "id": "UC-006",
+   "nombre": "Autorizar préstamo de equipo restringido",
+   "area": "Préstamos"
+  },
+  {
+   "id": "UC-007",
+   "nombre": "Registrar devolución de equipo",
+   "area": "Préstamos"
+  },
+  {
+   "id": "UC-008",
+   "nombre": "Consultar pendientes de devolución",
+   "area": "Préstamos"
+  },
+  {
+   "id": "UC-009",
+   "nombre": "Enviar recordatorio de devolución",
+   "area": "Préstamos"
+  },
+  {
+   "id": "UC-010",
+   "nombre": "Reservar equipos y espacios",
+   "area": "Reservas"
+  },
+  {
+   "id": "UC-011",
+   "nombre": "Liberar reserva no retirada",
+   "area": "Reservas"
+  },
+  {
+   "id": "UC-014",
+   "nombre": "Avisar mantenimiento preventivo próximo",
+   "area": "Mantenimiento"
+  },
+  {
+   "id": "UC-015",
+   "nombre": "Generar reporte de historial de equipo",
+   "area": "Reportes"
+  },
+  {
+   "id": "UC-016",
+   "nombre": "Generar reporte de nivel de uso de equipos",
+   "area": "Reportes"
+  },
+  {
+   "id": "UC-017",
+   "nombre": "Generar reporte de mantenimiento vencido",
+   "area": "Reportes"
+  },
+  {
+   "id": "UC-018",
+   "nombre": "Generar reporte de indicadores de uso",
+   "area": "Reportes"
+  },
+  {
+   "id": "UC-019",
+   "nombre": "Consultar historial de préstamos del laboratorio",
+   "area": "Reportes"
+  },
+  {
+   "id": "UC-020",
+   "nombre": "Consultar consolidado de la facultad",
+   "area": "Reportes"
+  },
+  {
+   "id": "UC-022",
+   "nombre": "Validar docentes y técnicos",
+   "area": "Autenticacion"
+  },
+  {
+   "id": "UC-023",
+   "nombre": "Registrar equipo en inventario",
+   "area": "Inventario"
+  },
+  {
+   "id": "UC-024",
+   "nombre": "Cargar inventario inicial desde Excel",
+   "area": "Inventario"
+  },
+  {
+   "id": "UC-025",
+   "nombre": "Registrar daño de equipo",
+   "area": "Mantenimiento"
+  },
+  {
+   "id": "UC-026",
+   "nombre": "Cerrar caso de daño",
+   "area": "Mantenimiento"
+  },
+  {
+   "id": "UC-027",
+   "nombre": "Programar mantenimiento preventivo",
+   "area": "Mantenimiento"
+  },
+  {
+   "id": "UC-028",
+   "nombre": "Registrar mantenimiento realizado",
+   "area": "Mantenimiento"
+  },
+  {
+   "id": "UC-029",
+   "nombre": "Consultar disponibilidad de equipos",
+   "area": "Inventario"
+  }
+ ]
+}

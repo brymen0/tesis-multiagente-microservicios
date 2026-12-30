@@ -1,0 +1,5477 @@
+{
+ "telemetry": [
+  {
+   "id": "0cd4ccf5-8836-438c-be25-250e7283d643",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "ingestion",
+   "collected_at": "2026-11-24 13:43:40.853000",
+   "window": {
+    "since": 1795516629730.0,
+    "until": 1795520506187.0
+   },
+   "git": {
+    "commit": "af803b6991e3d0fa41ec8506676184d20f022387",
+    "dirty": false,
+    "tags": []
+   },
+   "agents": [
+    {
+     "agent": "i-normalizador",
+     "prompt_sha256": "d09ce4b2a351e19a6286135238d219ddd383c6b2ac17474a671e42b4cb59ebf8",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 7,
+     "messages": 79,
+     "tokens": {
+      "input": 84009,
+      "output": 18233,
+      "reasoning": 0,
+      "cache_read": 1050624,
+      "cache_write": 0,
+      "total": 1152866
+     },
+     "cost": 0.026693,
+     "busy_ms": 368501,
+     "workflow_done": 7,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "i-orquestador",
+     "prompt_sha256": "22ce3bb97a83d6e14386e71c56c360c9ab8dcf300b9036d6e0361dafac6307aa",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 16,
+     "tokens": {
+      "input": 29730,
+      "output": 5962,
+      "reasoning": 0,
+      "cache_read": 340352,
+      "cache_write": 0,
+      "total": 376044
+     },
+     "cost": 0.009058,
+     "busy_ms": 273547,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "orquestador",
+     "prompt_sha256": "a69d990c754446e00f244b470ade48763da215656968a049fe13ea8ba8e77565",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 17,
+     "tokens": {
+      "input": 26078,
+      "output": 5337,
+      "reasoning": 0,
+      "cache_read": 312704,
+      "cache_write": 0,
+      "total": 344119
+     },
+     "cost": 0.008052,
+     "busy_ms": 764242,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-elicitador",
+     "prompt_sha256": "1bfa3d839421d7d894d22b0da9a0fa835d2cb5dc78286fc9dbb8d29a2960e3ab",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 7,
+     "messages": 42,
+     "tokens": {
+      "input": 176969,
+      "output": 74187,
+      "reasoning": 0,
+      "cache_read": 670592,
+      "cache_write": 0,
+      "total": 921748
+     },
+     "cost": 0.073069,
+     "busy_ms": 537448,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-orquestador",
+     "prompt_sha256": "cf6fcb8cfb6c711361420d4d3f88492872e4472c02c9de3bc5529d5fa237943b",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 18,
+     "tokens": {
+      "input": 50806,
+      "output": 11654,
+      "reasoning": 0,
+      "cache_read": 577920,
+      "cache_write": 0,
+      "total": 640380
+     },
+     "cost": 0.016347,
+     "busy_ms": 418326,
+     "workflow_done": null,
+     "retries_estimate": null
+    }
+   ],
+   "totals": {
+    "sessions": 17,
+    "messages": 172,
+    "tokens": {
+     "input": 367592,
+     "output": 115373,
+     "reasoning": 0,
+     "cache_read": 2952192,
+     "cache_write": 0,
+     "total": 3435157
+    },
+    "cost": 0.133219,
+    "busy_ms": 2362064
+   },
+   "human": {
+    "decisions": 0,
+    "closed": 0,
+    "by_resolution": {},
+    "wall_ms": 0
+   },
+   "notes": [
+    "El commit actual no tiene un git tag de corrida."
+   ]
+  },
+  {
+   "id": "54ad3f9c-cd9a-4de3-b053-b792dd4567b2",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "collected_at": "2026-11-24 13:44:19.396000",
+   "window": {
+    "since": 1795516918629.0,
+    "until": 1795529475619.0
+   },
+   "git": {
+    "commit": "af803b6991e3d0fa41ec8506676184d20f022387",
+    "dirty": false,
+    "tags": []
+   },
+   "agents": [
+    {
+     "agent": "i-normalizador",
+     "prompt_sha256": "d09ce4b2a351e19a6286135238d219ddd383c6b2ac17474a671e42b4cb59ebf8",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 7,
+     "messages": 79,
+     "tokens": {
+      "input": 84009,
+      "output": 18233,
+      "reasoning": 0,
+      "cache_read": 1050624,
+      "cache_write": 0,
+      "total": 1152866
+     },
+     "cost": 0.026693,
+     "busy_ms": 368501,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "i-orquestador",
+     "prompt_sha256": "22ce3bb97a83d6e14386e71c56c360c9ab8dcf300b9036d6e0361dafac6307aa",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 16,
+     "tokens": {
+      "input": 29730,
+      "output": 5962,
+      "reasoning": 0,
+      "cache_read": 340352,
+      "cache_write": 0,
+      "total": 376044
+     },
+     "cost": 0.009058,
+     "busy_ms": 273547,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "orquestador",
+     "prompt_sha256": "a69d990c754446e00f244b470ade48763da215656968a049fe13ea8ba8e77565",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 39,
+     "tokens": {
+      "input": 68694,
+      "output": 26182,
+      "reasoning": 0,
+      "cache_read": 1356032,
+      "cache_write": 0,
+      "total": 1450908
+     },
+     "cost": 0.030081,
+     "busy_ms": 3468451,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-analista",
+     "prompt_sha256": "675e709bd0dc87e1b04ab43464515f23cf05be78c0a665baa5b56f314f16d351",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 3,
+     "messages": 46,
+     "tokens": {
+      "input": 176758,
+      "output": 122121,
+      "reasoning": 0,
+      "cache_read": 1915264,
+      "cache_write": 0,
+      "total": 2214143
+     },
+     "cost": 0.105532,
+     "busy_ms": 842078,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-dominio",
+     "prompt_sha256": "8387a4e9bb6d2f4b8fe9aa397f5642e540ef6c13f9e7d8cb612ad5ff25f909f4",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 7,
+     "tokens": {
+      "input": 42226,
+      "output": 19197,
+      "reasoning": 0,
+      "cache_read": 164480,
+      "cache_write": 0,
+      "total": 225903
+     },
+     "cost": 0.018346,
+     "busy_ms": 135244,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "r-elicitador",
+     "prompt_sha256": "1bfa3d839421d7d894d22b0da9a0fa835d2cb5dc78286fc9dbb8d29a2960e3ab",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 13,
+     "messages": 76,
+     "tokens": {
+      "input": 273426,
+      "output": 105061,
+      "reasoning": 0,
+      "cache_read": 1227008,
+      "cache_write": 0,
+      "total": 1605495
+     },
+     "cost": 0.107732,
+     "busy_ms": 775241,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-orquestador",
+     "prompt_sha256": "cf6fcb8cfb6c711361420d4d3f88492872e4472c02c9de3bc5529d5fa237943b",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 110,
+     "tokens": {
+      "input": 154705,
+      "output": 58679,
+      "reasoning": 0,
+      "cache_read": 9880576,
+      "cache_write": 0,
+      "total": 10093960
+     },
+     "cost": 0.088055,
+     "busy_ms": 2949448,
+     "workflow_done": 4,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "r-use-case-especification",
+     "prompt_sha256": "d1c43c5dd7bb1b631c7ff334b009613ed2f7ebbd46708cbc55f59496b6458233",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 2,
+     "messages": 29,
+     "tokens": {
+      "input": 135203,
+      "output": 55589,
+      "reasoning": 0,
+      "cache_read": 1318656,
+      "cache_write": 0,
+      "total": 1509448
+     },
+     "cost": 0.05759,
+     "busy_ms": 455181,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-use-case-modelador",
+     "prompt_sha256": "155c30b316c607ea6f95d1fbb4350f72b494cdcd270d1e59db9de702299833bc",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 3,
+     "messages": 25,
+     "tokens": {
+      "input": 130879,
+      "output": 59416,
+      "reasoning": 0,
+      "cache_read": 785792,
+      "cache_write": 0,
+      "total": 976087
+     },
+     "cost": 0.057639,
+     "busy_ms": 419769,
+     "workflow_done": 1,
+     "retries_estimate": 2
+    }
+   ],
+   "totals": {
+    "sessions": 32,
+    "messages": 427,
+    "tokens": {
+     "input": 1095630,
+     "output": 470440,
+     "reasoning": 0,
+     "cache_read": 18038784,
+     "cache_write": 0,
+     "total": 19604854
+    },
+    "cost": 0.500726,
+    "busy_ms": 9687460
+   },
+   "human": {
+    "decisions": 71,
+    "closed": 71,
+    "by_resolution": {
+     "RESOLVED": 71
+    },
+    "wall_ms": 6591885
+   },
+   "notes": [
+    "El commit actual no tiene un git tag de corrida."
+   ]
+  },
+  {
+   "id": "a4bed891-67a9-40bd-9d9f-8bfd3c4349db",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "architecture",
+   "collected_at": "2026-11-24 14:35:38.303000",
+   "window": {
+    "since": 1795526107273.0,
+    "until": 1795532288255.0
+   },
+   "git": {
+    "commit": "af803b6991e3d0fa41ec8506676184d20f022387",
+    "dirty": false,
+    "tags": []
+   },
+   "agents": [
+    {
+     "agent": "d-component-binding",
+     "prompt_sha256": "ebfdf18cb1b67e1ced128a2b28b833b699909ca4f139ac1febfdf892696a69cb",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 7,
+     "tokens": {
+      "input": 39126,
+      "output": 7867,
+      "reasoning": 0,
+      "cache_read": 148224,
+      "cache_write": 0,
+      "total": 195217
+     },
+     "cost": 0.011034,
+     "busy_ms": 61664,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-component-elimination",
+     "prompt_sha256": "7730e7a1a16010932bd6eda8828946b4cde8f08276c494d1465ce89dd2fcca00",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 16,
+     "tokens": {
+      "input": 93421,
+      "output": 24519,
+      "reasoning": 0,
+      "cache_read": 862336,
+      "cache_write": 0,
+      "total": 980276
+     },
+     "cost": 0.031312,
+     "busy_ms": 263533,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-component-grouping",
+     "prompt_sha256": "c5920c21f72ad171edc5eb096b63b4f63c7493b817463b1ef3fcca6029ed21f9",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 2,
+     "messages": 17,
+     "tokens": {
+      "input": 66824,
+      "output": 10118,
+      "reasoning": 0,
+      "cache_read": 380032,
+      "cache_write": 0,
+      "total": 456974
+     },
+     "cost": 0.017234,
+     "busy_ms": 142090,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "d-orquestador",
+     "prompt_sha256": "ad04e5e7090976a6423cadec0f3d10d198fd7e73f98b6732e8e8613e0c1d71fb",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 64,
+     "tokens": {
+      "input": 121718,
+      "output": 23275,
+      "reasoning": 0,
+      "cache_read": 4916096,
+      "cache_write": 0,
+      "total": 5061089
+     },
+     "cost": 0.046971,
+     "busy_ms": 1784038,
+     "workflow_done": 4,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-sequence-modeler",
+     "prompt_sha256": "a315b77e42ce35eabfc9ccf598797bc12fa5809749c2005406f096ec5a7f02dc",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 21,
+     "tokens": {
+      "input": 130699,
+      "output": 35426,
+      "reasoning": 0,
+      "cache_read": 1522816,
+      "cache_write": 0,
+      "total": 1688941
+     },
+     "cost": 0.045429,
+     "busy_ms": 304874,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-service-architecture",
+     "prompt_sha256": "6c2dca690a8cb9da6b05accd0fa55856671d9e65967ba7eb3598d9fb466ff652",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 8,
+     "tokens": {
+      "input": 47077,
+      "output": 8122,
+      "reasoning": 0,
+      "cache_read": 201472,
+      "cache_write": 0,
+      "total": 256671
+     },
+     "cost": 0.012539,
+     "busy_ms": 71325,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-service-contract",
+     "prompt_sha256": "7ce647268692744ce7aba9948e53d06677c1d066559d6c9285d71628a855d789",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 7,
+     "tokens": {
+      "input": 56935,
+      "output": 11433,
+      "reasoning": 0,
+      "cache_read": 208768,
+      "cache_write": 0,
+      "total": 277136
+     },
+     "cost": 0.016026,
+     "busy_ms": 93406,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-service-contract-specification",
+     "prompt_sha256": "9786ab5c587556d2ca6abb35595ff11b718ac8b6fa2823228287a73344af28c4",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 36,
+     "tokens": {
+      "input": 155584,
+      "output": 55438,
+      "reasoning": 0,
+      "cache_read": 3368320,
+      "cache_write": 0,
+      "total": 3579342
+     },
+     "cost": 0.066705,
+     "busy_ms": 462486,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "orquestador",
+     "prompt_sha256": "a69d990c754446e00f244b470ade48763da215656968a049fe13ea8ba8e77565",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 34,
+     "tokens": {
+      "input": 38165,
+      "output": 16594,
+      "reasoning": 0,
+      "cache_read": 2272768,
+      "cache_write": 0,
+      "total": 2327527
+     },
+     "cost": 0.022499,
+     "busy_ms": 2790127,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-orquestador",
+     "prompt_sha256": "cf6fcb8cfb6c711361420d4d3f88492872e4472c02c9de3bc5529d5fa237943b",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 47,
+     "tokens": {
+      "input": 52094,
+      "output": 20990,
+      "reasoning": 0,
+      "cache_read": 5818880,
+      "cache_write": 0,
+      "total": 5891964
+     },
+     "cost": 0.037865,
+     "busy_ms": 794088,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-use-case-especification",
+     "prompt_sha256": "d1c43c5dd7bb1b631c7ff334b009613ed2f7ebbd46708cbc55f59496b6458233",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 2,
+     "messages": 29,
+     "tokens": {
+      "input": 135203,
+      "output": 55589,
+      "reasoning": 0,
+      "cache_read": 1318656,
+      "cache_write": 0,
+      "total": 1509448
+     },
+     "cost": 0.05759,
+     "busy_ms": 455181,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-use-case-modelador",
+     "prompt_sha256": "155c30b316c607ea6f95d1fbb4350f72b494cdcd270d1e59db9de702299833bc",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 7,
+     "tokens": {
+      "input": 32208,
+      "output": 3680,
+      "reasoning": 0,
+      "cache_read": 154240,
+      "cache_write": 0,
+      "total": 190128
+     },
+     "cost": 0.007502,
+     "busy_ms": 43999,
+     "workflow_done": null,
+     "retries_estimate": null
+    }
+   ],
+   "totals": {
+    "sessions": 14,
+    "messages": 293,
+    "tokens": {
+     "input": 969054,
+     "output": 273051,
+     "reasoning": 0,
+     "cache_read": 21172608,
+     "cache_write": 0,
+     "total": 22414713
+    },
+    "cost": 0.372706,
+    "busy_ms": 7266811
+   },
+   "human": {
+    "decisions": 2,
+    "closed": 2,
+    "by_resolution": {
+     "RESOLVED": 2
+    },
+    "wall_ms": 782453
+   },
+   "notes": [
+    "El commit actual no tiene un git tag de corrida."
+   ]
+  },
+  {
+   "id": "34088898-f1cf-48e4-add7-9ef9196ed59c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": null,
+   "collected_at": "2026-11-24 14:36:27.987000",
+   "window": {
+    "since": 1795516629730.0,
+    "until": 1795532288255.0
+   },
+   "git": {
+    "commit": "af803b6991e3d0fa41ec8506676184d20f022387",
+    "dirty": false,
+    "tags": []
+   },
+   "agents": [
+    {
+     "agent": "d-component-binding",
+     "prompt_sha256": "ebfdf18cb1b67e1ced128a2b28b833b699909ca4f139ac1febfdf892696a69cb",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 7,
+     "tokens": {
+      "input": 39126,
+      "output": 7867,
+      "reasoning": 0,
+      "cache_read": 148224,
+      "cache_write": 0,
+      "total": 195217
+     },
+     "cost": 0.011034,
+     "busy_ms": 61664,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-component-elimination",
+     "prompt_sha256": "7730e7a1a16010932bd6eda8828946b4cde8f08276c494d1465ce89dd2fcca00",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 16,
+     "tokens": {
+      "input": 93421,
+      "output": 24519,
+      "reasoning": 0,
+      "cache_read": 862336,
+      "cache_write": 0,
+      "total": 980276
+     },
+     "cost": 0.031312,
+     "busy_ms": 263533,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-component-grouping",
+     "prompt_sha256": "c5920c21f72ad171edc5eb096b63b4f63c7493b817463b1ef3fcca6029ed21f9",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 2,
+     "messages": 17,
+     "tokens": {
+      "input": 66824,
+      "output": 10118,
+      "reasoning": 0,
+      "cache_read": 380032,
+      "cache_write": 0,
+      "total": 456974
+     },
+     "cost": 0.017234,
+     "busy_ms": 142090,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "d-orquestador",
+     "prompt_sha256": "ad04e5e7090976a6423cadec0f3d10d198fd7e73f98b6732e8e8613e0c1d71fb",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 64,
+     "tokens": {
+      "input": 121718,
+      "output": 23275,
+      "reasoning": 0,
+      "cache_read": 4916096,
+      "cache_write": 0,
+      "total": 5061089
+     },
+     "cost": 0.046971,
+     "busy_ms": 1784038,
+     "workflow_done": 4,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-sequence-modeler",
+     "prompt_sha256": "a315b77e42ce35eabfc9ccf598797bc12fa5809749c2005406f096ec5a7f02dc",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 21,
+     "tokens": {
+      "input": 130699,
+      "output": 35426,
+      "reasoning": 0,
+      "cache_read": 1522816,
+      "cache_write": 0,
+      "total": 1688941
+     },
+     "cost": 0.045429,
+     "busy_ms": 304874,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-service-architecture",
+     "prompt_sha256": "6c2dca690a8cb9da6b05accd0fa55856671d9e65967ba7eb3598d9fb466ff652",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 8,
+     "tokens": {
+      "input": 47077,
+      "output": 8122,
+      "reasoning": 0,
+      "cache_read": 201472,
+      "cache_write": 0,
+      "total": 256671
+     },
+     "cost": 0.012539,
+     "busy_ms": 71325,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-service-contract",
+     "prompt_sha256": "7ce647268692744ce7aba9948e53d06677c1d066559d6c9285d71628a855d789",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 7,
+     "tokens": {
+      "input": 56935,
+      "output": 11433,
+      "reasoning": 0,
+      "cache_read": 208768,
+      "cache_write": 0,
+      "total": 277136
+     },
+     "cost": 0.016026,
+     "busy_ms": 93406,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "d-service-contract-specification",
+     "prompt_sha256": "9786ab5c587556d2ca6abb35595ff11b718ac8b6fa2823228287a73344af28c4",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 36,
+     "tokens": {
+      "input": 155584,
+      "output": 55438,
+      "reasoning": 0,
+      "cache_read": 3368320,
+      "cache_write": 0,
+      "total": 3579342
+     },
+     "cost": 0.066705,
+     "busy_ms": 462486,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "i-normalizador",
+     "prompt_sha256": "d09ce4b2a351e19a6286135238d219ddd383c6b2ac17474a671e42b4cb59ebf8",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 7,
+     "messages": 79,
+     "tokens": {
+      "input": 84009,
+      "output": 18233,
+      "reasoning": 0,
+      "cache_read": 1050624,
+      "cache_write": 0,
+      "total": 1152866
+     },
+     "cost": 0.026693,
+     "busy_ms": 368501,
+     "workflow_done": 7,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "i-orquestador",
+     "prompt_sha256": "22ce3bb97a83d6e14386e71c56c360c9ab8dcf300b9036d6e0361dafac6307aa",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 16,
+     "tokens": {
+      "input": 29730,
+      "output": 5962,
+      "reasoning": 0,
+      "cache_read": 340352,
+      "cache_write": 0,
+      "total": 376044
+     },
+     "cost": 0.009058,
+     "busy_ms": 273547,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "orquestador",
+     "prompt_sha256": "a69d990c754446e00f244b470ade48763da215656968a049fe13ea8ba8e77565",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 60,
+     "tokens": {
+      "input": 84241,
+      "output": 33549,
+      "reasoning": 0,
+      "cache_read": 2884352,
+      "cache_write": 0,
+      "total": 3002142
+     },
+     "cost": 0.041419,
+     "busy_ms": 5374316,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-analista",
+     "prompt_sha256": "675e709bd0dc87e1b04ab43464515f23cf05be78c0a665baa5b56f314f16d351",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 3,
+     "messages": 46,
+     "tokens": {
+      "input": 176758,
+      "output": 122121,
+      "reasoning": 0,
+      "cache_read": 1915264,
+      "cache_write": 0,
+      "total": 2214143
+     },
+     "cost": 0.105532,
+     "busy_ms": 842078,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-dominio",
+     "prompt_sha256": "8387a4e9bb6d2f4b8fe9aa397f5642e540ef6c13f9e7d8cb612ad5ff25f909f4",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 7,
+     "tokens": {
+      "input": 42226,
+      "output": 19197,
+      "reasoning": 0,
+      "cache_read": 164480,
+      "cache_write": 0,
+      "total": 225903
+     },
+     "cost": 0.018346,
+     "busy_ms": 135244,
+     "workflow_done": 1,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "r-elicitador",
+     "prompt_sha256": "1bfa3d839421d7d894d22b0da9a0fa835d2cb5dc78286fc9dbb8d29a2960e3ab",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 13,
+     "messages": 76,
+     "tokens": {
+      "input": 273426,
+      "output": 105061,
+      "reasoning": 0,
+      "cache_read": 1227008,
+      "cache_write": 0,
+      "total": 1605495
+     },
+     "cost": 0.107732,
+     "busy_ms": 775241,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-orquestador",
+     "prompt_sha256": "cf6fcb8cfb6c711361420d4d3f88492872e4472c02c9de3bc5529d5fa237943b",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 1,
+     "messages": 110,
+     "tokens": {
+      "input": 154705,
+      "output": 58679,
+      "reasoning": 0,
+      "cache_read": 9880576,
+      "cache_write": 0,
+      "total": 10093960
+     },
+     "cost": 0.088055,
+     "busy_ms": 2949448,
+     "workflow_done": 4,
+     "retries_estimate": 0
+    },
+    {
+     "agent": "r-use-case-especification",
+     "prompt_sha256": "d1c43c5dd7bb1b631c7ff334b009613ed2f7ebbd46708cbc55f59496b6458233",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 2,
+     "messages": 29,
+     "tokens": {
+      "input": 135203,
+      "output": 55589,
+      "reasoning": 0,
+      "cache_read": 1318656,
+      "cache_write": 0,
+      "total": 1509448
+     },
+     "cost": 0.05759,
+     "busy_ms": 455181,
+     "workflow_done": null,
+     "retries_estimate": null
+    },
+    {
+     "agent": "r-use-case-modelador",
+     "prompt_sha256": "155c30b316c607ea6f95d1fbb4350f72b494cdcd270d1e59db9de702299833bc",
+     "models": [
+      "commandcode/deepseek/deepseek-v4.1-flash"
+     ],
+     "sessions": 3,
+     "messages": 25,
+     "tokens": {
+      "input": 130879,
+      "output": 59416,
+      "reasoning": 0,
+      "cache_read": 785792,
+      "cache_write": 0,
+      "total": 976087
+     },
+     "cost": 0.057639,
+     "busy_ms": 419769,
+     "workflow_done": 1,
+     "retries_estimate": 2
+    }
+   ],
+   "totals": {
+    "sessions": 41,
+    "messages": 624,
+    "tokens": {
+     "input": 1822561,
+     "output": 654005,
+     "reasoning": 0,
+     "cache_read": 31175168,
+     "cache_write": 0,
+     "total": 33651734
+    },
+    "cost": 0.759314,
+    "busy_ms": 14776741
+   },
+   "human": {
+    "decisions": 73,
+    "closed": 73,
+    "by_resolution": {
+     "RESOLVED": 73
+    },
+    "wall_ms": 7374338
+   },
+   "notes": [
+    "El commit actual no tiene un git tag de corrida."
+   ]
+  }
+ ],
+ "human_decisions": [
+  {
+   "id": "42892d4c-8fe8-47be-b667-fb0941e495a7",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "Para el aviso de mantenimiento preventivo próximo: ¿a quién debe dirigirse el aviso (técnico, jefe de laboratorio u otro) y con cuánta anticipación debe emitirse antes de la fecha programada?",
+   "justification": "La fuente pide avisar del mantenimiento próximo pero no dice el destinatario ni la anticipación; sin eso el requisito no es verificable.",
+   "proposed_default": null,
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "0d6809e4-fb92-41ff-92e3-8a09d0adb9ec",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "Sobre el control de reactivos y materiales consumibles del laboratorio de Química: ¿qué debe hacer concretamente el sistema (por ejemplo, registrar consumo, llevar stock, alertar por stock mínimo o vencimiento)?",
+   "justification": "La fuente menciona el control de reactivos de forma vaga; no permite redactar un requisito verificable.",
+   "proposed_default": null,
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "31c7763e-f6a4-462e-9fbc-d81b45141af4",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "chat"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Con cuánta anticipación a la fecha de devolución debe enviarse el recordatorio a los estudiantes? El docente propone 48 horas y el laboratorista 24 horas, y la decisión quedó pendiente con el jefe.",
+   "justification": "Dos participantes de la misma fuente proponen valores distintos y difieren la decisión al jefe; no se puede asumir un valor.",
+   "proposed_default": null,
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "68af0611-9bdd-4ddc-accd-d26c427dfa2c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "chat"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Bajo qué criterio debe el sistema bloquear a un estudiante por atrasos? El laboratorista propone bloquear a los atrasados y el docente propone bloquear recién tras tres atrasos; la decisión quedó pendiente del jefe.",
+   "justification": "Dos posturas opuestas en la misma fuente, sin decisión tomada; el criterio de bloqueo es una regla de negocio que no se puede inventar.",
+   "proposed_default": null,
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "1d020cd3-8f14-4f40-b184-27b3a102606a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "notas-reunion-29oct"
+   },
+   "source_agent": "r-elicitador",
+   "question": "En el inventario inicial, ¿qué debe hacer el sistema respecto de 'ver con activos fijos'? (¿contrastar/validar el inventario contra los activos fijos, mostrarlo junto con ellos, u otra acción?)",
+   "justification": "El fragmento 'Ver con activos fijos' no permite redactar un requisito preciso sin aclarar la acción esperada.",
+   "proposed_default": {
+    "supuesto": "El inventario importado se contrasta y asocia con los activos fijos registrados en el sistema de activos fijos."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "aa30f9f7-7efc-474a-80b1-c46167b6f761",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "El límite de préstamos simultáneos: ¿es un máximo fijo de tres por persona o varía según el tipo de equipo?",
+   "justification": "La fuente sugiere un límite de tres pero no aclara si varía por tipo de equipo.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Hasta tres a la vez, depende del equipo] El límite de tres préstamos simultáneos se aplica por persona como máximo general; no se modela variación del límite por tipo de equipo en esta etapa."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "37c82b92-1b72-4545-a4ae-2d898a9e5f15",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-004",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "La frecuencia del mantenimiento preventivo (anual o semestral): ¿quién la define y en qué momento se registra por equipo?",
+   "justification": "La fuente menciona frecuencia anual o semestral sin precisar quién la define ni cuándo se registra.",
+   "proposed_default": {
+    "supuesto": "[Fuente: cada equipo tiene una fecha, una vez al año o cada seis meses] La frecuencia (anual o semestral) se registra por equipo al programar su mantenimiento preventivo."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "abdb324d-7a6a-483c-8447-82a05b685823",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-005",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "La exportación a Excel y PDF: ¿aplica a todos los reportes del sistema o solo a algunos?",
+   "justification": "La fuente pide exportar 'todo' a Excel y PDF sin precisar el alcance.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Y que todo se pueda sacar a Excel y a PDF] La exportación a Excel y PDF aplica a todos los reportes del sistema."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "4f5dfaa7-dc1b-4bd2-91b2-cf283bf6ea63",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-006",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "El alcance de la gestión del técnico sobre su laboratorio: ¿qué operaciones comprende exactamente (préstamos, equipos, mantenimiento, reactivos)?",
+   "justification": "La fuente dice que los técnicos manejan su laboratorio sin enumerar las operaciones.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Los técnicos manejan su laboratorio] La gestión del técnico sobre su laboratorio comprende los préstamos, los equipos y el mantenimiento de ese laboratorio."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "1409ff39-f5a1-46d4-ac5d-dbe0897cfe84",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "chat"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué equipos del laboratorio se consideran restringidos y requieren autorización del docente?",
+   "justification": "La fuente solo menciona el generador de señales como restringido; el resto de la lista no está definido.",
+   "proposed_default": {
+    "supuesto": "[Fuente: el generador de señales es restringido] Los equipos restringidos incluyen al menos el generador de señales; el resto se define por el inventario del laboratorio."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "abcafdc2-76dc-4732-b4ba-ad860205da27",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "notas-reunion-29oct"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Cuáles son los nombres exactos y los mecanismos de integración de los sistemas institucionales (directorio, correo, académico, TH, activos fijos)?",
+   "justification": "La fuente referencia los sistemas de forma genérica; los nombres y mecanismos concretos no están definidos.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] Los requisitos referencian los sistemas institucionales de forma genérica (directorio institucional, correo institucional, sistema académico, sistema de TH, sistema de activos fijos); los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "aef7b363-0d95-434e-ae2c-35a1ef7c89d9",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "notas-reunion-29oct"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué datos personales de estudiantes debe conservar el sistema y por cuánto tiempo, según lo que se defina con jurídico para la LOPDP?",
+   "justification": "La fuente exige cumplir la LOPDP pero no define el conjunto de datos ni el plazo de retención.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] El requisito se limita a exigir el cumplimiento de la LOPDP; el conjunto exacto de datos personales a conservar y su plazo de retención se definirán con jurídico."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "d7c21aa1-a6e4-4a53-b35f-108104977dc1",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "memorando"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿La herramienta debe cubrir todos los laboratorios y tipos de equipo de la Facultad de Ingeniería, o solo un subconjunto de laboratorios o de equipos?",
+   "justification": "El memorando habla de 'los laboratorios de la Facultad' sin precisar el alcance exacto.",
+   "proposed_default": {
+    "supuesto": "[Fuente: «los laboratorios de la Facultad»] La herramienta cubre todos los laboratorios de la Facultad de Ingeniería y todos los tipos de equipo que en ellos se prestan."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "3b6ef6f8-c8f5-40ee-a3c0-c54c670517f1",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "memorando"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué datos debe contener el historial de uso de cada equipo?",
+   "justification": "El memorando pide mantener un historial de uso sin detallar sus campos.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] El historial de uso registra, por cada uso, el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "d41acaf3-9909-437f-9e6c-a703748d4406",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "memorando"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Quién registra en el sistema el préstamo y la devolución de los equipos: el personal responsable de cada laboratorio, los estudiantes, o ambos?",
+   "justification": "El memorando no indica el actor que registra las operaciones.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] El personal responsable de cada laboratorio es quien registra en el sistema el préstamo y la devolución de los equipos."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "fb9295e8-5e7b-4de9-93ec-4d10347188c1",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "documento-organizacional"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué alcance tiene atender los daños y el mantenimiento: el sistema solo registra y da seguimiento, o gestiona el flujo completo (solicitudes, órdenes de trabajo, repuestos)?",
+   "justification": "El documento menciona atender daños y mantenimiento sin precisar el alcance del flujo.",
+   "proposed_default": {
+    "supuesto": "El sistema registra los daños reportados y el mantenimiento realizado sobre los equipos, con su estado, sin gestionar la compra de repuestos."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "1987f945-f143-4fd4-8167-1084e7a88a12",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "documento-organizacional"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿La reserva de equipos y espacios requiere aprobación de un responsable o queda confirmada automáticamente?",
+   "justification": "El documento menciona reservas sin indicar si requieren aprobación.",
+   "proposed_default": {
+    "supuesto": "El sistema registra la reserva con la fecha y hora de uso previstas y la deja confirmada."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "f6217a27-e097-4fd9-92d9-181a8fcc5c3c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "documento-organizacional"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿En qué formato se cargará el inventario existente desde las hojas de cálculo de cada laboratorio?",
+   "justification": "El documento menciona cargar el inventario desde hojas de cálculo sin precisar el formato.",
+   "proposed_default": {
+    "supuesto": "La carga del inventario se realiza mediante importación de archivos de hoja de cálculo."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "2af1fdee-0b05-476e-a042-ad9c5b9d1878",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-004",
+    "fuente_id": "documento-organizacional"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué información debe proveer el sistema para apoyar las decisiones de mantenimiento y adquisiciones?",
+   "justification": "El documento pide apoyar decisiones sin detallar la información requerida.",
+   "proposed_default": {
+    "supuesto": "El sistema provee reportes del estado y del uso de los equipos por laboratorio."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "22958ea2-8882-48b5-9b9e-6add0fee6b26",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿El bloqueo por devolución dañada o con piezas faltantes debe aplicarse automáticamente por el sistema o quedar a criterio del laboratorista?",
+   "justification": "La fuente dice que el laboratorista lo hace a su criterio; falta precisar si el sistema lo impone.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Eso lo hago yo a mi criterio] El bloqueo lo aplica el laboratorista manualmente; el sistema lo permite pero no lo impone automáticamente."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "7fa41c99-f8a1-41d8-85b8-69e89b72e4c7",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿El plazo para retirar una reserva es exactamente de 15 minutos?",
+   "justification": "La fuente menciona 'como en 15 minutos' de forma aproximada.",
+   "proposed_default": {
+    "supuesto": "[Fuente: si no vienen a retirar como en 15 minutos] El plazo de retiro de una reserva es de 15 minutos; transcurrido ese tiempo el equipo queda disponible para otros."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "52f8c2dd-295f-4ca3-8708-c06c7931449b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué se considera un préstamo especial que requiere autorización del jefe de laboratorio?",
+   "justification": "La fuente menciona préstamos especiales sin definirlos.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] Un préstamo especial es aquel que se aparta de las condiciones habituales (por ejemplo, un equipo restringido o un plazo distinto) y requiere la autorización del jefe de laboratorio."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "0e1ed8c1-cb80-4d19-9405-6517a7a47a65",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-004",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Cada cuántas horas de uso debe programarse el mantenimiento de un equipo?",
+   "justification": "La fuente propone mantenimiento por horas de uso sin fijar el intervalo.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] El intervalo de horas de uso para el mantenimiento se define por equipo al configurarlo."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "815f3b01-7d92-4ae1-95f2-b849a1e5550b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-005",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué estructura y columnas debe tener el archivo Excel para la carga masiva del inventario?",
+   "justification": "La fuente enumera algunos campos pero no define la estructura completa del archivo.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Ahí tengo cada bien con su código, marca, modelo, serie y donde está en el laboratorio] El archivo Excel de carga masiva incluye una fila por equipo con las columnas código, marca, modelo, serie, ubicación y código de activo."
+   },
+   "date": "2026-11-24 11:18:45.811000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "9903f842-54b4-4b4a-a454-73188d4e2494",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "Para el aviso de mantenimiento preventivo próximo: ¿a quién debe dirigirse el aviso (técnico, jefe de laboratorio u otro) y con cuánta anticipación debe emitirse antes de la fecha programada?",
+   "justification": "La fuente pide avisar del mantenimiento próximo pero no dice el destinatario ni la anticipación; sin eso el requisito no es verificable.",
+   "proposed_default": null,
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Al técnico del laboratorio, 7 días antes de la fecha programada del mantenimiento preventivo. No se notifica a los estudiantes.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "89b90f76-789f-4cd4-9978-9fbf6a83f02c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "Sobre el control de reactivos y materiales consumibles del laboratorio de Química: ¿qué debe hacer concretamente el sistema (por ejemplo, registrar consumo, llevar stock, alertar por stock mínimo o vencimiento)?",
+   "justification": "La fuente menciona el control de reactivos de forma vaga; no permite redactar un requisito verificable.",
+   "proposed_default": null,
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "e) Otra: queda fuera del alcance de esta etapa. El comentario del jefe fue una sugerencia tentativa. No se modela.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "57ebe27d-9873-46c5-a20f-ac62f7060f05",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "chat"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Con cuánta anticipación a la fecha de devolución debe enviarse el recordatorio a los estudiantes? El docente propone 48 horas y el laboratorista 24 horas, y la decisión quedó pendiente con el jefe.",
+   "justification": "Dos participantes de la misma fuente proponen valores distintos y difieren la decisión al jefe; no se puede asumir un valor.",
+   "proposed_default": null,
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "b) 24 horas antes.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "a99331b2-99fd-416a-bd4a-63fc919f7e9a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "chat"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Bajo qué criterio debe el sistema bloquear a un estudiante por atrasos? El laboratorista propone bloquear a los atrasados y el docente propone bloquear recién tras tres atrasos; la decisión quedó pendiente del jefe.",
+   "justification": "Dos posturas opuestas en la misma fuente, sin decisión tomada; el criterio de bloqueo es una regla de negocio que no se puede inventar.",
+   "proposed_default": null,
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) Bloquear al primer atraso.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "9e0c2d60-6e8d-4a1c-9ae5-29879548e28c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "notas-reunion-29oct"
+   },
+   "source_agent": "r-elicitador",
+   "question": "En el inventario inicial, ¿qué debe hacer el sistema respecto de 'ver con activos fijos'? (¿contrastar/validar el inventario contra los activos fijos, mostrarlo junto con ellos, u otra acción?)",
+   "justification": "El fragmento 'Ver con activos fijos' no permite redactar un requisito preciso sin aclarar la acción esperada.",
+   "proposed_default": {
+    "supuesto": "El inventario importado se contrasta y asocia con los activos fijos registrados en el sistema de activos fijos."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) El código de activo de cada equipo se obtiene del sistema de activos fijos al registrarlo o cargarlo desde el excel.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "c6bc0821-ed12-48dc-90b8-39d7732b3277",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "El límite de préstamos simultáneos: ¿es un máximo fijo de tres por persona o varía según el tipo de equipo?",
+   "justification": "La fuente sugiere un límite de tres pero no aclara si varía por tipo de equipo.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Hasta tres a la vez, depende del equipo] El límite de tres préstamos simultáneos se aplica por persona como máximo general; no se modela variación del límite por tipo de equipo en esta etapa."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "4d91ac5b-431e-4616-9d88-e47984433f1f",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-004",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "La frecuencia del mantenimiento preventivo (anual o semestral): ¿quién la define y en qué momento se registra por equipo?",
+   "justification": "La fuente menciona frecuencia anual o semestral sin precisar quién la define ni cuándo se registra.",
+   "proposed_default": {
+    "supuesto": "[Fuente: cada equipo tiene una fecha, una vez al año o cada seis meses] La frecuencia (anual o semestral) se registra por equipo al programar su mantenimiento preventivo."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "La registra el técnico del laboratorio al programar el mantenimiento preventivo de cada equipo (anual o semestral), no al darlo de alta.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "e629c894-3e63-496f-8c09-010f512b621a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-005",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "La exportación a Excel y PDF: ¿aplica a todos los reportes del sistema o solo a algunos?",
+   "justification": "La fuente pide exportar 'todo' a Excel y PDF sin precisar el alcance.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Y que todo se pueda sacar a Excel y a PDF] La exportación a Excel y PDF aplica a todos los reportes del sistema."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "92162c41-2d06-461b-bb2b-fb113ecea76c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-006",
+    "fuente_id": "entrevista-jefe-laboratorio"
+   },
+   "source_agent": "r-elicitador",
+   "question": "El alcance de la gestión del técnico sobre su laboratorio: ¿qué operaciones comprende exactamente (préstamos, equipos, mantenimiento, reactivos)?",
+   "justification": "La fuente dice que los técnicos manejan su laboratorio sin enumerar las operaciones.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Los técnicos manejan su laboratorio] La gestión del técnico sobre su laboratorio comprende los préstamos, los equipos y el mantenimiento de ese laboratorio."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "f1185116-fdf7-422a-a9f9-1ea0de73871c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "chat"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué equipos del laboratorio se consideran restringidos y requieren autorización del docente?",
+   "justification": "La fuente solo menciona el generador de señales como restringido; el resto de la lista no está definido.",
+   "proposed_default": {
+    "supuesto": "[Fuente: el generador de señales es restringido] Los equipos restringidos incluyen al menos el generador de señales; el resto se define por el inventario del laboratorio."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Cada equipo tiene una categoría en el inventario: uso solo en laboratorio, de llevar o restringido. Los restringidos son los que tienen esa categoría.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "4f45da0b-3215-4a09-9a55-f93993975bc6",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "notas-reunion-29oct"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Cuáles son los nombres exactos y los mecanismos de integración de los sistemas institucionales (directorio, correo, académico, TH, activos fijos)?",
+   "justification": "La fuente referencia los sistemas de forma genérica; los nombres y mecanismos concretos no están definidos.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] Los requisitos referencian los sistemas institucionales de forma genérica (directorio institucional, correo institucional, sistema académico, sistema de TH, sistema de activos fijos); los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "b60c221d-ac53-4319-a058-f2d7eda9b6cf",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "notas-reunion-29oct"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué datos personales de estudiantes debe conservar el sistema y por cuánto tiempo, según lo que se defina con jurídico para la LOPDP?",
+   "justification": "La fuente exige cumplir la LOPDP pero no define el conjunto de datos ni el plazo de retención.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] El requisito se limita a exigir el cumplimiento de la LOPDP; el conjunto exacto de datos personales a conservar y su plazo de retención se definirán con jurídico."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "c42a7856-b4ea-4337-89db-9551d388e133",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "memorando"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿La herramienta debe cubrir todos los laboratorios y tipos de equipo de la Facultad de Ingeniería, o solo un subconjunto de laboratorios o de equipos?",
+   "justification": "El memorando habla de 'los laboratorios de la Facultad' sin precisar el alcance exacto.",
+   "proposed_default": {
+    "supuesto": "[Fuente: «los laboratorios de la Facultad»] La herramienta cubre todos los laboratorios de la Facultad de Ingeniería y todos los tipos de equipo que en ellos se prestan."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "El sistema cubre todos los laboratorios de todas las facultades de la universidad, y todos los tipos de equipo que en ellos se prestan.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "e4dc92fc-6fc1-41f5-9bf8-d375cb8f5648",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "memorando"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué datos debe contener el historial de uso de cada equipo?",
+   "justification": "El memorando pide mantener un historial de uso sin detallar sus campos.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] El historial de uso registra, por cada uso, el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "ff07b67d-3ed9-4015-b9a7-145764d04f1f",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "memorando"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Quién registra en el sistema el préstamo y la devolución de los equipos: el personal responsable de cada laboratorio, los estudiantes, o ambos?",
+   "justification": "El memorando no indica el actor que registra las operaciones.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] El personal responsable de cada laboratorio es quien registra en el sistema el préstamo y la devolución de los equipos."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto: el personal del laboratorio registra el préstamo y la devolución, y el préstamo queda a nombre del estudiante identificado con su cuenta institucional.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "44c9f9d9-29c2-4ac4-9de5-24082009cc15",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "documento-organizacional"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué alcance tiene atender los daños y el mantenimiento: el sistema solo registra y da seguimiento, o gestiona el flujo completo (solicitudes, órdenes de trabajo, repuestos)?",
+   "justification": "El documento menciona atender daños y mantenimiento sin precisar el alcance del flujo.",
+   "proposed_default": {
+    "supuesto": "El sistema registra los daños reportados y el mantenimiento realizado sobre los equipos, con su estado, sin gestionar la compra de repuestos."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "9c437355-26dd-4ceb-8d50-2bf8ea43f543",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "documento-organizacional"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿La reserva de equipos y espacios requiere aprobación de un responsable o queda confirmada automáticamente?",
+   "justification": "El documento menciona reservas sin indicar si requieren aprobación.",
+   "proposed_default": {
+    "supuesto": "El sistema registra la reserva con la fecha y hora de uso previstas y la deja confirmada."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "26644fcd-9715-4250-9fca-7731aabbf6c2",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "documento-organizacional"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿En qué formato se cargará el inventario existente desde las hojas de cálculo de cada laboratorio?",
+   "justification": "El documento menciona cargar el inventario desde hojas de cálculo sin precisar el formato.",
+   "proposed_default": {
+    "supuesto": "La carga del inventario se realiza mediante importación de archivos de hoja de cálculo."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "84e5b27b-0228-4ff1-b446-33c7425ec4c9",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-004",
+    "fuente_id": "documento-organizacional"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué información debe proveer el sistema para apoyar las decisiones de mantenimiento y adquisiciones?",
+   "justification": "El documento pide apoyar decisiones sin detallar la información requerida.",
+   "proposed_default": {
+    "supuesto": "El sistema provee reportes del estado y del uso de los equipos por laboratorio."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Acepta el supuesto por defecto.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "d2e02ceb-4bee-4908-984d-36afbad720f8",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-001",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿El bloqueo por devolución dañada o con piezas faltantes debe aplicarse automáticamente por el sistema o quedar a criterio del laboratorista?",
+   "justification": "La fuente dice que el laboratorista lo hace a su criterio; falta precisar si el sistema lo impone.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Eso lo hago yo a mi criterio] El bloqueo lo aplica el laboratorista manualmente; el sistema lo permite pero no lo impone automáticamente."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "No acepta el supuesto: el bloqueo es automático mientras exista un atraso o un daño sin resolver, y se levanta cuando el técnico lo cierra (entrevista del jefe de laboratorio).",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "998bdd4b-b59a-46b9-b368-bb592f4b9b7c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-002",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿El plazo para retirar una reserva es exactamente de 15 minutos?",
+   "justification": "La fuente menciona 'como en 15 minutos' de forma aproximada.",
+   "proposed_default": {
+    "supuesto": "[Fuente: si no vienen a retirar como en 15 minutos] El plazo de retiro de una reserva es de 15 minutos; transcurrido ese tiempo el equipo queda disponible para otros."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "30 minutos; transcurrido ese tiempo, la reserva se libera y el equipo queda disponible para otros.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "160eab38-111f-4858-b87a-ef52e4449fd0",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-003",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué se considera un préstamo especial que requiere autorización del jefe de laboratorio?",
+   "justification": "La fuente menciona préstamos especiales sin definirlos.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] Un préstamo especial es aquel que se aparta de las condiciones habituales (por ejemplo, un equipo restringido o un plazo distinto) y requiere la autorización del jefe de laboratorio."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Préstamo especial es el préstamo de un equipo restringido; lo autoriza el jefe de laboratorio o el docente.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "d29be9dc-22b7-44bd-8bf2-01afc0e4ad6d",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-004",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Cada cuántas horas de uso debe programarse el mantenimiento de un equipo?",
+   "justification": "La fuente propone mantenimiento por horas de uso sin fijar el intervalo.",
+   "proposed_default": {
+    "supuesto": "[Sugerencia del modelo] El intervalo de horas de uso para el mantenimiento se define por equipo al configurarlo."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "No acepta el supuesto: mantenimiento por horas o por fecha es una contradicción entre fuentes; se decide en la Fase 2.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "052ab8dd-ac3d-4603-b0a2-13823b513f9a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "1",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "Q-005",
+    "fuente_id": "entrevista-laboratorista"
+   },
+   "source_agent": "r-elicitador",
+   "question": "¿Qué estructura y columnas debe tener el archivo Excel para la carga masiva del inventario?",
+   "justification": "La fuente enumera algunos campos pero no define la estructura completa del archivo.",
+   "proposed_default": {
+    "supuesto": "[Fuente: Ahí tengo cada bien con su código, marca, modelo, serie y donde está en el laboratorio] El archivo Excel de carga masiva incluye una fila por equipo con las columnas código, marca, modelo, serie, ubicación y código de activo."
+   },
+   "date": "2026-11-24 11:49:48.140000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Una fila por equipo con columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "e64475b8-1a60-4e26-9b66-7bf988a13a64",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-001",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Alcance de facultades en la puesta en marcha: una fuente limita el sistema a la Facultad de Ingeniería como piloto, otra exige servicio a todas las facultades desde su puesta en marcha y otra indica que Ingeniería será la primera unidad en usarlo. ¿Cuál es el alcance?",
+   "justification": "Tres fuentes fijan alcances incompatibles para la puesta en marcha.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "152ed8b7-456f-41b4-a817-ebedfd476395",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-002",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Momento de la integración con el sistema de activos fijos: una fuente la exige desde la primera fase y otra la ubica en una segunda etapa, fuera de la etapa inicial. ¿Cuándo se integra?",
+   "justification": "Dos fuentes ubican la integración en momentos distintos.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "b7069ef4-c925-41f1-8653-3f1a5ea5dc55",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-003",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Número de categorías de clasificación de equipos: una fuente define tres categorías (uso exclusivo, prestable, restringido) y otra define dos (uso exclusivo y de llevar). ¿Cuántas categorías hay?",
+   "justification": "Las fuentes difieren en el número y nombre de categorías.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "e1ac9ac4-d124-4688-9c1d-0a1a368ec655",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Plazo de préstamo de equipos que se pueden llevar: una fuente fija siete (7) días y otra tres (3) días. ¿Cuál es el plazo?",
+   "justification": "Dos fuentes fijan plazos distintos.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "72c072d5-4375-4cd6-bf47-a56cc7f7925b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-005",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Límite de préstamos simultáneos por persona: una fuente fija tres (3) y otra un (1) equipo por estudiante. ¿Cuál es el límite?",
+   "justification": "Dos fuentes fijan límites distintos.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "49b246d2-e371-4b21-bb9b-5e1fa5c2c6c3",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-006",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Criterio de programación del mantenimiento preventivo: una fuente lo programa por fecha/calendario y otra por horas de uso. ¿Cuál es el criterio?",
+   "justification": "Dos fuentes fijan criterios incompatibles; además la pregunta Q-004 de la entrevista al laboratorista quedó diferida a esta fase.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "08aa7580-d797-4144-9422-0c159e45322b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Tipo de aplicación: una fuente exige app móvil nativa y otra aplicación web adaptable, no nativa. ¿Qué tipo de aplicación es?",
+   "justification": "Dos fuentes exigen tipos de aplicación incompatibles.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "7af90b05-ec60-460f-8f54-5aeb9d43994a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-008",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Disponibilidad del sistema: una fuente exige disponibilidad 24/7 y otra solo en el horario de atención (7h-19h). ¿Cuál es la disponibilidad?",
+   "justification": "Dos fuentes fijan disponibilidades incompatibles.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "61592ec0-c1a6-44e5-a0d0-818c8e04e4ce",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-009",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Quién registra la devolución de equipos: una fuente indica que la registra el personal del laboratorio y otra permite que los estudiantes la registren fuera del horario de atención de los técnicos. ¿Quién la registra?",
+   "justification": "Dos fuentes atribuyen la devolución a actores distintos.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "3d78324e-4655-4e7d-b685-213af221e8b6",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "T-001",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Terminología: ¿«jefe de laboratorio» y «responsable de laboratorio» se refieren al mismo concepto? Propuesta: «jefe de laboratorio».",
+   "justification": "Dos variantes para un mismo rol; el término canónico lo decide el usuario.",
+   "proposed_default": {
+    "supuesto": "Conservar ambos términos como conceptos distintos."
+   },
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "4b849cdd-78ef-4ce0-be19-7bd6aa2aae08",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "T-002",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Terminología: ¿«laboratorista» y «técnico de laboratorio» se refieren al mismo concepto? Propuesta: «técnico de laboratorio».",
+   "justification": "Dos variantes para un mismo rol; el término canónico lo decide el usuario.",
+   "proposed_default": {
+    "supuesto": "Conservar ambos términos como conceptos distintos."
+   },
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "1e2c47ce-469b-4b11-a546-80738957672b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "T-003",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Terminología: ¿«equipo», «activo» y «bien» se refieren al mismo concepto? Propuesta: «equipo».",
+   "justification": "Tres variantes para un mismo concepto; el término canónico lo decide el usuario.",
+   "proposed_default": {
+    "supuesto": "Conservar ambos términos como conceptos distintos."
+   },
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "1e1a8fb3-7962-4024-bbe2-75315b2a514b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "T-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Terminología: ¿«prestable», «de llevar» y «que se pueden llevar a casa» se refieren al mismo concepto? Propuesta: «prestable».",
+   "justification": "Tres variantes para un mismo concepto; el término canónico lo decide el usuario.",
+   "proposed_default": {
+    "supuesto": "Conservar ambos términos como conceptos distintos."
+   },
+   "date": "2026-11-24 12:02:03.796000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "4490e750-6214-4bce-813d-ab8439a5446f",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-001",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Alcance de facultades en la puesta en marcha: una fuente limita el sistema a la Facultad de Ingeniería como piloto, otra exige servicio a todas las facultades desde su puesta en marcha y otra indica que Ingeniería será la primera unidad en usarlo. ¿Cuál es el alcance?",
+   "justification": "Tres fuentes fijan alcances incompatibles para la puesta en marcha.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "c) Todas las facultades, empezando por Ingeniería como primera unidad.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "0bf0d0d3-d9f4-4e9e-8673-fd975e5b60d9",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-002",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Momento de la integración con el sistema de activos fijos: una fuente la exige desde la primera fase y otra la ubica en una segunda etapa, fuera de la etapa inicial. ¿Cuándo se integra?",
+   "justification": "Dos fuentes ubican la integración en momentos distintos.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) Desde la primera fase.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "b285712c-424d-47c6-bf3e-316e86270e0e",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-003",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Número de categorías de clasificación de equipos: una fuente define tres categorías (uso exclusivo, prestable, restringido) y otra define dos (uso exclusivo y de llevar). ¿Cuántas categorías hay?",
+   "justification": "Las fuentes difieren en el número y nombre de categorías.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) Tres categorías: uso exclusivo en el laboratorio, de llevar y restringido.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "384b9f39-dc09-4f81-b366-ac16a4777f17",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Plazo de préstamo de equipos que se pueden llevar: una fuente fija siete (7) días y otra tres (3) días. ¿Cuál es el plazo?",
+   "justification": "Dos fuentes fijan plazos distintos.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) 7 días, igual para todos los laboratorios; es la regla que fija el jefe para unificar criterios.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "12cd5174-41a1-4a89-9f70-44b57216411e",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-005",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Límite de préstamos simultáneos por persona: una fuente fija tres (3) y otra un (1) equipo por estudiante. ¿Cuál es el límite?",
+   "justification": "Dos fuentes fijan límites distintos.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) 3 equipos simultáneos por persona.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "d843b198-9916-47c6-be43-2be129888928",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-006",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Criterio de programación del mantenimiento preventivo: una fuente lo programa por fecha/calendario y otra por horas de uso. ¿Cuál es el criterio?",
+   "justification": "Dos fuentes fijan criterios incompatibles; además la pregunta Q-004 de la entrevista al laboratorista quedó diferida a esta fase.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "c) Ambos. El mantenimiento preventivo se programa por fecha (anual o semestral) para cada equipo, según lo que defina el técnico. Además, para los equipos a los que el técnico asigne un umbral de horas de uso, el sistema cuenta las horas acumuladas y avisa al técnico cuando se alcanza ese umbral.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "e41990d2-9a5e-42dc-b669-0c7809a653c5",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Tipo de aplicación: una fuente exige app móvil nativa y otra aplicación web adaptable, no nativa. ¿Qué tipo de aplicación es?",
+   "justification": "Dos fuentes exigen tipos de aplicación incompatibles.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "b) Aplicación web adaptable al celular, no nativa. Esto no se debe modelar, no es un requisito que derive a un caso de uso.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "08d11ad8-3ec6-4933-b3bd-5007fad2bade",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-008",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Disponibilidad del sistema: una fuente exige disponibilidad 24/7 y otra solo en el horario de atención (7h-19h). ¿Cuál es la disponibilidad?",
+   "justification": "Dos fuentes fijan disponibilidades incompatibles.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) 24/7.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "81e245c1-43e8-499a-8d09-db13ade20efd",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "C-009",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Quién registra la devolución de equipos: una fuente indica que la registra el personal del laboratorio y otra permite que los estudiantes la registren fuera del horario de atención de los técnicos. ¿Quién la registra?",
+   "justification": "Dos fuentes atribuyen la devolución a actores distintos.",
+   "proposed_default": null,
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) Solo el personal del laboratorio. Al recibir el equipo debe verificar que esté completo y su estado, porque de eso dependen el registro de daños y el bloqueo.",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "9439b254-eb0d-48eb-b036-50f5c2029ab5",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "T-001",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Terminología: ¿«jefe de laboratorio» y «responsable de laboratorio» se refieren al mismo concepto? Propuesta: «jefe de laboratorio».",
+   "justification": "Dos variantes para un mismo rol; el término canónico lo decide el usuario.",
+   "proposed_default": {
+    "supuesto": "Conservar ambos términos como conceptos distintos."
+   },
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) Son lo mismo: usar «jefe de laboratorio».",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "ed5bc2e5-3b6e-4368-942a-0c5fbd5aceaa",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "T-002",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Terminología: ¿«laboratorista» y «técnico de laboratorio» se refieren al mismo concepto? Propuesta: «técnico de laboratorio».",
+   "justification": "Dos variantes para un mismo rol; el término canónico lo decide el usuario.",
+   "proposed_default": {
+    "supuesto": "Conservar ambos términos como conceptos distintos."
+   },
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) Son lo mismo: usar «técnico de laboratorio».",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "e9329f56-a5e6-4d2f-a081-c8b6ee62b65b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "T-003",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Terminología: ¿«equipo», «activo» y «bien» se refieren al mismo concepto? Propuesta: «equipo».",
+   "justification": "Tres variantes para un mismo concepto; el término canónico lo decide el usuario.",
+   "proposed_default": {
+    "supuesto": "Conservar ambos términos como conceptos distintos."
+   },
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "a) Son lo mismo: usar «equipo».",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "fef500da-389b-4d6a-a834-7c95386466c5",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "2",
+   "kind": "conflict",
+   "subject_ref": {
+    "kind": "conflict",
+    "key": "T-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-analista",
+   "question": "Terminología: ¿«prestable», «de llevar» y «que se pueden llevar a casa» se refieren al mismo concepto? Propuesta: «prestable».",
+   "justification": "Tres variantes para un mismo concepto; el término canónico lo decide el usuario.",
+   "proposed_default": {
+    "supuesto": "Conservar ambos términos como conceptos distintos."
+   },
+   "date": "2026-11-24 12:20:09.802000",
+   "iteration": 2,
+   "decision": {
+    "answer": "b) Son lo mismo: usar «de llevar».",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "53f72ecc-029b-42db-94fc-442d914e4852",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "AREAS",
+    "fuente_id": null
+   },
+   "source_agent": "r-use-case-modelador",
+   "question": "Confirma las áreas funcionales del sistema (cada una es un candidato a microservicio). El modelo tiene 22 casos de uso agrupados en 6 áreas: Inventario (UC-002, UC-003); Préstamos (UC-004, UC-005, UC-006, UC-007, UC-008, UC-009); Reservas y solicitudes (UC-010, UC-011, UC-021); Mantenimiento y daños (UC-012, UC-013, UC-014); Reportes (UC-015, UC-016, UC-017, UC-018, UC-019, UC-020); Usuarios y seguridad (UC-001, UC-022).",
+   "justification": "La cantidad y los nombres de las áreas condicionan cómo se partirá el sistema en microservicios; es una decisión de negocio que toma una persona.",
+   "proposed_default": {
+    "areas": [
+     {
+      "nombre": "Inventario",
+      "descripcion": "Gestión del inventario de equipos de laboratorio, sus categorías y sus etiquetas QR.",
+      "casos": [
+       "UC-002",
+       "UC-003"
+      ]
+     },
+     {
+      "nombre": "Préstamos",
+      "descripcion": "Registro de préstamos, retiro de equipos reservados, devoluciones y control de pendientes.",
+      "casos": [
+       "UC-004",
+       "UC-005",
+       "UC-006",
+       "UC-007",
+       "UC-008",
+       "UC-009"
+      ]
+     },
+     {
+      "nombre": "Reservas y solicitudes",
+      "descripcion": "Reserva anticipada de equipos y espacios, liberación de reservas no retiradas y gestión de solicitudes de uso de laboratorios.",
+      "casos": [
+       "UC-010",
+       "UC-011",
+       "UC-021"
+      ]
+     },
+     {
+      "nombre": "Mantenimiento y daños",
+      "descripcion": "Programación y registro de mantenimientos, avisos de mantenimiento preventivo y registro y atención de daños de equipos.",
+      "casos": [
+       "UC-012",
+       "UC-013",
+       "UC-014"
+      ]
+     },
+     {
+      "nombre": "Reportes",
+      "descripcion": "Generación de reportes e indicadores y consulta de registros y consolidados.",
+      "casos": [
+       "UC-015",
+       "UC-016",
+       "UC-017",
+       "UC-018",
+       "UC-019",
+       "UC-020"
+      ]
+     },
+     {
+      "nombre": "Usuarios y seguridad",
+      "descripcion": "Autenticación de usuarios, determinación de su rol y validación de docentes y técnicos.",
+      "casos": [
+       "UC-001",
+       "UC-022"
+      ]
+     }
+    ]
+   },
+   "date": "2026-11-24 12:31:58.867000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "fdaf386b-508e-4ada-9cbd-3565958a4612",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "requirement",
+    "key": "AREAS",
+    "fuente_id": null
+   },
+   "source_agent": "r-use-case-modelador",
+   "question": "Confirma las áreas funcionales del sistema (cada una es un candidato a microservicio). El modelo tiene 22 casos de uso agrupados en 6 áreas: Inventario (UC-002, UC-003); Préstamos (UC-004, UC-005, UC-006, UC-007, UC-008, UC-009); Reservas y solicitudes (UC-010, UC-011, UC-021); Mantenimiento y daños (UC-012, UC-013, UC-014); Reportes (UC-015, UC-016, UC-017, UC-018, UC-019, UC-020); Usuarios y seguridad (UC-001, UC-022).",
+   "justification": "La cantidad y los nombres de las áreas condicionan cómo se partirá el sistema en microservicios; es una decisión de negocio que toma una persona.",
+   "proposed_default": {
+    "areas": [
+     {
+      "nombre": "Inventario",
+      "descripcion": "Gestión del inventario de equipos de laboratorio, sus categorías y sus etiquetas QR.",
+      "casos": [
+       "UC-002",
+       "UC-003"
+      ]
+     },
+     {
+      "nombre": "Préstamos",
+      "descripcion": "Registro de préstamos, retiro de equipos reservados, devoluciones y control de pendientes.",
+      "casos": [
+       "UC-004",
+       "UC-005",
+       "UC-006",
+       "UC-007",
+       "UC-008",
+       "UC-009"
+      ]
+     },
+     {
+      "nombre": "Reservas y solicitudes",
+      "descripcion": "Reserva anticipada de equipos y espacios, liberación de reservas no retiradas y gestión de solicitudes de uso de laboratorios.",
+      "casos": [
+       "UC-010",
+       "UC-011",
+       "UC-021"
+      ]
+     },
+     {
+      "nombre": "Mantenimiento y daños",
+      "descripcion": "Programación y registro de mantenimientos, avisos de mantenimiento preventivo y registro y atención de daños de equipos.",
+      "casos": [
+       "UC-012",
+       "UC-013",
+       "UC-014"
+      ]
+     },
+     {
+      "nombre": "Reportes",
+      "descripcion": "Generación de reportes e indicadores y consulta de registros y consolidados.",
+      "casos": [
+       "UC-015",
+       "UC-016",
+       "UC-017",
+       "UC-018",
+       "UC-019",
+       "UC-020"
+      ]
+     },
+     {
+      "nombre": "Usuarios y seguridad",
+      "descripcion": "Autenticación de usuarios, determinación de su rol y validación de docentes y técnicos.",
+      "casos": [
+       "UC-001",
+       "UC-022"
+      ]
+     }
+    ]
+   },
+   "date": "2026-11-24 12:57:45.928000",
+   "iteration": 2,
+   "decision": {
+    "answer": "Apruebo las 6 áreas, con estos cambios en el modelo: 1) Elimina las 17 relaciones INCLUDE hacia UC-001 Autenticar usuario: autenticarse es una precondición de los casos, no un comportamiento incluido. 2) Reemplaza el actor «Personal del laboratorio» por «Técnico de laboratorio» (decisiones T-002 y C-009). 3) Divide UC-002 en «Registrar equipo en inventario» (alta y edición de un equipo con categoría y código de activo; conserva el historial) y «Cargar inventario inicial desde Excel» (carga masiva). Ambos en Inventario. 4) Divide UC-012 en «Registrar daño de equipo» (extiende la devolución cuando el equipo vuelve dañado; asigna la responsabilidad por mal uso y retira de circulación el equipo con daño total) y «Cerrar caso de daño» (el técnico lo cierra y se levanta el bloqueo de préstamos). Ambos en Mantenimiento. 5) Divide UC-013 en «Programar mantenimiento preventivo» (fecha anual o semestral y, si corresponde, umbral de horas de uso) y «Registrar mantenimiento realizado» (quién lo hizo, costo y estado). UC-014 avisa al técnico tanto 7 días antes de la fecha como cuando las horas acumuladas alcanzan el umbral. Todos en Mantenimiento. 6) Elimina UC-021: asigna REQ-C-058 a UC-010 Reservar equipos y espacios (si no hay equipos disponibles, la solicitud se registra como rechazada; no hay aprobación de reservas, decisión 17 de la Fase 1). 7) Renombra UC-019 a «Consultar historial de préstamos del laboratorio» (todos los préstamos, incluidos los cerrados, consultados por el jefe de laboratorio); UC-008 queda solo con los pendientes de devolución. 8) En UC-006, la aprobación es «desde el celular», no «desde la aplicación móvil» (decisión C-007: aplicación web). 9) Renombra las áreas «Reservas y solicitudes» a «Reservas», «Mantenimiento y daños» a «Mantenimiento» (su descripción sigue incluyendo el registro y cierre de daños) y «Usuarios y seguridad» a «Autenticacion».",
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "df3474d9-d500-4861-a5e5-475b30293924",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-001",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-001 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "fa165970-0df2-4811-941f-88bb4e9dc607",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-003",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-003 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "96061d37-c082-4028-8a0a-e1b07f833c24",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-004 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "f7b9500f-ddda-4265-b6d4-dfe9f239c1fe",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-005",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-005 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "d3d853f1-0469-4027-896e-8d8414d9044a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-006",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-006 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "36035758-faae-4815-94eb-995963e638dd",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-007 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "0e5ce741-b5bb-4aea-a924-203140fa1555",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-008",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-008 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "9c68cc80-9021-45d3-9b8b-da1731f1989a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-009",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-009 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "4f01eb0d-be6b-49aa-b97d-9bf89ace6d6e",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-010",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-010 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "48ac0f43-cf21-4816-b93e-c593e5d28e6c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-011",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-011 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "4af8562d-0bb7-4764-9bd1-d545e6bfc1a8",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-014",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-014 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "ab00b3c7-84c7-4af2-9244-8c9861610500",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-015",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-015 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "c531464f-ccf7-43fd-aad7-d9f28dde2124",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-016",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-016 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "cb97cb98-d86b-4161-88a5-f092c436da92",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-017",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-017 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "6637120f-dd8b-487e-859a-612de90b38c6",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-018",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-018 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "69b23abe-7fa0-446e-b99d-e1b895b5d42f",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-019",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-019 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "c60d95de-6946-451e-9645-d7377f3bc077",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-020",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-020 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "de0326f4-8d4f-494a-83bd-cee159a54f3a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-022",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-022 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "b839dccb-4dc7-4072-9b33-c6b506d343a2",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-023",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-023 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "a587fd96-1019-4e2f-ae58-09faff958805",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-024",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-024 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "c3f4adb0-35d3-40d1-a013-f56be94d0f95",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-025",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-025 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "1a206993-4026-47c7-8c34-51d510bff8ab",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-026",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-026 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "018d0d12-4d69-4ea1-93b4-11143d827140",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-027",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-027 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "8e33f6d7-d238-4d85-8dbe-3722731b3d52",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-028",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-028 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:00:30.188000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "9dc2aafa-5db1-49ff-810d-e37989f484aa",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-001",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-001 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "actor",
+      "value": "Estudiante, Docente, Técnico de laboratorio, Jefe de laboratorio y Autoridad de facultad especializan (generalización) al actor Usuario."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "77945087-ff7f-406c-9f23-3f56fe117995",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-003",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-003 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "02ccee1f-1d18-4fb7-87be-78bf8c07c8f1",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-004 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "include",
+      "value": "Agregar INCLUDE hacia «Consultar disponibilidad de equipos» (el préstamo debe verificar que el equipo no esté prestado, en mantenimiento ni fuera de circulación)."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "6cfc0cc8-d85b-41b5-9185-e7dd318fbefe",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-005",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-005 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "e318488b-1dcc-4b62-80d9-df5e07a3793b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-006",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-006 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "ce6e4674-9c16-4b42-8618-a3be4e1ab52b",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-007 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "req_ids",
+      "value": "Agregar REQ-C-020 (la devolución levanta el bloqueo por atraso) y REQ-C-029 (acumula las horas de uso del préstamo)."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "77c41ac1-5355-4888-b583-02f731cb9632",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-008",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-008 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "actor",
+      "value": "Agregar como actores al Jefe de laboratorio y al Docente."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "6705e040-d548-41a7-9de3-bbb3ae5fe579",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-009",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-009 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "b918b374-3cfe-4db5-9da9-fd95675d2094",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-010",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-010 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "actor",
+      "value": "Agregar al Estudiante como actor (el documento de alcance prevé que los usuarios, incluidos los estudiantes, aparten equipos y espacios)."
+     },
+     {
+      "field": "include",
+      "value": "Agregar INCLUDE hacia «Consultar disponibilidad de equipos»."
+     },
+     {
+      "field": "req_ids",
+      "value": "Quitar REQ-C-046, que pasa al caso nuevo."
+     },
+     {
+      "field": "crear",
+      "value": "Crear caso «Consultar disponibilidad de equipos» en el área Inventario, con REQ-C-046 y actores Técnico de laboratorio, Docente y Estudiante: muestra si cada equipo está disponible, prestado, en mantenimiento o fuera de circulación (dado de baja)."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "49c3d0b2-75fc-4e14-9fa9-9d2ed9a41f48",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-011",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-011 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "901e8e6f-b9d1-4674-8467-6e73f9b93834",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-014",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-014 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "72a057ce-a1c7-461e-928d-5f9c11924339",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-015",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-015 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "6ac4a0e6-2091-4be2-8014-caa6f72d897c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-016",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-016 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "a544cc0f-c53a-4bdb-abb2-63d87f05f2fa",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-017",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-017 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "25343433-8da9-4364-82ee-327a0f85c29c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-018",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-018 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "0c62f12a-ee44-4dc3-96c8-88ff5a250320",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-019",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-019 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "b201e8f4-f2a6-4dc7-894e-d703c867d330",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-020",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-020 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "descripcion",
+      "value": "Permite a la autoridad de facultad consultar el consolidado de préstamos, uso, daños y mantenimiento de todos los laboratorios de la facultad."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "2a7944b2-d101-47a6-91c5-46371ee7fde3",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-022",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-022 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "7ca8394e-9c61-470f-8aa2-2e8999ab4e9e",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-023",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-023 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "27cbce1f-4de1-40dd-85ce-c5a8a3657852",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-024",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-024 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "actor",
+      "value": "Agregar al Técnico de laboratorio como actor principal."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "f1c69ddd-fdd9-42c7-89c8-2ee08a2f468f",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-025",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-025 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "653e1666-11a6-4775-abc9-4f976c5e4da1",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-026",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-026 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "18f5dbed-cf7b-4410-bd07-3a4a5beed7cc",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-027",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-027 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "req_ids",
+      "value": "Quitar REQ-C-029; conserva REQ-C-078 y REQ-C-079."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "ca58ca61-1c90-4b6c-9711-f477346e3338",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-028",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-028 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:16:45.690000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "5bdba393-8533-4cf6-b012-90b4764ef605",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-001",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-001 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "f95d0c6f-424a-4bb0-9722-830dee101fb6",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-004 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "a6752120-1bac-4227-9ff0-7a52fd83a225",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-007 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "5c2069ce-69dc-44b3-b5c4-3bdc9e698f05",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-008",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-008 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "d9e03d89-d83c-4d1d-9dd2-995b44b5d64a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-010",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-010 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "2cc6b2f1-38b2-47d7-bcc4-bc2b1494f3cd",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-020",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-020 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "069e628f-708e-4a36-a904-4e864bd3d491",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-024",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-024 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "ea79d557-ba7c-4d9c-acba-12b3b5959697",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-027",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-027 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "47077053-27a3-46fe-a86d-e30053566a47",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-029",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-029 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:17:52.347000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "9276e993-579b-4f67-be6f-a1ad319dd226",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-001",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-001 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "f19084f9-a9ad-4c54-b0c1-b8a2cbfbcb7d",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-004 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "c804b93a-ed11-43f9-8358-9bbba3b1f84a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-007 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "30bf8023-c618-44f0-8394-be2007f2bd2a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-008",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-008 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "8b811626-0bee-41d2-876a-e99d58bf1f3a",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-010",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-010 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "14d3f9ff-d7ab-4854-9828-3b4498218c0e",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-020",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-020 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "e02a6ce2-ffd2-4224-bd80-736b48705951",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-024",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-024 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "0fa00f72-ac79-47ef-a397-e9c11c4cc637",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-027",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-027 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "b359a25c-0b21-4468-8c4d-feaa98e29558",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "5",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-029",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-029 (modelo de casos de uso): ¿es correcto?",
+   "justification": "Revision humana obligatoria del modelo de casos de uso antes de especificar.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:22:16.250000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "af36fa5a-f89b-430d-96e7-f9512a4b5ebd",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-004 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:27:46.760000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "3465377e-ad78-4e80-9f01-1d3808868cb6",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-010",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-010 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:27:46.760000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "4460cc50-eef9-403e-ae6a-95c98e6dd5f8",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-015",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-015 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:27:46.760000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "fd8723c7-2f7f-4229-956e-38233995cd16",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-022",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-022 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:27:46.760000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "c9486d2b-2e5d-4bfb-8a47-5ac35c77b406",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-025",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-025 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:27:46.760000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "7bb043e1-c299-4918-9ab9-d5eda3a30ca5",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-029",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-029 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:27:46.760000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "0077b36e-c59d-4e62-9047-91e58d584457",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-006",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-006 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:08.444000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "69242d25-9111-41cd-9a55-ca4da1aea598",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-007 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:08.444000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "32ff1800-357d-4844-a177-1bb3e4192f4c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-004 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:20.046000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "exception_flows",
+      "value": "Agregar una excepción en el paso 4: si «Consultar disponibilidad de equipos» indica que el equipo está prestado, en mantenimiento o fuera de circulación, el sistema informa que no está disponible y el caso termina (REQ-C-046)."
+     },
+     {
+      "field": "preconditions",
+      "value": "Quitar la precondición de elegibilidad (REQ-C-019), porque se verifica en el paso 6 con su excepción EF-001."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "4a6280b4-e743-44d4-afdd-a30aaad783b7",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-010",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-010 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:20.046000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "actors",
+      "value": "El caso lo inician el docente o el estudiante (ambos son actores; el documento de alcance prevé que los usuarios, incluidos los estudiantes, aparten equipos y espacios)."
+     },
+     {
+      "field": "preconditions",
+      "value": "El solicitante es docente o estudiante."
+     },
+     {
+      "field": "main_flow",
+      "value": "En el flujo principal, «el solicitante» indica los equipos o espacios con fecha y hora y el sistema consulta la disponibilidad."
+     },
+     {
+      "field": "optional_flows",
+      "value": "La reserva de múltiples unidades para todo un grupo de práctica es un flujo opcional solo del docente (REQ-C-042)."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "bc4ba49d-e069-4110-9257-e9dd11c1fd58",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-015",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-015 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:20.046000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "5730a119-bdc7-4e69-a90a-a72fb42251ba",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-022",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-022 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:20.046000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "1da69313-84cc-43eb-86b2-8e0d90761375",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-025",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-025 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:20.046000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "cdc98ad7-df82-4b8d-bba0-13ab85e4db92",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-029",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-029 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:20.046000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "470863b8-f0d2-4d75-ab03-17a609b02362",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-006",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-006 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:20.046000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "main_flow",
+      "value": "El sistema envía la solicitud al docente o al jefe de laboratorio, que la aprueba desde el celular (aplicación web, decisión C-007; no «aplicación móvil»); REQ-C-045."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "eb89de92-5e97-4c2d-ab97-b81730099877",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-007 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:36:20.046000",
+   "iteration": 2,
+   "decision": {
+    "approved": false,
+    "changes": [
+     {
+      "field": "main_flow",
+      "value": "Agregar un paso: si el préstamo estaba atrasado, al registrar la devolución el sistema levanta el bloqueo de préstamos por atraso de la persona (REQ-C-020)."
+     }
+    ],
+    "via": "batch_exception"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "883d3b22-da18-4f6c-a804-229db0b985e3",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-004 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:39:21.722000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "32752326-1a3b-42c5-aea7-442db72c5251",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-010",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-010 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:39:21.722000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "616b266e-2a4c-4752-9e1e-90162ce57f30",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-006",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-006 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:39:21.722000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "a63eb528-f93c-4904-b0fd-258c35e8293c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-007 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:39:21.722000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "5bc8963b-5f51-473e-bc01-47a95c913091",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-004",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-004 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:40:57.187000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "437c72c2-b0c5-46fa-a084-14cb80169d52",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-010",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-010 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:40:57.187000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "048730f9-7cab-426b-8143-59c4728c8ff6",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-006",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-006 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:40:57.187000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "5a450c98-f5df-498e-b3b0-2c8759241a94",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "requirements",
+   "phase": "6",
+   "kind": "review",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "UC-007",
+    "fuente_id": null
+   },
+   "source_agent": "r-orquestador",
+   "question": "Revise el caso de uso UC-007 (especificacion): ¿es correcto?",
+   "justification": "Revision humana por muestra de la especificacion de casos de uso.",
+   "proposed_default": {
+    "approved": true
+   },
+   "date": "2026-11-24 13:40:57.187000",
+   "iteration": 2,
+   "decision": {
+    "approved": true,
+    "changes": [],
+    "via": "batch_default"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "ffc11c3d-755e-499f-841a-e1f442be1849",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "architecture",
+   "phase": "3",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "PHASE3-PROPOSALS",
+    "fuente_id": null
+   },
+   "source_agent": "d-component-grouping",
+   "question": "¿Qué propuesta de reparto de casos de uso en microservicios adoptamos para la Fase 3? La propuesta por áreas funcionales (6 servicios, Q=0.102, 4 relaciones cruzadas) es la persistida por defecto; la propuesta por clustering (5 servicios, Q=0.245, 0 relaciones cruzadas, Silhouette=0.105) agrupa por parecido semántico y no usa el área. Puedes elegir una tal cual o ajustarla moviendo casos de uso entre grupos.",
+   "justification": "El reparto en microservicios es una decisión de arquitectura con impacto en contratos y acoplamiento; el método ofrece dos propuestas comparables y la persona debe elegir.",
+   "proposed_default": {
+    "default_strategy": "areas",
+    "proposals": [
+     {
+      "strategy": "areas",
+      "run": 2,
+      "n_groups": 6,
+      "sizes": [
+       6,
+       6,
+       5,
+       4,
+       2,
+       2
+      ],
+      "cross_relations": 4,
+      "silhouette": 0.0425,
+      "modularity": 0.102
+     },
+     {
+      "strategy": "clustering",
+      "run": 1,
+      "n_groups": 5,
+      "sizes": [
+       7,
+       7,
+       4,
+       4,
+       3
+      ],
+      "cross_relations": 0,
+      "silhouette": 0.105,
+      "modularity": 0.2449
+     }
+    ]
+   },
+   "date": "2026-11-24 13:53:29.922000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "e3fa6926-e866-4871-8e57-53a199cdcb2c",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "architecture",
+   "phase": "3",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "PHASE3-PROPOSALS",
+    "fuente_id": null
+   },
+   "source_agent": "d-component-grouping",
+   "question": "¿Qué propuesta de reparto de casos de uso en microservicios adoptamos para la Fase 3? La propuesta por áreas funcionales (6 servicios, Q=0.102, 4 relaciones cruzadas) es la persistida por defecto; la propuesta por clustering (5 servicios, Q=0.245, 0 relaciones cruzadas, Silhouette=0.105) agrupa por parecido semántico y no usa el área. Puedes elegir una tal cual o ajustarla moviendo casos de uso entre grupos.",
+   "justification": "El reparto en microservicios es una decisión de arquitectura con impacto en contratos y acoplamiento; el método ofrece dos propuestas comparables y la persona debe elegir.",
+   "proposed_default": {
+    "default_strategy": "areas",
+    "proposals": [
+     {
+      "strategy": "areas",
+      "run": 2,
+      "n_groups": 6,
+      "sizes": [
+       6,
+       6,
+       5,
+       4,
+       2,
+       2
+      ],
+      "cross_relations": 4,
+      "silhouette": 0.0425,
+      "modularity": 0.102
+     },
+     {
+      "strategy": "clustering",
+      "run": 1,
+      "n_groups": 5,
+      "sizes": [
+       7,
+       7,
+       4,
+       4,
+       3
+      ],
+      "cross_relations": 0,
+      "silhouette": 0.105,
+      "modularity": 0.2449
+     }
+    ]
+   },
+   "date": "2026-11-24 13:58:31.750000",
+   "iteration": 2,
+   "decision": {
+    "answer": {
+     "strategy": "areas"
+    },
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  },
+  {
+   "id": "d783e804-600b-45c5-84e5-1f4844fdeab9",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "architecture",
+   "phase": "3",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "PHASE3-DATA",
+    "fuente_id": null
+   },
+   "source_agent": "d-orquestador",
+   "question": "Propiedad y consumo de datos compartidos entre servicios: confirma el dueño de cada dato con varios creadores y valida las dependencias de consumo entre servicios.",
+   "justification": "Tres datos tienen casos de origen en más de un grupo (Préstamo, Reserva, Mantenimiento) y siete datos se consumen entre servicios; el dueño determina el proveedor de los contratos y el alcance de las dependencias.",
+   "proposed_default": {
+    "multiple_creators": [
+     {
+      "object_id": "C-UC-004-d",
+      "name": "Préstamo",
+      "proposed_owner": "GRP-004",
+      "proposed_owner_service": "PrestamosService",
+      "majority": "4/8",
+      "status": "dudoso"
+     },
+     {
+      "object_id": "C-UC-005-d",
+      "name": "Reserva",
+      "proposed_owner": "GRP-004",
+      "proposed_owner_service": "PrestamosService",
+      "majority": "1/2",
+      "status": "dudoso"
+     },
+     {
+      "object_id": "C-UC-014-d",
+      "name": "Mantenimiento",
+      "proposed_owner": "GRP-003",
+      "proposed_owner_service": "MantenimientoService",
+      "majority": "3/4",
+      "status": "probable"
+     }
+    ],
+    "cross_consumption": [
+     {
+      "object_id": "C-UC-025-d",
+      "entity": "Daño",
+      "owner_group": "GRP-003"
+     },
+     {
+      "object_id": "C-UC-003-d",
+      "entity": "Equipo",
+      "owner_group": "GRP-002"
+     },
+     {
+      "object_id": "C-UC-014-d",
+      "entity": "Mantenimiento",
+      "owner_group": "GRP-003"
+     },
+     {
+      "object_id": "C-UC-004-d",
+      "entity": "Préstamo",
+      "owner_group": "GRP-004"
+     },
+     {
+      "object_id": "C-UC-005-d",
+      "entity": "Reserva",
+      "owner_group": "GRP-004"
+     },
+     {
+      "object_id": "C-UC-010-d",
+      "entity": "Solicitud de uso de laboratorio",
+      "owner_group": "GRP-006"
+     },
+     {
+      "object_id": "C-UC-001-d",
+      "entity": "Usuario",
+      "owner_group": "GRP-001"
+     }
+    ]
+   },
+   "date": "2026-11-24 13:59:49.529000",
+   "decision": null,
+   "iteration": 1,
+   "resolution": "PENDING"
+  },
+  {
+   "id": "79c43b91-0da0-4676-bc47-ec2f0dd117f6",
+   "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+   "module": "architecture",
+   "phase": "3",
+   "kind": "question",
+   "subject_ref": {
+    "kind": "use_case",
+    "key": "PHASE3-DATA",
+    "fuente_id": null
+   },
+   "source_agent": "d-orquestador",
+   "question": "Propiedad y consumo de datos compartidos entre servicios: confirma el dueño de cada dato con varios creadores y valida las dependencias de consumo entre servicios.",
+   "justification": "Tres datos tienen casos de origen en más de un grupo (Préstamo, Reserva, Mantenimiento) y siete datos se consumen entre servicios; el dueño determina el proveedor de los contratos y el alcance de las dependencias.",
+   "proposed_default": {
+    "multiple_creators": [
+     {
+      "object_id": "C-UC-004-d",
+      "name": "Préstamo",
+      "proposed_owner": "GRP-004",
+      "proposed_owner_service": "PrestamosService",
+      "majority": "4/8",
+      "status": "dudoso"
+     },
+     {
+      "object_id": "C-UC-005-d",
+      "name": "Reserva",
+      "proposed_owner": "GRP-004",
+      "proposed_owner_service": "PrestamosService",
+      "majority": "1/2",
+      "status": "dudoso"
+     },
+     {
+      "object_id": "C-UC-014-d",
+      "name": "Mantenimiento",
+      "proposed_owner": "GRP-003",
+      "proposed_owner_service": "MantenimientoService",
+      "majority": "3/4",
+      "status": "probable"
+     }
+    ],
+    "cross_consumption": [
+     {
+      "object_id": "C-UC-025-d",
+      "entity": "Daño",
+      "owner_group": "GRP-003"
+     },
+     {
+      "object_id": "C-UC-003-d",
+      "entity": "Equipo",
+      "owner_group": "GRP-002"
+     },
+     {
+      "object_id": "C-UC-014-d",
+      "entity": "Mantenimiento",
+      "owner_group": "GRP-003"
+     },
+     {
+      "object_id": "C-UC-004-d",
+      "entity": "Préstamo",
+      "owner_group": "GRP-004"
+     },
+     {
+      "object_id": "C-UC-005-d",
+      "entity": "Reserva",
+      "owner_group": "GRP-004"
+     },
+     {
+      "object_id": "C-UC-010-d",
+      "entity": "Solicitud de uso de laboratorio",
+      "owner_group": "GRP-006"
+     },
+     {
+      "object_id": "C-UC-001-d",
+      "entity": "Usuario",
+      "owner_group": "GRP-001"
+     }
+    ]
+   },
+   "date": "2026-11-24 14:07:50.154000",
+   "iteration": 2,
+   "decision": {
+    "answer": {
+     "owners": [
+      {
+       "object_id": "C-UC-004-d",
+       "owner_group": "GRP-004"
+      },
+      {
+       "object_id": "C-UC-005-d",
+       "owner_group": "GRP-006"
+      },
+      {
+       "object_id": "C-UC-014-d",
+       "owner_group": "GRP-003"
+      }
+     ],
+     "consumption_confirmed": true
+    },
+    "via": "user_answer"
+   },
+   "resolution": "RESOLVED"
+  }
+ ]
+}

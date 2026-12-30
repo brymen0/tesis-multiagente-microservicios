@@ -1,0 +1,287 @@
+{
+  "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+  "requisitos": [
+    {
+      "id": "REQ-C-006",
+      "texto": "El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-008",
+      "texto": "El sistema debe mantener el inventario de los equipos de cada laboratorio, controlando su ubicación y su estado, y registrando para cada equipo su código, marca, modelo, número de serie, ubicación, código de activo (tomado de la lista proporcionada por el área financiera) y una fotografía.",
+      "area": "Inventario",
+      "caso_de_uso": "UC-023"
+    },
+    {
+      "id": "REQ-C-009",
+      "texto": "El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.",
+      "area": "Inventario",
+      "caso_de_uso": "UC-024"
+    },
+    {
+      "id": "REQ-C-010",
+      "texto": "El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.",
+      "area": "Inventario",
+      "caso_de_uso": "UC-023"
+    },
+    {
+      "id": "REQ-C-012",
+      "texto": "El sistema debe clasificar cada equipo del inventario en una de tres categorías: equipos de uso exclusivo en el laboratorio, equipos de llevar y equipos restringidos que requieren autorización del jefe de laboratorio o del docente.",
+      "area": "Inventario",
+      "caso_de_uso": "UC-023"
+    },
+    {
+      "id": "REQ-C-014",
+      "texto": "El sistema debe impedir el préstamo para llevar a casa de los equipos de uso exclusivo en el laboratorio.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-015",
+      "texto": "El sistema debe establecer un plazo de préstamo de siete (7) días para los equipos de la categoría de llevar.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-017",
+      "texto": "El sistema debe limitar a un máximo de tres (3) préstamos simultáneos por persona, sin variación del límite por tipo de equipo en esta etapa.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-019",
+      "texto": "El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-020",
+      "texto": "El sistema debe bloquear de inmediato la solicitud de nuevos préstamos a una persona (estudiante) que tenga un atraso de devolución o un daño sin resolver, y debe mantener el bloqueo hasta que el técnico cierre el caso.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-021",
+      "texto": "El sistema debe asignar la responsabilidad del daño a la persona que lo ocasionó cuando el daño se deba a mal uso del equipo.",
+      "area": "Mantenimiento",
+      "caso_de_uso": "UC-025"
+    },
+    {
+      "id": "REQ-C-022",
+      "texto": "El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.",
+      "area": "Mantenimiento",
+      "caso_de_uso": "UC-025"
+    },
+    {
+      "id": "REQ-C-023",
+      "texto": "El sistema debe retirar de circulación un equipo que se dañe por completo, de modo que deje de prestarse y no aparezca como disponible.",
+      "area": "Mantenimiento",
+      "caso_de_uso": "UC-025"
+    },
+    {
+      "id": "REQ-C-024",
+      "texto": "El sistema debe conservar el historial de un equipo aunque este haya salido de circulación, para poder justificar la compra de un reemplazo.",
+      "area": "Inventario",
+      "caso_de_uso": "UC-023"
+    },
+    {
+      "id": "REQ-C-027",
+      "texto": "El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.",
+      "area": "Mantenimiento",
+      "caso_de_uso": "UC-014"
+    },
+    {
+      "id": "REQ-C-028",
+      "texto": "El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.",
+      "area": "Mantenimiento",
+      "caso_de_uso": "UC-028"
+    },
+    {
+      "id": "REQ-C-029",
+      "texto": "El sistema debe contar las horas de uso de los equipos.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-007"
+    },
+    {
+      "id": "REQ-C-030",
+      "texto": "El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.",
+      "area": "Reportes",
+      "caso_de_uso": "UC-015"
+    },
+    {
+      "id": "REQ-C-031",
+      "texto": "El sistema debe generar un reporte del nivel de uso de cada equipo en un periodo determinado.",
+      "area": "Reportes",
+      "caso_de_uso": "UC-016"
+    },
+    {
+      "id": "REQ-C-032",
+      "texto": "El sistema debe generar un reporte de los equipos que tienen el mantenimiento vencido.",
+      "area": "Reportes",
+      "caso_de_uso": "UC-017"
+    },
+    {
+      "id": "REQ-C-033",
+      "texto": "El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.",
+      "area": "Reportes",
+      "caso_de_uso": "UC-018"
+    },
+    {
+      "id": "REQ-C-034",
+      "texto": "El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.",
+      "area": "Reportes",
+      "caso_de_uso": "UC-018"
+    },
+    {
+      "id": "REQ-C-036",
+      "texto": "El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.",
+      "area": "Reportes",
+      "caso_de_uso": "UC-015"
+    },
+    {
+      "id": "REQ-C-039",
+      "texto": "El sistema debe permitir al jefe de laboratorio consultar los registros del laboratorio.",
+      "area": "Reportes",
+      "caso_de_uso": "UC-019"
+    },
+    {
+      "id": "REQ-C-041",
+      "texto": "El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.",
+      "area": "Autenticacion",
+      "caso_de_uso": "UC-001"
+    },
+    {
+      "id": "REQ-C-042",
+      "texto": "El sistema debe permitir a los usuarios (docentes) apartar/reservar equipos y espacios con anticipación, registrando la reserva con la fecha y hora de uso previstas y dejándola confirmada; el docente puede reservar en una sola operación múltiples unidades de equipos para todo un grupo de estudiantes.",
+      "area": "Reservas",
+      "caso_de_uso": "UC-010"
+    },
+    {
+      "id": "REQ-C-043",
+      "texto": "El sistema debe liberar automáticamente una reserva no retirada dentro de los 30 minutos posteriores a la hora reservada, dejando el equipo disponible para otros.",
+      "area": "Reservas",
+      "caso_de_uso": "UC-011"
+    },
+    {
+      "id": "REQ-C-044",
+      "texto": "El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.",
+      "area": "Reservas",
+      "caso_de_uso": "UC-010"
+    },
+    {
+      "id": "REQ-C-045",
+      "texto": "El sistema debe impedir el préstamo de un equipo restringido (categoría 'restringido' del inventario, p. ej. el generador de señales) sin la autorización previa del jefe de laboratorio o del docente; debe enviar al docente la solicitud de préstamo del equipo restringido y permitirle aprobarla desde la aplicación móvil.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-046",
+      "texto": "El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.",
+      "area": "Inventario",
+      "caso_de_uso": "UC-029"
+    },
+    {
+      "id": "REQ-C-047",
+      "texto": "El sistema debe ofrecer una pantalla/consulta de pendientes de devolución que liste los equipos actualmente prestados (incluidos los que ya debían haberse devuelto), quién los tiene y hasta cuándo deben devolverse, para todo el laboratorio.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-008"
+    },
+    {
+      "id": "REQ-C-048",
+      "texto": "El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-009"
+    },
+    {
+      "id": "REQ-C-055",
+      "texto": "El sistema debe integrarse con el directorio institucional para las cuentas @ucuenca; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.",
+      "area": "Autenticacion",
+      "caso_de_uso": "UC-001"
+    },
+    {
+      "id": "REQ-C-056",
+      "texto": "El sistema debe integrarse con el sistema académico para validar matrícula, carrera y asignaturas; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-057",
+      "texto": "El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.",
+      "area": "Autenticacion",
+      "caso_de_uso": "UC-022"
+    },
+    {
+      "id": "REQ-C-058",
+      "texto": "El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.",
+      "area": "Reservas",
+      "caso_de_uso": "UC-010"
+    },
+    {
+      "id": "REQ-C-059",
+      "texto": "El sistema debe permitir agrupar varios componentes en un kit y prestarlos como una sola unidad, registrando los componentes que conforman cada kit para poder verificar su completitud al momento de la devolución.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-060",
+      "texto": "El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-061",
+      "texto": "El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-062",
+      "texto": "El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-005"
+    },
+    {
+      "id": "REQ-C-063",
+      "texto": "El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-007"
+    },
+    {
+      "id": "REQ-C-065",
+      "texto": "El sistema debe generar e imprimir desde el propio sistema etiquetas QR para cada equipo.",
+      "area": "Inventario",
+      "caso_de_uso": "UC-003"
+    },
+    {
+      "id": "REQ-C-066",
+      "texto": "El sistema debe permitir leer las etiquetas QR (código adherido) de los equipos mediante la cámara del celular.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-067",
+      "texto": "El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.",
+      "area": "Préstamos",
+      "caso_de_uso": "UC-004"
+    },
+    {
+      "id": "REQ-C-078",
+      "texto": "El sistema debe programar el mantenimiento preventivo por fecha (anual o semestral) para cada equipo, según lo que defina el técnico de laboratorio.",
+      "area": "Mantenimiento",
+      "caso_de_uso": "UC-027"
+    },
+    {
+      "id": "REQ-C-079",
+      "texto": "Para los equipos a los que el técnico de laboratorio asigne un umbral de horas de uso, el sistema debe contar las horas acumuladas y avisar al técnico de laboratorio cuando se alcance ese umbral.",
+      "area": "Mantenimiento",
+      "caso_de_uso": "UC-014"
+    },
+    {
+      "id": "REQ-C-080",
+      "texto": "El decano o vicedecano (actor 'Autoridad de facultad') debe consultar el consolidado de la facultad.",
+      "area": "Reportes",
+      "caso_de_uso": "UC-020"
+    }
+  ]
+}

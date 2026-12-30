@@ -1,0 +1,32 @@
+{
+  "ucm": {
+    "use_cases": [
+      { "id_uc": "UC-001", "nombre": "Agendar cita" },
+      { "id_uc": "UC-002", "nombre": "Validar disponibilidad del profesional" },
+      { "id_uc": "UC-003", "nombre": "Registrar en lista de espera" }
+    ],
+    "relationships": [
+      { "type": "ASSOCIATION", "source_id": "ACT-001", "target_id": "UC-001", "condition": null }
+    ]
+  },
+  "specs": [
+    {
+      "id_uc": "UC-001",
+      "name": "Agendar cita",
+      "relationships": [
+        { "type": "include", "related_uc_id": "UC-002", "condition": null, "triggered_at_step": 1 },
+        { "type": "extend", "related_uc_id": "UC-003", "condition": "no hay cupo disponible", "triggered_at_step": 2 }
+      ]
+    }
+  ],
+  "phase3": {
+    "phase3_grouping": [
+      { "group_id": "GRP-001", "service_name": "AgendaService", "use_case_ids": ["UC-001"] },
+      { "group_id": "GRP-002", "service_name": "ProfesionalesService", "use_case_ids": ["UC-002"] },
+      { "group_id": "GRP-003", "service_name": "ListaEsperaService", "use_case_ids": ["UC-003"] }
+    ]
+  },
+  "phase4": {},
+  "units": [],
+  "designs": []
+}

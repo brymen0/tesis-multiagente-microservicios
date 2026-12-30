@@ -1,0 +1,32 @@
+{
+  "_comentario": "Configuracion fija de los 3 jueces de calidad (Fase 7). Los 3 modelos de un perfil deben ser distintos y de familias distintas del modelo que redacta los requisitos (DeepSeek). El perfil activo es SIEMPRE `default_profile` (los agentes nunca pasan --profile); es `official`. `pilot` (BIT-064) usa 3 modelos gratuitos vigentes (GLM 5.3 Flash, MiMo V2.6 Flash, Nemotron 3.5 Super VL) para ensayos sin gastar cuota; se activa con la variable de entorno `JUDGES_PROFILE=pilot` (sus resultados no valen para la tesis). Para la corrida oficial: commit y git tag antes de correr. Panel official (BIT-093): GPT-6 Luna, Kimi K3 y Qwen3.8-Flash (sustituye a Sonnet 5.5 por costo; Qwen aun SIN probar con la rubrica de REQ-C). `official_sonnet` conserva el panel con el que se corrio la corrida 8b0c40aa (BIT-048): Sonnet 5.5, GPT-6 Luna y Kimi K3, para completarla con `--profile official_sonnet --only <modelo>`; MiniMax descartado (BIT-039), Haiku 5.5 da 404 (BIT-038).",
+  "default_profile": "official",
+  "profiles": {
+    "pilot": {
+      "models": [
+        "opencode/glm-5.3-flash-free",
+        "opencode/mimo-v2.6-flash-free",
+        "opencode/nemotron-3.5-super-vl-free"
+      ]
+    },
+    "official": {
+      "models": [
+        "commandcode/gpt-6-luna",
+        "commandcode/moonshotai/Kimi-K3",
+        "commandcode/Qwen/Qwen3.8-Flash"
+      ]
+    },
+    "official_sonnet": {
+      "models": [
+        "commandcode/claude-sonnet-5-5",
+        "commandcode/gpt-6-luna",
+        "commandcode/moonshotai/Kimi-K3"
+      ]
+    }
+  },
+  "thresholds": {
+    "suspicious_pct1": 0.99,
+    "max_attempts": 2,
+    "timeout_minutes": 120
+  }
+}

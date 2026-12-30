@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="806" height="320" viewBox="0 0 806 320">
+<title>UC-014 — Avisar mantenimiento preventivo próximo</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="0" width="806" height="320" fill="#ffffff"/>
+<text x="14" y="22" class="title">UC-014 — Avisar mantenimiento preventivo próximo</text>
+
+<rect class="frame" x="10" y="44" width="785.1999999999998" height="260"/>
+<path class="box" d="M10,44 L98.8,44 L98.8,58 L90.8,66 L10,66 Z"/><text x="18" y="59" class="title">sd UC-014</text>
+<line class="edge dashed" x1="95.19999999999999" y1="112" x2="95.19999999999999" y2="296"/>
+<rect class="box" x="39.99999999999999" y="68" width="110.39999999999999" height="44"/>
+<text x="95.19999999999999" y="94" text-anchor="middle">Temporizador</text>
+<line class="edge dashed" x1="351.19999999999993" y1="112" x2="351.19999999999993" y2="296"/>
+<rect class="box" x="267.19999999999993" y="68" width="168" height="44"/>
+<text x="351.19999999999993" y="94" text-anchor="middle">MantenimientoService</text>
+<line class="edge dashed" x1="707.9999999999999" y1="112" x2="707.9999999999999" y2="296"/>
+<rect class="box" x="634.8" y="68" width="146.39999999999998" height="44"/>
+<text x="707.9999999999999" y="94" text-anchor="middle">InventarioService</text>
+<rect class="activation" x="702.9999999999999" y="192" width="10" height="38"/>
+<rect class="activation" x="346.19999999999993" y="154" width="10" height="114"/>
+<line class="edge" x1="95.19999999999999" y1="154" x2="346.19999999999993" y2="154" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="122.99999999999997" y="121" width="200.39999999999998" height="14"/><text x="223.19999999999996" y="132" text-anchor="middle" class="elabel">avisarMantenimientoPreventivo(</text><rect class="elabelbg" x="122.99999999999997" y="137" width="200.39999999999998" height="14"/><text x="223.19999999999996" y="148" text-anchor="middle" class="elabel">): List&lt;AvisoMantenimientoDto&gt;</text>
+<line class="edge" x1="356.19999999999993" y1="192" x2="702.9999999999999" y2="192" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="384.03999999999996" y="175" width="291.11999999999995" height="14"/><text x="529.5999999999999" y="186" text-anchor="middle" class="elabel">consultarEquipo(equipoId: String): EquipoDto</text>
+<line class="edge dashed" x1="702.9999999999999" y1="230" x2="356.19999999999993" y2="230" marker-end="url(#open)"/>
+<rect class="elabelbg" x="497.4399999999999" y="213" width="64.32" height="14"/><text x="529.5999999999999" y="224" text-anchor="middle" class="elabel">EquipoDto</text>
+<line class="edge dashed" x1="346.19999999999993" y1="268" x2="95.19999999999999" y2="268" marker-end="url(#open)"/>
+<rect class="elabelbg" x="132.71999999999997" y="251" width="180.95999999999998" height="14"/><text x="223.19999999999996" y="262" text-anchor="middle" class="elabel">List&lt;AvisoMantenimientoDto&gt;</text>
+
+</svg>

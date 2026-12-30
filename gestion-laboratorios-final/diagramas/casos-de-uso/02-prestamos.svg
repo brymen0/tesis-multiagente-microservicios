@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1343" height="647" viewBox="0 -30 1343 647">
+<title>Casos de uso, área Préstamos</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="-30" width="1343" height="647" fill="#ffffff"/>
+<text x="12" y="-10" class="title">Casos de uso, área Préstamos</text>
+<rect class="boundary" x="236.31666666666666" y="40" width="841.0666666666666" height="463" rx="8"/><text x="246.31666666666666" y="60" class="title">Sistema de Gestión de Laboratorios</text>
+<ellipse class="box" cx="362.7166666666667" cy="189" rx="96" ry="29"/><text x="362.7" y="185.0" text-anchor="middle">UC-004 Registrar</text><text x="362.7" y="201.0" text-anchor="middle">préstamo de equipo</text>
+<ellipse class="box" cx="951.8833333333333" cy="129" rx="109.5" ry="29"/><text x="951.9" y="125.0" text-anchor="middle">UC-005 Retirar equipo</text><text x="951.9" y="141.0" text-anchor="middle">reservado</text>
+<ellipse class="box" cx="938.3833333333333" cy="448" rx="96" ry="39"/><text x="938.4" y="436.0" text-anchor="middle">UC-006 Autorizar</text><text x="938.4" y="452.0" text-anchor="middle">préstamo de equipo</text><text x="938.4" y="468.0" text-anchor="middle">restringido</text>
+<ellipse class="box" cx="357.31666666666666" cy="103" rx="105" ry="29"/><text x="357.3" y="99.0" text-anchor="middle">UC-007 Registrar</text><text x="357.3" y="115.0" text-anchor="middle">devolución de equipo</text>
+<ellipse class="box" cx="339.31666666666666" cy="391" rx="87" ry="39"/><text x="339.3" y="379.0" text-anchor="middle">UC-008 Consultar</text><text x="339.3" y="395.0" text-anchor="middle">pendientes de</text><text x="339.3" y="411.0" text-anchor="middle">devolución</text>
+<ellipse class="box" cx="379.8166666666667" cy="285" rx="82.49999999999999" ry="39"/><text x="379.8" y="273.0" text-anchor="middle">UC-009 Enviar</text><text x="379.8" y="289.0" text-anchor="middle">recordatorio de</text><text x="379.8" y="305.0" text-anchor="middle">devolución</text>
+<circle cx="107.19999999999999" cy="169" r="7" class="box"/><line x1="107.19999999999999" y1="176" x2="107.19999999999999" y2="190" class="edge"/><line x1="96.19999999999999" y1="181" x2="118.19999999999999" y2="181" class="edge"/><line x1="107.19999999999999" y1="190" x2="98.19999999999999" y2="202" class="edge"/><line x1="107.19999999999999" y1="190" x2="116.19999999999999" y2="202" class="edge"/><text x="107.2" y="216.0" text-anchor="middle">Técnico de laboratorio</text>
+<rect class="box" x="1114.8" y="152" width="146.39999999999998" height="48"/><text x="1188.0" y="170.0" text-anchor="middle" class="small">«actor»</text><text x="1188.0" y="186.0" text-anchor="middle" class="title">Sistema académico</text>
+<circle cx="150.39999999999998" cy="35" r="7" class="box"/><line x1="150.39999999999998" y1="42" x2="150.39999999999998" y2="56" class="edge"/><line x1="139.39999999999998" y1="47" x2="161.39999999999998" y2="47" class="edge"/><line x1="150.39999999999998" y1="56" x2="141.39999999999998" y2="68" class="edge"/><line x1="150.39999999999998" y1="56" x2="159.39999999999998" y2="68" class="edge"/><text x="150.4" y="82.0" text-anchor="middle">Estudiante</text>
+<circle cx="155.39999999999998" cy="348" r="7" class="box"/><line x1="155.39999999999998" y1="355" x2="155.39999999999998" y2="369" class="edge"/><line x1="144.39999999999998" y1="360" x2="166.39999999999998" y2="360" class="edge"/><line x1="155.39999999999998" y1="369" x2="146.39999999999998" y2="381" class="edge"/><line x1="155.39999999999998" y1="369" x2="164.39999999999998" y2="381" class="edge"/><text x="155.4" y="395.0" text-anchor="middle">Docente</text>
+<circle cx="117.99999999999999" cy="438" r="7" class="box"/><line x1="117.99999999999999" y1="445" x2="117.99999999999999" y2="459" class="edge"/><line x1="106.99999999999999" y1="450" x2="129" y2="450" class="edge"/><line x1="117.99999999999999" y1="459" x2="108.99999999999999" y2="471" class="edge"/><line x1="117.99999999999999" y1="459" x2="126.99999999999999" y2="471" class="edge"/><text x="118.0" y="485.0" text-anchor="middle">Jefe de laboratorio</text>
+<rect class="ghost" x="1114.8" y="228" width="203.99999999999997" height="64" rx="10"/><text x="1216.8" y="248.0" text-anchor="middle" class="small">UC-029 Consultar</text><text x="1216.8" y="264.0" text-anchor="middle" class="small">disponibilidad de equipos</text><text x="1216.8" y="280.0" text-anchor="middle" class="small">(área Inventario)</text>
+<path class="box" d="M513.0666666666666,273 L767.4666666666666,273 L777.4666666666666,283 L777.4666666666666,353 L513.0666666666666,353 Z"/><path class="edge" d="M767.4666666666666,273 L767.4666666666666,283 L777.4666666666666,283"/><text x="521.0666666666666" y="291.0" class="small">Evento de tiempo:</text><text x="521.0666666666666" y="307.0" class="small">El temporizador dispara el envío</text><text x="521.0666666666666" y="323.0" class="small">del recordatorio 24 horas antes</text><text x="521.0666666666666" y="339.0" class="small">de la fecha de vencimiento.</text>
+<path d="M120.2,182.0 L266.7,189.0" class="edge"/>
+<path d="M1114.8,176.0 L513.1,176.0 L462.3,183.0 L456.9,183.3" class="edge"/>
+<path d="M166.4,50.1 L777.5,55.0 L893.9,104.4" class="edge"/>
+<path d="M167.4,373.5 L252.3,448.0 L842.4,448.0" class="edge"/>
+<path d="M131.0,451.0 L842.4,448.0" class="edge"/>
+<path d="M120.2,182.0 L252.3,103.0" class="edge"/>
+<path d="M120.2,182.0 L252.3,391.0" class="edge"/>
+<path d="M911.3,410.6 L777.5,226.0 L599.1,226.0 L513.1,226.0 L462.3,206.0 L446.3,203.3" class="edge dashed" marker-end="url(#open)"/><rect class="elabelbg" x="599.0666666666666" y="229" width="92.39999999999999" height="15"/><text x="645.3" y="240.0" text-anchor="middle" class="elabel">«extend» (1)</text>
+<path d="M843.0,132.1 L599.1,139.0 L513.1,139.0 L462.3,172.0 L446.3,174.7" class="edge dashed" marker-end="url(#open)"/><rect class="elabelbg" x="599.0666666666666" y="142" width="92.39999999999999" height="15"/><text x="645.3" y="153.0" text-anchor="middle" class="elabel">«extend» (2)</text>
+<path d="M131.0,451.0 L252.3,391.0" class="edge"/>
+<path d="M168.4,361.0 L252.3,391.0" class="edge"/>
+<path d="M458.4,191.3 L609.9,195.0 L1061.4,195.0 L1114.8,260.0" class="edge dashed" marker-end="url(#open)"/><rect class="elabelbg" x="609.8666666666667" y="198" width="70.8" height="15"/><text x="645.3" y="209.0" text-anchor="middle" class="elabel">«include»</text>
+<path d="M455.2,300.8 L513.1,313.0" class="edge dashed"/>
+<text x="12" y="539.0" class="small">Condiciones de «extend»:</text><text x="12" y="555.0" class="small">(1) UC-006 extiende UC-004: el equipo solicitado es de categoría restringida y requiere autorización previa del jefe de</text><text x="12" y="571.0" class="small">laboratorio o del docente</text><text x="12" y="587.0" class="small">(2) UC-005 extiende UC-004: el equipo fue reservado previamente y el estudiante lo retira identificándose con su propia</text><text x="12" y="603.0" class="small">cuenta</text>
+</svg>

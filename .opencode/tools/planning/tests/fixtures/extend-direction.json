@@ -1,0 +1,40 @@
+{
+  "ucm": {
+    "use_cases": [
+      { "id_uc": "UC-001", "nombre": "Agendar cita" },
+      { "id_uc": "UC-002", "nombre": "Validar disponibilidad del profesional" },
+      { "id_uc": "UC-003", "nombre": "Registrar en lista de espera" }
+    ],
+    "relationships": [
+      { "type": "ASSOCIATION", "source_id": "ACT-001", "target_id": "UC-001", "condition": null },
+      { "type": "INCLUDE", "source_id": "UC-001", "target_id": "UC-002", "condition": null },
+      { "type": "EXTEND", "source_id": "UC-003", "target_id": "UC-001", "condition": "no hay cupo disponible" }
+    ]
+  },
+  "specs": [],
+  "phase3": {
+    "phase3_grouping": [
+      { "group_id": "GRP-001", "service_name": "AgendaService", "use_case_ids": ["UC-001"] },
+      { "group_id": "GRP-002", "service_name": "ProfesionalesService", "use_case_ids": ["UC-002"] },
+      { "group_id": "GRP-003", "service_name": "ListaEsperaService", "use_case_ids": ["UC-003"] }
+    ]
+  },
+  "phase4": {
+    "phase4_associations": [
+      {
+        "relation_id": "REL-UC-001-UC-002",
+        "source_uc": "UC-001", "target_uc": "UC-002", "type": "include", "condition": null,
+        "source_group": "GRP-001", "target_group": "GRP-002", "scope": "cross",
+        "source_port": "outbound", "target_port": "inbound"
+      },
+      {
+        "relation_id": "REL-UC-001-UC-003",
+        "source_uc": "UC-001", "target_uc": "UC-003", "type": "extend", "condition": "no hay cupo disponible",
+        "source_group": "GRP-001", "target_group": "GRP-003", "scope": "cross",
+        "source_port": "outbound", "target_port": "inbound"
+      }
+    ]
+  },
+  "units": [],
+  "designs": []
+}

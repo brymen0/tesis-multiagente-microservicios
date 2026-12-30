@@ -1,0 +1,90 @@
+{
+  "proposito": "Consumo de los jueces LLM de OE1 (agente r-validador), corrida definitiva 963b1c1e…; fuera de la telemetría oficial",
+  "ventana": {
+    "since": "2026-11-24T16:00:00.000Z",
+    "until": "2026-11-24T20:30:00.000Z"
+  },
+  "sesiones_raiz_en_ventana": 3,
+  "sesiones_exportadas": 3,
+  "agentes_en_ventana": [
+    {
+      "agent": "r-validador",
+      "models": [
+        "commandcode/gpt-6-luna",
+        "commandcode/moonshotai/Kimi-K3",
+        "commandcode/Qwen/Qwen3.8-Flash"
+      ],
+      "sessions": 3,
+      "cost": 1.794943,
+      "tokens": 2700036
+    }
+  ],
+  "jueces": [
+    {
+      "model": "commandcode/gpt-6-luna",
+      "sessions": 1,
+      "messages": 20,
+      "tokens": {
+        "input": 67992,
+        "output": 22145,
+        "reasoning": 0,
+        "cache_read": 940782,
+        "cache_write": 0,
+        "total": 1030919
+      },
+      "cost": 0.027279519999999998,
+      "busy_ms": 279431,
+      "first": "2026-11-24T18:43:21.498Z",
+      "last": "2026-11-24T18:47:56.256Z"
+    },
+    {
+      "model": "commandcode/moonshotai/Kimi-K3",
+      "sessions": 1,
+      "messages": 12,
+      "tokens": {
+        "input": 204841,
+        "output": 59223,
+        "reasoning": 0,
+        "cache_read": 685056,
+        "cache_write": 0,
+        "total": 949120
+      },
+      "cost": 1.7083848000000001,
+      "busy_ms": 803475,
+      "first": "2026-11-24T18:43:21.407Z",
+      "last": "2026-11-24T18:56:19.028Z"
+    },
+    {
+      "model": "commandcode/Qwen/Qwen3.8-Flash",
+      "sessions": 1,
+      "messages": 10,
+      "tokens": {
+        "input": 120936,
+        "output": 66837,
+        "reasoning": 0,
+        "cache_read": 532224,
+        "cache_write": 0,
+        "total": 719997
+      },
+      "cost": 0.05927873400000001,
+      "busy_ms": 907865,
+      "first": "2026-11-24T18:43:21.213Z",
+      "last": "2026-11-24T18:58:05.342Z"
+    }
+  ],
+  "total_jueces": {
+    "sessions": 3,
+    "messages": 42,
+    "cost": 1.7949430540000002,
+    "busy_ms": 1990771,
+    "tokens": {
+      "input": 393769,
+      "output": 148205,
+      "reasoning": 0,
+      "cache_read": 2158062,
+      "cache_write": 0,
+      "total": 2700036
+    },
+    "reloj_ms": 884129
+  }
+}

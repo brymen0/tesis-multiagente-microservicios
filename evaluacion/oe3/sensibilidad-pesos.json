@@ -1,0 +1,1457 @@
+{
+  "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+  "casos": 25,
+  "areas": {
+    "q_modelo": 0.102,
+    "q_completa": 0.0927
+  },
+  "utilizado": {
+    "pesos": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "k": 5,
+    "tamanos": [
+      7,
+      7,
+      4,
+      4,
+      3
+    ],
+    "rango_k": [
+      3,
+      5
+    ],
+    "silueta": 0.105,
+    "ari_con_el_evaluado": 1.0,
+    "q_modelo": 0.2449,
+    "q_completa": 0.0478,
+    "supera_a_areas_en_q_completa": false,
+    "max_areas_en_un_grupo": 4
+  },
+  "vecinos": [
+    {
+      "pesos": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        6,
+        6,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1099,
+      "ari_con_el_evaluado": 0.6535,
+      "q_modelo": -0.0816,
+      "q_completa": 0.0306,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 3
+    },
+    {
+      "pesos": [
+        0.8,
+        0.2,
+        0.0
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        5,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1119,
+      "ari_con_el_evaluado": 0.8931,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0502,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.6,
+        0.3,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.107,
+      "ari_con_el_evaluado": 1.0,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0478,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.7,
+        0.3,
+        0.0
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        5,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1224,
+      "ari_con_el_evaluado": 0.8931,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0502,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.102,
+      "ari_con_el_evaluado": 0.4516,
+      "q_modelo": -0.0816,
+      "q_completa": 0.1612,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.7,
+        0.1,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        9,
+        6,
+        4,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1212,
+      "ari_con_el_evaluado": 0.417,
+      "q_modelo": -0.2551,
+      "q_completa": 0.0739,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 5
+    }
+  ],
+  "resumen_tres_dimensiones": {
+    "alternativas": 35,
+    "superan_a_areas_en_q_completa": 25,
+    "con_grupo_de_tres_o_mas_areas": 35,
+    "con_el_maximo_de_grupos_del_rango": 34,
+    "por_peso_de_los_datos": {
+      "0.8": {
+        "alternativas": 1,
+        "superan_a_areas_en_q_completa": 1
+      },
+      "0.7": {
+        "alternativas": 2,
+        "superan_a_areas_en_q_completa": 2
+      },
+      "0.6": {
+        "alternativas": 3,
+        "superan_a_areas_en_q_completa": 3
+      },
+      "0.5": {
+        "alternativas": 4,
+        "superan_a_areas_en_q_completa": 4
+      },
+      "0.4": {
+        "alternativas": 5,
+        "superan_a_areas_en_q_completa": 5
+      },
+      "0.3": {
+        "alternativas": 6,
+        "superan_a_areas_en_q_completa": 6
+      },
+      "0.2": {
+        "alternativas": 7,
+        "superan_a_areas_en_q_completa": 4
+      },
+      "0.1": {
+        "alternativas": 7,
+        "superan_a_areas_en_q_completa": 0
+      }
+    },
+    "mayor_q_completa": {
+      "pesos": [
+        0.3,
+        0.3,
+        0.4
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        6,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1935,
+      "ari_con_el_evaluado": 0.2147,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2127,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 3
+    }
+  },
+  "numero_de_grupos": [
+    {
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 3,
+      "tamanos": [
+        11,
+        7,
+        7
+      ],
+      "rango_k": null,
+      "silueta": 0.0864,
+      "ari_con_el_evaluado": 0.6585,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0682,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 4,
+      "tamanos": [
+        8,
+        7,
+        7,
+        3
+      ],
+      "rango_k": null,
+      "silueta": 0.0985,
+      "ari_con_el_evaluado": 0.8435,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0731,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        4,
+        4,
+        3
+      ],
+      "rango_k": null,
+      "silueta": 0.105,
+      "ari_con_el_evaluado": 1.0,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0478,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 6,
+      "tamanos": [
+        7,
+        4,
+        4,
+        4,
+        3,
+        3
+      ],
+      "rango_k": null,
+      "silueta": 0.1162,
+      "ari_con_el_evaluado": 0.8587,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0673,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 7,
+      "tamanos": [
+        7,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2
+      ],
+      "rango_k": null,
+      "silueta": 0.1248,
+      "ari_con_el_evaluado": 0.8059,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0763,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 8,
+      "tamanos": [
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "rango_k": null,
+      "silueta": 0.1292,
+      "ari_con_el_evaluado": 0.6589,
+      "q_modelo": 0.3776,
+      "q_completa": 0.06,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 3
+    },
+    {
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 9,
+      "tamanos": [
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "rango_k": null,
+      "silueta": 0.1398,
+      "ari_con_el_evaluado": 0.6266,
+      "q_modelo": 0.3776,
+      "q_completa": 0.0343,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 3
+    },
+    {
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 10,
+      "tamanos": [
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      "rango_k": null,
+      "silueta": 0.1363,
+      "ari_con_el_evaluado": 0.5229,
+      "q_modelo": 0.4184,
+      "q_completa": 0.0327,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 3
+    }
+  ],
+  "minimo_de_casos_por_servicio": [
+    {
+      "minimo": 2,
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 11,
+      "tamanos": [
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "rango_k": [
+        3,
+        12
+      ],
+      "silueta": 0.1409,
+      "ari_con_el_evaluado": 0.4859,
+      "q_modelo": 0.4184,
+      "q_completa": 0.0355,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 3
+    },
+    {
+      "minimo": 3,
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 8,
+      "tamanos": [
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "rango_k": [
+        3,
+        8
+      ],
+      "silueta": 0.1292,
+      "ari_con_el_evaluado": 0.6589,
+      "q_modelo": 0.3776,
+      "q_completa": 0.06,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 3
+    },
+    {
+      "minimo": 4,
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 6,
+      "tamanos": [
+        7,
+        4,
+        4,
+        4,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        6
+      ],
+      "silueta": 0.1162,
+      "ari_con_el_evaluado": 0.8587,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0673,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "minimo": 5,
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.105,
+      "ari_con_el_evaluado": 1.0,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0478,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "minimo": 6,
+      "pesos": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "k": 4,
+      "tamanos": [
+        8,
+        7,
+        7,
+        3
+      ],
+      "rango_k": [
+        3,
+        4
+      ],
+      "silueta": 0.0985,
+      "ari_con_el_evaluado": 0.8435,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0731,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    }
+  ],
+  "alternativas": [
+    {
+      "pesos": [
+        0.1,
+        0.1,
+        0.8
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.4425,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.1,
+        0.2,
+        0.7
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.3578,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.1,
+        0.3,
+        0.6
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.288,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.1,
+        0.4,
+        0.5
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.2263,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.1,
+        0.5,
+        0.4
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        6,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1502,
+      "ari_con_el_evaluado": 0.4514,
+      "q_modelo": 0.2449,
+      "q_completa": 0.1563,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.1,
+        0.6,
+        0.3
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1453,
+      "ari_con_el_evaluado": 0.517,
+      "q_modelo": 0.2449,
+      "q_completa": 0.1335,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.1,
+        0.7,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        6,
+        6,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1539,
+      "ari_con_el_evaluado": 0.5159,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0824,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.1,
+        0.8,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        6,
+        6,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1689,
+      "ari_con_el_evaluado": 0.5159,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0824,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.2,
+        0.1,
+        0.7
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.3879,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.2,
+        0.2,
+        0.6
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.3101,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.2,
+        0.3,
+        0.5
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.2434,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.2,
+        0.4,
+        0.4
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.171,
+      "ari_con_el_evaluado": 0.3039,
+      "q_modelo": -0.1735,
+      "q_completa": 0.2061,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.2,
+        0.5,
+        0.3
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1392,
+      "ari_con_el_evaluado": 0.517,
+      "q_modelo": 0.2449,
+      "q_completa": 0.1335,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.2,
+        0.6,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        6,
+        6,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1409,
+      "ari_con_el_evaluado": 0.5159,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0824,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.2,
+        0.7,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        9,
+        7,
+        4,
+        3,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1547,
+      "ari_con_el_evaluado": 0.5129,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0824,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.3,
+        0.1,
+        0.6
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.3358,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.3,
+        0.2,
+        0.5
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.2625,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.3,
+        0.3,
+        0.4
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        6,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1935,
+      "ari_con_el_evaluado": 0.2147,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2127,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 3
+    },
+    {
+      "pesos": [
+        0.3,
+        0.4,
+        0.3
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        6,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1314,
+      "ari_con_el_evaluado": 0.5159,
+      "q_modelo": 0.2449,
+      "q_completa": 0.1327,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.3,
+        0.5,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.126,
+      "ari_con_el_evaluado": 0.5452,
+      "q_modelo": 0.2449,
+      "q_completa": 0.111,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.3,
+        0.6,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        6,
+        6,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1399,
+      "ari_con_el_evaluado": 0.7741,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0824,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.4,
+        0.1,
+        0.5
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.2844,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.4,
+        0.2,
+        0.4
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.214,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1464,
+      "ari_con_el_evaluado": 0.3039,
+      "q_modelo": -0.1735,
+      "q_completa": 0.2061,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.4,
+        0.4,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.118,
+      "ari_con_el_evaluado": 0.5452,
+      "q_modelo": 0.2449,
+      "q_completa": 0.111,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.4,
+        0.5,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        6,
+        3,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1278,
+      "ari_con_el_evaluado": 0.8734,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0518,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.5,
+        0.1,
+        0.4
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        4,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.2321,
+      "ari_con_el_evaluado": 0.1932,
+      "q_modelo": -0.1939,
+      "q_completa": 0.2065,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.5,
+        0.2,
+        0.3
+      ],
+      "k": 5,
+      "tamanos": [
+        9,
+        7,
+        4,
+        3,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.153,
+      "ari_con_el_evaluado": 0.3099,
+      "q_modelo": -0.1735,
+      "q_completa": 0.1816,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1044,
+      "ari_con_el_evaluado": 0.5781,
+      "q_modelo": 0.2449,
+      "q_completa": 0.1441,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.5,
+        0.4,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        6,
+        3,
+        2
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1173,
+      "ari_con_el_evaluado": 0.8734,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0518,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.6,
+        0.1,
+        0.3
+      ],
+      "k": 4,
+      "tamanos": [
+        9,
+        8,
+        4,
+        4
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1651,
+      "ari_con_el_evaluado": 0.1836,
+      "q_modelo": -0.2551,
+      "q_completa": 0.1539,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.6,
+        0.2,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        8,
+        7,
+        4,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.102,
+      "ari_con_el_evaluado": 0.4516,
+      "q_modelo": -0.0816,
+      "q_completa": 0.1612,
+      "supera_a_areas_en_q_completa": true,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.6,
+        0.3,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        7,
+        4,
+        4,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.107,
+      "ari_con_el_evaluado": 1.0,
+      "q_modelo": 0.2449,
+      "q_completa": 0.0478,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 4
+    },
+    {
+      "pesos": [
+        0.7,
+        0.1,
+        0.2
+      ],
+      "k": 5,
+      "tamanos": [
+        9,
+        6,
+        4,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1212,
+      "ari_con_el_evaluado": 0.417,
+      "q_modelo": -0.2551,
+      "q_completa": 0.0739,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 5
+    },
+    {
+      "pesos": [
+        0.8,
+        0.1,
+        0.1
+      ],
+      "k": 5,
+      "tamanos": [
+        7,
+        6,
+        6,
+        3,
+        3
+      ],
+      "rango_k": [
+        3,
+        5
+      ],
+      "silueta": 0.1099,
+      "ari_con_el_evaluado": 0.6535,
+      "q_modelo": -0.0816,
+      "q_completa": 0.0306,
+      "supera_a_areas_en_q_completa": false,
+      "max_areas_en_un_grupo": 3
+    }
+  ]
+}

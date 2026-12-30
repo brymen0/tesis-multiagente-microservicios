@@ -1,0 +1,59 @@
+name: tesis-docker
+
+services:
+  whisper:
+    image: ghcr.io/ggml-org/whisper.cpp:main
+    container_name: tesis_whisper
+    restart: always
+    entrypoint: ["sleep", "infinity"]
+    volumes:
+      - ../..:/repo
+      - whisper_models:/models
+    environment:
+      WHISPER_MODEL_DIR: /models
+
+  mongodb:
+    image: mongo:6.0
+    container_name: tesis_mongodb
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: admin
+      MONGO_INITDB_DATABASE: tesis
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  mongo-express:
+    image: mongo-express:latest
+    container_name: tesis_mongo_web_client
+    restart: always
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_ADMINUSERNAME: admin
+      ME_CONFIG_MONGODB_ADMINPASSWORD: admin
+      ME_CONFIG_MONGODB_URL: mongodb://admin:admin@mongodb:27017/
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      - mongodb
+
+  clustering:
+    build:
+      context: ./clustering
+    image: tesis_clustering:latest
+    container_name: tesis_clustering
+    depends_on:
+      - mongodb
+    environment:
+      CLUSTERING_MONGO_URI: mongodb://admin:admin@mongodb:27017/?authSource=admin
+      CLUSTERING_MONGO_DB: tesis
+    volumes:
+      - ../..:/repo
+    working_dir: /repo
+    entrypoint: ["python", "/app/cluster_use_cases.py"]
+
+volumes:
+  mongo_data:
+  whisper_models:

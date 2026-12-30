@@ -1,0 +1,28 @@
+{
+  "omitidas": [
+    [
+      "UC-004",
+      "UC-025"
+    ],
+    [
+      "UC-029",
+      "UC-004"
+    ]
+  ],
+  "clustering": {
+    "servicios": 5,
+    "pares_posibles": 20,
+    "q_completa": 0.0478,
+    "q_completa_con_omitidas": 0.0475,
+    "dependencias_de_datos_entre_servicios": 12,
+    "dependencias_con_omitidas": 13
+  },
+  "areas": {
+    "servicios": 6,
+    "pares_posibles": 30,
+    "q_completa": 0.0927,
+    "q_completa_con_omitidas": 0.0705,
+    "dependencias_de_datos_entre_servicios": 9,
+    "dependencias_con_omitidas": 11
+  }
+}

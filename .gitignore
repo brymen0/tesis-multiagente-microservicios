@@ -1,0 +1,24 @@
+node_modules
+.opencode/node_modules
+
+# AppImage de Obsidian (binario grande; no se versiona)
+*.AppImage
+
+# Vaults de Obsidian generados por proyecto (vista derivada; no son fuente de verdad)
+/obsidian/
+*/obsidian/
+
+
+# Respaldos de MongoDB (no versionados; copia local de seguridad)
+/backups/
+
+#No subir resultados
+*Dominio*/
+*cepauc*/
+# Python: cachés de bytecode (los genera correr scripts o pruebas, p. ej. dentro de contenedores)
+__pycache__/
+*.pyc
+Ensayo-requerimientos-2026-11-09/
+gestion-laboratorios-r2/
+# Archivos de bloqueo de LibreOffice
+.~lock.*#

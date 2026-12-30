@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1494" height="2115" viewBox="-95.4242983071099 -263.4105936023766 1494 2115">
+<title>SoaML: arquitectura de servicios (contratos entre servicios)</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="-95.4242983071099" y="-263.4105936023766" width="1494" height="2115" fill="#ffffff"/>
+<text x="-83.4242983071099" y="-243.4105936023766" class="title">SoaML: arquitectura de servicios (contratos entre servicios)</text>
+<ellipse class="sc" cx="647.46" cy="804.7083333333333" rx="742.8842983071099" ry="1038.1189269357099"/><text x="647.46" y="-211.4105936023766" text-anchor="middle" class="small">«ServicesArchitecture»</text><text x="647.46" y="-195.4105936023766" text-anchor="middle" class="title">Arquitectura de servicios</text><line class="edge dashed" x1="428.77124793592304" y1="-187.4105936023766" x2="866.148752064077" y2="-187.4105936023766"/>
+<ellipse class="ghost" cx="699.96" cy="687.75" rx="119.96" ry="31.8"/><text x="700.0" y="683.8" text-anchor="middle">: PrestamosService</text><text x="700.0" y="699.8" text-anchor="middle">ToMantenimientoService</text>
+<rect class="box" x="356" y="463.8666666666667" width="225.59999999999997" height="32"/><text x="468.8" y="483.9" text-anchor="middle">prestamos : PrestamosService</text>
+<rect class="box" x="548" y="1571.4166666666665" width="168" height="48"/><text x="632.0" y="1591.4" text-anchor="middle">mantenimiento :</text><text x="632.0" y="1607.4" text-anchor="middle">MantenimientoService</text>
+<ellipse class="ghost" cx="967.96" cy="687.75" rx="119.96" ry="31.8"/><text x="968.0" y="683.8" text-anchor="middle">: PrestamosService</text><text x="968.0" y="699.8" text-anchor="middle">ToAutenticacionService</text>
+<rect class="box" x="884" y="836.5500000000001" width="168" height="48"/><text x="968.0" y="856.6" text-anchor="middle">autenticacion :</text><text x="968.0" y="872.6" text-anchor="middle">AutenticacionService</text>
+<ellipse class="ghost" cx="445.91999999999996" cy="687.75" rx="105.91999999999999" ry="31.8"/><text x="445.9" y="683.8" text-anchor="middle">: PrestamosService</text><text x="445.9" y="699.8" text-anchor="middle">ToInventarioService</text>
+<rect class="box" x="404" y="1193.7333333333333" width="146.39999999999998" height="48"/><text x="477.2" y="1213.7" text-anchor="middle">inventario :</text><text x="477.2" y="1229.7" text-anchor="middle">InventarioService</text>
+<ellipse class="ghost" cx="298.91999999999996" cy="1037.6833333333334" rx="105.91999999999999" ry="31.8"/><text x="298.9" y="1033.7" text-anchor="middle">: ReservasService</text><text x="298.9" y="1049.7" text-anchor="middle">ToInventarioService</text>
+<rect class="box" x="69" y="841.8833333333334" width="211.2" height="32"/><text x="174.6" y="861.9" text-anchor="middle">reservas : ReservasService</text>
+<ellipse class="ghost" cx="210.24" cy="687.75" rx="101.24" ry="31.8"/><text x="210.2" y="683.8" text-anchor="middle">: PrestamosService</text><text x="210.2" y="699.8" text-anchor="middle">ToReservasService</text>
+<ellipse class="ghost" cx="561.96" cy="1037.6833333333334" rx="119.96" ry="31.8"/><text x="562.0" y="1033.7" text-anchor="middle">: MantenimientoService</text><text x="562.0" y="1049.7" text-anchor="middle">ToInventarioService</text>
+<ellipse class="ghost" cx="469.24" cy="250.88333333333335" rx="101.24" ry="31.8"/><text x="469.2" y="246.9" text-anchor="middle">: ReportesService</text><text x="469.2" y="262.9" text-anchor="middle">ToPrestamosService</text>
+<rect class="box" x="363" y="24" width="211.2" height="32"/><text x="468.6" y="44.0" text-anchor="middle">reportes : ReportesService</text>
+<ellipse class="ghost" cx="1105.96" cy="250.88333333333335" rx="119.96" ry="31.8"/><text x="1106.0" y="246.9" text-anchor="middle">: ReportesService</text><text x="1106.0" y="262.9" text-anchor="middle">ToMantenimientoService</text>
+<ellipse class="ghost" cx="277.56" cy="368.40000000000003" rx="96.56" ry="31.8"/><text x="277.6" y="364.4" text-anchor="middle">: ReportesService</text><text x="277.6" y="380.4" text-anchor="middle">ToReservasService</text>
+<ellipse class="ghost" cx="476.96" cy="1384.5333333333333" rx="119.96" ry="31.8"/><text x="477.0" y="1380.5" text-anchor="middle">: InventarioService</text><text x="477.0" y="1396.5" text-anchor="middle">ToMantenimientoService</text>
+<path d="M491.0,495.9 L700.0,579.9 L700.0,656.0" class="edge dashed"/><rect class="elabelbg" x="634" y="579.8666666666667" width="63.599999999999994" height="15"/><text x="665.8" y="590.9" text-anchor="middle" class="elabel">consumer</text>
+<path d="M700.0,719.5 L700.0,1126.2 L700.0,1488.1 L649.0,1571.4" class="edge dashed"/><rect class="elabelbg" x="634" y="1126.2333333333333" width="63.599999999999994" height="15"/><text x="665.8" y="1137.2" text-anchor="middle" class="elabel">provider</text>
+<path d="M536.0,495.9 L968.0,579.9 L968.0,656.0" class="edge dashed"/><rect class="elabelbg" x="902" y="579.8666666666667" width="63.599999999999994" height="15"/><text x="933.8" y="590.9" text-anchor="middle" class="elabel">consumer</text>
+<path d="M968.0,719.5 L968.0,769.5 L968.0,836.6" class="edge dashed"/><rect class="elabelbg" x="902" y="769.4666666666667" width="63.599999999999994" height="15"/><text x="933.8" y="780.5" text-anchor="middle" class="elabel">provider</text>
+<path d="M446.0,495.9 L446.0,579.9 L445.9,656.0" class="edge dashed"/><rect class="elabelbg" x="380" y="579.8666666666667" width="63.599999999999994" height="15"/><text x="411.8" y="590.9" text-anchor="middle" class="elabel">consumer</text>
+<path d="M437.0,719.4 L423.0,769.5 L423.0,932.6 L423.0,1141.2 L477.0,1193.7" class="edge dashed"/><rect class="elabelbg" x="357" y="932.5500000000001" width="63.599999999999994" height="15"/><text x="388.8" y="943.6" text-anchor="middle" class="elabel">provider</text>
+<path d="M175.0,873.9 L175.0,932.6 L175.0,947.6 L258.5,1008.3" class="edge dashed"/><rect class="elabelbg" x="109" y="932.5500000000001" width="63.599999999999994" height="15"/><text x="140.8" y="943.6" text-anchor="middle" class="elabel">consumer</text>
+<path d="M334.5,1067.6 L404.0,1126.2 L404.0,1141.2 L441.0,1193.7" class="edge dashed"/><rect class="elabelbg" x="338" y="1126.2333333333333" width="63.599999999999994" height="15"/><text x="369.8" y="1137.2" text-anchor="middle" class="elabel">provider</text>
+<path d="M401.0,495.9 L367.0,579.9 L367.0,594.9 L257.7,659.7" class="edge dashed"/><rect class="elabelbg" x="301" y="579.8666666666667" width="63.599999999999994" height="15"/><text x="332.8" y="590.9" text-anchor="middle" class="elabel">consumer</text>
+<path d="M210.1,719.5 L210.0,769.5 L210.0,841.9" class="edge dashed"/><rect class="elabelbg" x="144" y="769.4666666666667" width="63.599999999999994" height="15"/><text x="175.8" y="780.5" text-anchor="middle" class="elabel">provider</text>
+<path d="M615.0,1571.4 L615.0,1289.7 L615.0,1126.2 L580.8,1069.1" class="edge dashed"/><rect class="elabelbg" x="549" y="1289.7333333333333" width="63.599999999999994" height="15"/><text x="580.8" y="1300.7" text-anchor="middle" class="elabel">consumer</text>
+<path d="M544.9,1069.2 L514.0,1126.2 L514.0,1193.7" class="edge dashed"/><rect class="elabelbg" x="448" y="1126.2333333333333" width="63.599999999999994" height="15"/><text x="479.8" y="1137.2" text-anchor="middle" class="elabel">provider</text>
+<path d="M469.0,56.0 L469.0,109.6 L469.2,219.1" class="edge dashed"/><rect class="elabelbg" x="403" y="109.58333333333334" width="63.599999999999994" height="15"/><text x="434.8" y="120.6" text-anchor="middle" class="elabel">consumer</text>
+<path d="M469.2,282.7 L469.0,360.9 L469.0,463.9" class="edge dashed"/><rect class="elabelbg" x="403" y="360.90000000000003" width="63.599999999999994" height="15"/><text x="434.8" y="371.9" text-anchor="middle" class="elabel">provider</text>
+<path d="M521.0,56.0 L548.0,109.6 L548.0,124.6 L1014.7,230.2" class="edge dashed"/><rect class="elabelbg" x="482" y="109.58333333333334" width="63.599999999999994" height="15"/><text x="513.8" y="120.6" text-anchor="middle" class="elabel">consumer</text>
+<path d="M1106.0,282.7 L1106.0,932.6 L1106.0,1488.1 L682.0,1571.4" class="edge dashed"/><rect class="elabelbg" x="1040" y="932.5500000000001" width="63.599999999999994" height="15"/><text x="1071.8" y="943.6" text-anchor="middle" class="elabel">provider</text>
+<path d="M416.0,56.0 L349.0,109.6 L349.0,282.7 L303.1,337.7" class="edge dashed"/><rect class="elabelbg" x="283" y="109.58333333333334" width="63.599999999999994" height="15"/><text x="314.8" y="120.6" text-anchor="middle" class="elabel">consumer</text>
+<path d="M225.1,395.1 L90.0,463.9 L90.0,579.9 L90.0,784.5 L139.0,836.6 L139.0,841.9" class="edge dashed"/><rect class="elabelbg" x="24" y="579.8666666666667" width="63.599999999999994" height="15"/><text x="55.8" y="590.9" text-anchor="middle" class="elabel">provider</text>
+<path d="M477.0,1241.7 L477.0,1289.7 L477.0,1352.7" class="edge dashed"/><rect class="elabelbg" x="411" y="1289.7333333333333" width="63.599999999999994" height="15"/><text x="442.8" y="1300.7" text-anchor="middle" class="elabel">consumer</text>
+<path d="M512.9,1414.9 L582.0,1473.1 L582.0,1571.4" class="edge dashed"/><rect class="elabelbg" x="516" y="1473.0833333333333" width="63.599999999999994" height="15"/><text x="547.8" y="1484.1" text-anchor="middle" class="elabel">provider</text>
+
+</svg>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="400" viewBox="0 0 780 400">
+<title>UC-024 — Cargar inventario inicial desde Excel</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="0" width="780" height="400" fill="#ffffff"/>
+<text x="14" y="22" class="title">UC-024 — Cargar inventario inicial desde Excel</text>
+
+<rect class="frame" x="10" y="44" width="759.8" height="340"/>
+<path class="box" d="M10,44 L98.8,44 L98.8,58 L90.8,66 L10,66 Z"/><text x="18" y="59" class="title">sd UC-024</text>
+<line class="edge dashed" x1="95" y1="112" x2="95" y2="376"/>
+<rect class="box" x="40" y="68" width="110" height="44"/>
+<text x="95" y="94" text-anchor="middle">Gateway</text>
+<line class="edge dashed" x1="387" y1="112" x2="387" y2="376"/>
+<rect class="box" x="313.8" y="68" width="146.39999999999998" height="44"/>
+<text x="387" y="94" text-anchor="middle">InventarioService</text>
+<line class="edge dashed" x1="657.4" y1="112" x2="657.4" y2="376"/>
+<rect class="box" x="559" y="68" width="196.79999999999998" height="44"/>
+<text x="657.4" y="94" text-anchor="middle">Sistema de activos fijos</text>
+<rect class="frame" x="79" y="280" width="523.1999999999999" height="36"/>
+<path class="box" d="M79,280 L137,280 L137,292 L130,299 L79,299 Z"/><text x="86" y="294" class="title">break</text>
+<rect class="activation" x="652.4" y="224" width="10" height="38"/>
+<rect class="activation" x="382" y="170" width="10" height="178"/>
+<line class="edge" x1="95" y1="170" x2="382" y2="170" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="150.52" y="121" width="180.95999999999998" height="14"/><text x="241" y="132" text-anchor="middle" class="elabel">cargarInventarioDesdeExcel(</text><rect class="elabelbg" x="124.60000000000001" y="137" width="232.79999999999998" height="14"/><text x="241" y="148" text-anchor="middle" class="elabel">solicitud: CargaInventarioRequest):</text><rect class="elabelbg" x="182.92000000000002" y="153" width="116.16" height="14"/><text x="241" y="164" text-anchor="middle" class="elabel">ResultadoCargaDto</text>
+<line class="edge" x1="392" y1="224" x2="652.4" y2="224" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="431.72" y="191" width="180.95999999999998" height="14"/><text x="522.2" y="202" text-anchor="middle" class="elabel">obtenerCodigoActivoPorFila(</text><rect class="elabelbg" x="415.52000000000004" y="207" width="213.35999999999999" height="14"/><text x="522.2" y="218" text-anchor="middle" class="elabel">fila: FilaInventarioDto): String</text>
+<line class="edge dashed" x1="652.4" y1="262" x2="392" y2="262" marker-end="url(#open)"/>
+<rect class="elabelbg" x="499.76000000000005" y="245" width="44.879999999999995" height="14"/><text x="522.2" y="256" text-anchor="middle" class="elabel">String</text>
+<line class="edge dashed" x1="382" y1="348" x2="95" y2="348" marker-end="url(#open)"/>
+<rect class="elabelbg" x="182.92000000000002" y="331" width="116.16" height="14"/><text x="241" y="342" text-anchor="middle" class="elabel">ResultadoCargaDto</text>
+<rect class="elabelbg" x="144" y="282" width="445.19999999999993" height="16"/><text x="147" y="294">[el sistema de activos fijos no devuelve el código de activo]</text>
+</svg>

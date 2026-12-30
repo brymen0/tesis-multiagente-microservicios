@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="968" height="245" viewBox="0 -30 968 245">
+<title>Casos de uso, área Reservas</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="-30" width="968" height="245" fill="#ffffff"/>
+<text x="12" y="-10" class="title">Casos de uso, área Reservas</text>
+<rect class="boundary" x="141.83333333333334" y="1" width="260" height="194" rx="8"/><text x="151.83333333333334" y="21" class="title">Sistema de Gestión de Laboratorios</text>
+<ellipse class="box" cx="265.83333333333337" cy="150" rx="96" ry="29"/><text x="265.8" y="146.0" text-anchor="middle">UC-010 Reservar</text><text x="265.8" y="162.0" text-anchor="middle">equipos y espacios</text>
+<ellipse class="box" cx="271.8333333333333" cy="64" rx="113.99999999999999" ry="29"/><text x="271.8" y="60.0" text-anchor="middle">UC-011 Liberar reserva</text><text x="271.8" y="76.0" text-anchor="middle">no retirada</text>
+<circle cx="69" cy="140" r="7" class="box"/><line x1="69" y1="147" x2="69" y2="161" class="edge"/><line x1="58" y1="152" x2="80" y2="152" class="edge"/><line x1="69" y1="161" x2="60" y2="173" class="edge"/><line x1="69" y1="161" x2="78" y2="173" class="edge"/><text x="69.0" y="187.0" text-anchor="middle">Docente</text>
+<circle cx="64" cy="50" r="7" class="box"/><line x1="64" y1="57" x2="64" y2="71" class="edge"/><line x1="53" y1="62" x2="75" y2="62" class="edge"/><line x1="64" y1="71" x2="55" y2="83" class="edge"/><line x1="64" y1="71" x2="73" y2="83" class="edge"/><text x="64.0" y="97.0" text-anchor="middle">Estudiante</text>
+<rect class="ghost" x="739.0333333333333" y="118" width="203.99999999999997" height="64" rx="10"/><text x="841.0" y="138.0" text-anchor="middle" class="small">UC-029 Consultar</text><text x="841.0" y="154.0" text-anchor="middle" class="small">disponibilidad de equipos</text><text x="841.0" y="170.0" text-anchor="middle" class="small">(área Inventario)</text>
+<path class="box" d="M433.83333333333337,24 L681.0333333333333,24 L691.0333333333333,34 L691.0333333333333,104 L433.83333333333337,104 Z"/><path class="edge" d="M681.0333333333333,24 L681.0333333333333,34 L691.0333333333333,34"/><text x="441.83333333333337" y="42.0" class="small">Evento de tiempo:</text><text x="441.83333333333337" y="58.0" class="small">El temporizador dispara la</text><text x="441.83333333333337" y="74.0" class="small">verificación 30 minutos después</text><text x="441.83333333333337" y="90.0" class="small">de la hora reservada.</text>
+<path d="M82.0,153.0 L169.8,150.0" class="edge"/>
+<path d="M76.5,75.0 L157.8,140.0 L174.0,141.5" class="edge"/>
+<path d="M361.8,150.0 L527.0,150.0 L739.0,150.0" class="edge dashed" marker-end="url(#open)"/><rect class="elabelbg" x="527.0333333333333" y="153" width="70.8" height="15"/><text x="562.4" y="164.0" text-anchor="middle" class="elabel">«include»</text>
+<path d="M385.8,64.0 L433.8,64.0" class="edge dashed"/>
+
+</svg>

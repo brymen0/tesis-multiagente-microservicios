@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1359" height="1460" viewBox="0 0 1359 1460">
+<title>UC-004 — Registrar préstamo de equipo</title>
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 12px; fill: #111; }
+  .title { font-weight: bold; }
+  .small { font-size: 10.5px; fill: #333; }
+  .box { fill: #ffffff; stroke: #222; stroke-width: 1.2; }
+  .boundary { fill: #fafafa; stroke: #555; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .service { fill: #f2f2f2; stroke: #222; stroke-width: 1.4; }
+  .sc { fill: #ffffff; stroke: #333; stroke-width: 1.2; stroke-dasharray: 6 4; }
+  .ghost { fill: #ffffff; stroke: #888; stroke-width: 1; stroke-dasharray: 4 3; }
+  .ext { fill: #ffffff; stroke: #222; stroke-width: 1.2; stroke-dasharray: 2 2; }
+  .edge { fill: none; stroke: #333; stroke-width: 1.1; }
+  .dashed { stroke-dasharray: 5 4; }
+  .frame { fill: none; stroke: #444; stroke-width: 1.1; }
+  .activation { fill: #f2f2f2; stroke: #222; stroke-width: 1; }
+  .elabel { font-size: 10.5px; fill: #222; }
+  .elabelbg { fill: #ffffff; opacity: 0.9; }</style>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+  <marker id="open" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#333" stroke-width="1.3"/></marker>
+  <marker id="triangle" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker></defs>
+<rect x="0" y="0" width="1359" height="1460" fill="#ffffff"/>
+<text x="14" y="22" class="title">UC-004 — Registrar préstamo de equipo</text>
+
+<rect class="frame" x="10" y="44" width="1339" height="1400"/>
+<path class="box" d="M10,44 L98.8,44 L98.8,58 L90.8,66 L10,66 Z"/><text x="18" y="59" class="title">sd UC-004</text>
+<line class="edge dashed" x1="95" y1="112" x2="95" y2="1436"/>
+<rect class="box" x="40" y="68" width="110" height="44"/>
+<text x="95" y="94" text-anchor="middle">Gateway</text>
+<line class="edge dashed" x1="423" y1="112" x2="423" y2="1436"/>
+<rect class="box" x="353.4" y="68" width="139.2" height="44"/>
+<text x="423" y="94" text-anchor="middle">PrestamosService</text>
+<line class="edge dashed" x1="867.4" y1="112" x2="867.4" y2="1436"/>
+<rect class="box" x="794.2" y="68" width="146.39999999999998" height="44"/>
+<text x="867.4" y="94" text-anchor="middle">InventarioService</text>
+<line class="edge dashed" x1="1064.6" y1="112" x2="1064.6" y2="1436"/>
+<rect class="box" x="980.5999999999999" y="68" width="168" height="44"/>
+<text x="1064.6" y="94" text-anchor="middle">AutenticacionService</text>
+<line class="edge dashed" x1="1261.8" y1="112" x2="1261.8" y2="1436"/>
+<rect class="box" x="1188.6" y="68" width="146.39999999999998" height="44"/>
+<text x="1261.8" y="94" text-anchor="middle">Sistema académico</text>
+<rect class="frame" x="407" y="264" width="501.5999999999999" height="118"/>
+<path class="box" d="M407,264 L450.6,264 L450.6,276 L443.6,283 L407,283 Z"/><text x="414" y="278" class="title">opt</text>
+<rect class="frame" x="79" y="486" width="508.79999999999995" height="52"/>
+<path class="box" d="M79,486 L122.6,486 L122.6,498 L115.6,505 L79,505 Z"/><text x="86" y="500" class="title">opt</text>
+<rect class="frame" x="407" y="550" width="516" height="118"/>
+<path class="box" d="M407,550 L450.6,550 L450.6,562 L443.6,569 L407,569 Z"/><text x="414" y="564" class="title">opt</text>
+<rect class="frame" x="79" y="772" width="465.59999999999997" height="52"/>
+<path class="box" d="M79,772 L137,772 L137,784 L130,791 L79,791 Z"/><text x="86" y="786" class="title">break</text>
+<rect class="frame" x="79" y="928" width="479.99999999999994" height="52"/>
+<path class="box" d="M79,928 L137,928 L137,940 L130,947 L79,947 Z"/><text x="86" y="942" class="title">break</text>
+<rect class="frame" x="407" y="992" width="673.5999999999999" height="144"/>
+<path class="box" d="M407,992 L450.6,992 L450.6,1004 L443.6,1011 L407,1011 Z"/><text x="414" y="1006" class="title">opt</text>
+<rect class="frame" x="79" y="1148" width="508.79999999999995" height="52"/>
+<path class="box" d="M79,1148 L137,1148 L137,1160 L130,1167 L79,1167 Z"/><text x="86" y="1162" class="title">break</text>
+<rect class="frame" x="79" y="1212" width="479.99999999999994" height="52"/>
+<path class="box" d="M79,1212 L137,1212 L137,1224 L130,1231 L79,1231 Z"/><text x="86" y="1226" class="title">break</text>
+<rect class="frame" x="79" y="1276" width="429.59999999999997" height="36"/>
+<path class="box" d="M79,1276 L137,1276 L137,1288 L130,1295 L79,1295 Z"/><text x="86" y="1290" class="title">break</text>
+<rect class="frame" x="79" y="1324" width="530.4" height="52"/>
+<path class="box" d="M79,1324 L137,1324 L137,1336 L130,1343 L79,1343 Z"/><text x="86" y="1338" class="title">break</text>
+<rect class="activation" x="862.4" y="208" width="10" height="38"/>
+<rect class="activation" x="1059.6" y="430" width="10" height="38"/>
+<rect class="activation" x="862.4" y="716" width="10" height="38"/>
+<rect class="activation" x="1256.8" y="872" width="10" height="38"/>
+<rect class="activation" x="1059.6" y="1076" width="10" height="38"/>
+<rect class="activation" x="418" y="154" width="10" height="1254"/>
+<line class="edge" x1="95" y1="154" x2="418" y2="154" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="197.68" y="121" width="122.64" height="14"/><text x="259" y="132" text-anchor="middle" class="elabel">registrarPrestamo(</text><rect class="elabelbg" x="126.4" y="137" width="265.2" height="14"/><text x="259" y="148" text-anchor="middle" class="elabel">solicitud: PrestamoRequest): PrestamoDto</text>
+<line class="edge" x1="428" y1="208" x2="862.4" y2="208" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="554.72" y="175" width="180.95999999999998" height="14"/><text x="645.2" y="186" text-anchor="middle" class="elabel">consultarEquipoPorCodigoQr(</text><rect class="elabelbg" x="551.48" y="191" width="187.43999999999997" height="14"/><text x="645.2" y="202" text-anchor="middle" class="elabel">codigoQr: String): EquipoDto</text>
+<line class="edge dashed" x1="862.4" y1="246" x2="428" y2="246" marker-end="url(#open)"/>
+<rect class="elabelbg" x="613.0400000000001" y="229" width="64.32" height="14"/><text x="645.2" y="240" text-anchor="middle" class="elabel">EquipoDto</text>
+<path class="edge" d="M428,340 L462,340 L462,358 L428,358" marker-end="url(#arrow)"/>
+<text x="468" y="320" class="elabel">autorizarPrestamoRestringido(</text><text x="468" y="336" class="elabel">solicitud: AutorizacionPrestamoRequest): PrestamoDto</text>
+<line class="edge" x1="428" y1="430" x2="1059.6" y2="430" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="685.7199999999999" y="397" width="116.16" height="14"/><text x="743.8" y="408" text-anchor="middle" class="elabel">consultarUsuario(</text><rect class="elabelbg" x="611.1999999999999" y="413" width="265.2" height="14"/><text x="743.8" y="424" text-anchor="middle" class="elabel">cuentaInstitucional: String): UsuarioDto</text>
+<line class="edge dashed" x1="1059.6" y1="468" x2="428" y2="468" marker-end="url(#open)"/>
+<rect class="elabelbg" x="708.4" y="451" width="70.8" height="14"/><text x="743.8" y="462" text-anchor="middle" class="elabel">UsuarioDto</text>
+<path class="edge" d="M428,626 L462,626 L462,644 L428,644" marker-end="url(#arrow)"/>
+<text x="468" y="606" class="elabel">retirarEquipoReservado(</text><text x="468" y="622" class="elabel">solicitud: RetiroReservaRequest): PrestamoDto</text>
+<line class="edge" x1="428" y1="716" x2="862.4" y2="716" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="545" y="683" width="200.39999999999998" height="14"/><text x="645.2" y="694" text-anchor="middle" class="elabel">consultarDisponibilidadEquipo(</text><rect class="elabelbg" x="506.12000000000006" y="699" width="278.15999999999997" height="14"/><text x="645.2" y="710" text-anchor="middle" class="elabel">equipoId: String): DisponibilidadEquipoDto</text>
+<line class="edge dashed" x1="862.4" y1="754" x2="428" y2="754" marker-end="url(#open)"/>
+<rect class="elabelbg" x="567.6800000000001" y="737" width="155.04" height="14"/><text x="645.2" y="748" text-anchor="middle" class="elabel">DisponibilidadEquipoDto</text>
+<line class="edge" x1="428" y1="872" x2="1256.8" y2="872" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="751.92" y="839" width="180.95999999999998" height="14"/><text x="842.4" y="850" text-anchor="middle" class="elabel">validarEstudianteAcademico(</text><rect class="elabelbg" x="703.3199999999999" y="855" width="278.15999999999997" height="14"/><text x="842.4" y="866" text-anchor="middle" class="elabel">matricula: String): ValidacionAcademicaDto</text>
+<line class="edge dashed" x1="1256.8" y1="910" x2="428" y2="910" marker-end="url(#open)"/>
+<rect class="elabelbg" x="768.12" y="893" width="148.55999999999997" height="14"/><text x="842.4" y="904" text-anchor="middle" class="elabel">ValidacionAcademicaDto</text>
+<line class="edge" x1="428" y1="1076" x2="1059.6" y2="1076" marker-end="url(#arrow)"/>
+<rect class="elabelbg" x="669.52" y="1027" width="148.55999999999997" height="14"/><text x="743.8" y="1038" text-anchor="middle" class="elabel">validarDocenteTecnico(</text><rect class="elabelbg" x="620.92" y="1043" width="245.76" height="14"/><text x="743.8" y="1054" text-anchor="middle" class="elabel">solicitud: ValidacionVinculoRequest):</text><rect class="elabelbg" x="676" y="1059" width="135.6" height="14"/><text x="743.8" y="1070" text-anchor="middle" class="elabel">ValidacionVinculoDto</text>
+<line class="edge dashed" x1="1059.6" y1="1114" x2="428" y2="1114" marker-end="url(#open)"/>
+<rect class="elabelbg" x="676" y="1097" width="135.6" height="14"/><text x="743.8" y="1108" text-anchor="middle" class="elabel">ValidacionVinculoDto</text>
+<line class="edge dashed" x1="418" y1="1408" x2="95" y2="1408" marker-end="url(#open)"/>
+<rect class="elabelbg" x="220.36" y="1391" width="77.27999999999999" height="14"/><text x="259" y="1402" text-anchor="middle" class="elabel">PrestamoDto</text>
+<rect class="elabelbg" x="457.6" y="266" width="437.99999999999994" height="16"/><text x="460.6" y="278">[el equipo solicitado es de categoría restringida y requiere</text><rect class="elabelbg" x="457.6" y="282" width="423.59999999999997" height="16"/><text x="460.6" y="294">autorización previa del jefe de laboratorio o del docente]</text><rect class="elabelbg" x="129.6" y="488" width="445.19999999999993" height="16"/><text x="132.6" y="500">[el técnico identifica al estudiante leyendo un código con la</text><rect class="elabelbg" x="129.6" y="504" width="142.79999999999998" height="16"/><text x="132.6" y="516">cámara del celular]</text><rect class="elabelbg" x="457.6" y="552" width="452.4" height="16"/><text x="460.6" y="564">[el equipo fue reservado previamente y el estudiante lo retira</text><rect class="elabelbg" x="457.6" y="568" width="272.4" height="16"/><text x="460.6" y="580">identificándose con su propia cuenta]</text><rect class="elabelbg" x="144" y="774" width="387.59999999999997" height="16"/><text x="147" y="786">[el equipo está prestado, en mantenimiento o fuera de</text><rect class="elabelbg" x="144" y="790" width="92.39999999999999" height="16"/><text x="147" y="802">circulación]</text><rect class="elabelbg" x="144" y="930" width="401.99999999999994" height="16"/><text x="147" y="942">[el sistema académico no valida la matrícula, carrera o</text><rect class="elabelbg" x="144" y="946" width="200.39999999999998" height="16"/><text x="147" y="958">asignaturas del estudiante]</text><rect class="elabelbg" x="457.6" y="994" width="294" height="16"/><text x="460.6" y="1006">[el solicitante del préstamo es docente]</text><rect class="elabelbg" x="144" y="1150" width="430.79999999999995" height="16"/><text x="147" y="1162">[el solicitante no es estudiante matriculado en el semestre</text><rect class="elabelbg" x="144" y="1166" width="401.99999999999994" height="16"/><text x="147" y="1178">vigente ni docente con contrato vigente, o es exalumno]</text><rect class="elabelbg" x="144" y="1214" width="401.99999999999994" height="16"/><text x="147" y="1226">[la persona tiene un atraso de devolución o un daño sin</text><rect class="elabelbg" x="144" y="1230" width="70.8" height="16"/><text x="147" y="1242">resolver]</text><rect class="elabelbg" x="144" y="1278" width="351.59999999999997" height="16"/><text x="147" y="1290">[la persona ya tiene tres préstamos simultáneos]</text><rect class="elabelbg" x="144" y="1326" width="452.4" height="16"/><text x="147" y="1338">[el equipo es de uso exclusivo en el laboratorio y el préstamo</text><rect class="elabelbg" x="144" y="1342" width="164.39999999999998" height="16"/><text x="147" y="1354">es para llevar a casa]</text>
+</svg>

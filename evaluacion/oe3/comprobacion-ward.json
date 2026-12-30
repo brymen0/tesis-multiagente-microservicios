@@ -1,0 +1,42 @@
+{
+  "project_id": "963b1c1e-ae8d-437b-beb9-60c96f136f02",
+  "casos": 25,
+  "pares": 300,
+  "scipy": "1.13.0",
+  "distancia_combinada": {
+    "negativos": 0,
+    "menor_sin_el_cero_trivial": 0.01652,
+    "mayor": 1.28171,
+    "euclidea": true
+  },
+  "terminos_normalizados_como_distancias_al_cuadrado": {
+    "texto": {
+      "negativos": 4,
+      "menor_sin_el_cero_trivial": -0.05119,
+      "mayor": 1.50559,
+      "euclidea": false
+    },
+    "relaciones": {
+      "negativos": 2,
+      "menor_sin_el_cero_trivial": -0.13199,
+      "mayor": 2.06764,
+      "euclidea": false
+    },
+    "datos": {
+      "negativos": 0,
+      "menor_sin_el_cero_trivial": -0.0,
+      "mayor": 3.21705,
+      "euclidea": true
+    }
+  },
+  "pares_a_distancia_maxima": {
+    "relaciones": 278,
+    "datos": 258
+  },
+  "reproduccion": {
+    "k": 5,
+    "ari_con_la_ejecucion": 1.0,
+    "silueta": 0.105,
+    "silueta_guardada": 0.105
+  }
+}

@@ -1,0 +1,2630 @@
+{
+ "commandcode/gpt-6-luna": {
+  "REQ-C-006": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.». La evidencia literal «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.» satisface la regla de Necesario: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Apropiado": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.». «gestionar el préstamo» no concreta qué operación observable comprende gestionar; falta condición y resultado detallado."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.». «todas las facultades» y «todos los tipos» son cuantificadores universales sin límites verificables en el enunciado."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Completo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.». La evidencia literal «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.» satisface la regla de Singular: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.». La evidencia literal «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.» satisface la regla de Verificable: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.». La evidencia literal «El sistema debe gestionar el préstamo de los equipos de los laboratorios de todas las facultades de la universidad, cubriendo todos los tipos de equipo que en ellos se prestan.» satisface la regla de Conforme: el resultado queda identificado y no requiere inferir información adicional."
+   }
+  },
+  "REQ-C-009": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de Necesario: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de Apropiado: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de No Ambiguo: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de Completo: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de Singular: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de Factible: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de Verificable: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de Correcto: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.». La evidencia literal «El sistema debe permitir la carga masiva del inventario inicial de equipos desde archivos Excel (hojas de cálculo), uno por laboratorio, con una fila por equipo y las columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo.» satisface la regla de Conforme: el resultado queda identificado y no requiere inferir información adicional."
+   }
+  },
+  "REQ-C-010": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» satisface la regla de Necesario: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» satisface la regla de Apropiado: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface No Ambiguo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». HEREDADO de la fuente: «los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura»; faltan esos datos para determinar y probar la integración. La decisión C-002 confirma que inicia desde la primera fase, no concreta el mecanismo."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» satisface la regla de Singular: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» satisface la regla de Factible: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» satisface la regla de Verificable: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» satisface la regla de Correcto: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de activos fijos desde la primera fase, tomando de allí el código de activo de cada equipo al registrarlo o cargarlo desde el Excel; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» satisface la regla de Conforme: el resultado queda identificado y no requiere inferir información adicional."
+   }
+  },
+  "REQ-C-019": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.». La evidencia literal «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.» satisface la regla de Necesario: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.». La evidencia literal «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.» satisface la regla de Apropiado: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.». La evidencia literal «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.» satisface la regla de No Ambiguo: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.». La evidencia literal «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.» satisface la regla de Completo: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.». «permitir solicitar préstamos únicamente ... y ... excluir» define más de una condición/resultado de elegibilidad que puede implementarse y probarse por separado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.». La evidencia literal «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.» satisface la regla de Factible: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.». La evidencia literal «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.» satisface la regla de Verificable: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.». La evidencia literal «El sistema debe permitir solicitar préstamos únicamente a estudiantes matriculados en el semestre vigente o a docentes con contrato vigente, y debe excluir a los exalumnos.» satisface la regla de Conforme: el resultado queda identificado y no requiere inferir información adicional."
+   }
+  },
+  "REQ-C-022": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.». La evidencia literal «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.» satisface la regla de Necesario: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.». La evidencia literal «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.» satisface la regla de Apropiado: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.». «registrar y atender» y «permitiendo adjuntar una fotografía» reúnen capacidades que pueden cumplirse o fallar independientemente; exigen pruebas separadas."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.». «atender los daños» no precisa qué acción ni actor resuelve la atención; falta definir el alcance del flujo de atención."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.». La evidencia literal «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.» satisface la regla de Singular: el resultado queda identificado y no requiere inferir información adicional."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.». «atender los daños» carece de criterio objetivo de término/resultado; el texto solo enumera datos del registro y adjunto."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.». La evidencia literal «El sistema debe registrar y atender los daños de los equipos de laboratorio, indicando qué se rompió, quién tenía el equipo y el estado de atención del daño, y permitiendo adjuntar una fotografía al registro de daño.» satisface la regla de Conforme: el resultado queda identificado y no requiere inferir información adicional."
+   }
+  },
+  "REQ-C-027": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de Apropiado sin que el lector deba inferir una condición esencial."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de No Ambiguo sin que el lector deba inferir una condición esencial."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de Completo sin que el lector deba inferir una condición esencial."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de Singular sin que el lector deba inferir una condición esencial."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de Factible sin que el lector deba inferir una condición esencial."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de Verificable sin que el lector deba inferir una condición esencial."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de Correcto sin que el lector deba inferir una condición esencial."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.». La evidencia literal «El sistema debe avisar al técnico del laboratorio siete (7) días antes de la fecha programada del mantenimiento preventivo de un equipo. No se notifica a los estudiantes.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-028": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de Apropiado sin que el lector deba inferir una condición esencial."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de No Ambiguo sin que el lector deba inferir una condición esencial."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de Completo sin que el lector deba inferir una condición esencial."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de Singular sin que el lector deba inferir una condición esencial."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de Factible sin que el lector deba inferir una condición esencial."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de Verificable sin que el lector deba inferir una condición esencial."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de Correcto sin que el lector deba inferir una condición esencial."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.». La evidencia literal «El sistema debe gestionar el mantenimiento de los equipos de laboratorio, registrando para cada mantenimiento realizado quién lo ejecutó, cuánto costó y su estado, sin gestionar la compra de repuestos.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-030": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de Apropiado sin que el lector deba inferir una condición esencial."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de No Ambiguo sin que el lector deba inferir una condición esencial."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de Completo sin que el lector deba inferir una condición esencial."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de Singular sin que el lector deba inferir una condición esencial."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de Factible sin que el lector deba inferir una condición esencial."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de Verificable sin que el lector deba inferir una condición esencial."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de Correcto sin que el lector deba inferir una condición esencial."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.». La evidencia literal «El sistema debe generar un reporte del historial de cada equipo que indique quién lo usó, cuándo y cómo fue devuelto.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-033": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.». La evidencia literal «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.». La evidencia literal «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.» concreta el resultado y satisface el criterio de Apropiado sin que el lector deba inferir una condición esencial."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.». «qué ... usan más», «cuántas solicitudes ...» y «qué equipos se dañan con más frecuencia» no definen periodo ni umbral de comparación para ‘más’; admite interpretaciones distintas."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.». «usan más» y «con más frecuencia» no fijan periodo ni criterio de comparación; ‘todo exportable’ no dice si cada indicador se calcula para igual intervalo."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.». «generar un reporte» con los indicadores y «todo exportable a Excel y PDF» combina generación y exportación en formatos independientes, que pueden probarse por separado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.». «usan más» y «con más frecuencia» son comparativos sin periodo ni métrica; no se puede verificar el orden sin inventar el criterio."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.». La evidencia literal «El sistema debe generar un reporte con los siguientes indicadores: qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia, para sustentar compras; todo exportable a Excel y PDF.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-034": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.». La evidencia literal «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.». «proveer información confiable» no identifica por sí sola un resultado verificable adicional al reporte del estado/uso requerido también en «mediante reportes»; no se define qué hace confiable la información."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface No Ambiguo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.». HEREDADO de la fuente: «confiable» y «decidir sobre mantenimiento y adquisiciones» no especifican criterio, dato o umbral de confiabilidad."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.». La evidencia literal «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.» concreta el resultado y satisface el criterio de Singular sin que el lector deba inferir una condición esencial."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.». HEREDADO de la fuente: «información confiable» es subjetivo y no tiene umbral de aceptación; no cabe una prueba objetiva con el texto."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.». La evidencia literal «El sistema debe proveer información confiable para decidir sobre mantenimiento y adquisiciones, mediante reportes del estado y del uso de los equipos por laboratorio.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-036": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.». La evidencia literal «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.». La evidencia literal «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.» concreta el resultado y satisface el criterio de Apropiado sin que el lector deba inferir una condición esencial."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.». «todos los reportes del sistema» puede incluir reportes futuros o no definidos, con alcance abierto."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Completo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.». «a formato Excel y a formato PDF» exige dos salidas independientes: el sistema podría exportar a uno y fallar el otro."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.». «todos los reportes del sistema» no acota el conjunto de reportes al que se aplica, por lo que no se puede probar el alcance completo."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.». La evidencia literal «El sistema debe permitir exportar los reportes a formato Excel y a formato PDF; la exportación a Excel y PDF aplica a todos los reportes del sistema.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-041": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.». La evidencia literal «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.». La evidencia literal «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.» concreta el resultado y satisface el criterio de Apropiado sin que el lector deba inferir una condición esencial."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.». La evidencia literal «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.» concreta el resultado y satisface el criterio de No Ambiguo sin que el lector deba inferir una condición esencial."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Completo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.». «autenticar», «permitir iniciar sesión únicamente» y «distinguiendo los roles» son resultados separables que exigen pruebas distintas."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.». La evidencia literal «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.» concreta el resultado y satisface el criterio de Verificable sin que el lector deba inferir una condición esencial."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.». La evidencia literal «El sistema debe autenticar a los usuarios para determinar su identidad y su rol antes de permitirles acceder a las funcionalidades, permitiendo iniciar sesión únicamente con la cuenta institucional, sin crear usuarios ni contraseñas nuevas en el sistema, y distinguiendo los roles de técnico de laboratorio y jefe de laboratorio.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-044": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de Apropiado sin que el lector deba inferir una condición esencial."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de No Ambiguo sin que el lector deba inferir una condición esencial."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de Completo sin que el lector deba inferir una condición esencial."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de Singular sin que el lector deba inferir una condición esencial."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de Factible sin que el lector deba inferir una condición esencial."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de Verificable sin que el lector deba inferir una condición esencial."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de Correcto sin que el lector deba inferir una condición esencial."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.». La evidencia literal «El sistema debe notificar al técnico de laboratorio cuando un docente realice una reserva.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-045": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Necesario; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe impedir el préstamo de un equipo restringido (categoría 'restringido' del inventario, p. ej. el generador de señales) sin la autorización previa del jefe de laboratorio o del docente; debe enviar al docente la solicitud de préstamo del equipo restringido y permitirle aprobarla desde la aplicación móvil.». «desde la aplicación móvil» impone un componente de interfaz/implementación; además la decisión C-007 fijó aplicación web adaptable, no nativa."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe impedir el préstamo de un equipo restringido (categoría 'restringido' del inventario, p. ej. el generador de señales) sin la autorización previa del jefe de laboratorio o del docente; debe enviar al docente la solicitud de préstamo del equipo restringido y permitirle aprobarla desde la aplicación móvil.». «jefe de laboratorio o del docente» permite aprobadores distintos; el texto tampoco aclara si cualquiera basta o si se requiere uno concreto para cada equipo."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Completo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe impedir el préstamo de un equipo restringido (categoría 'restringido' del inventario, p. ej. el generador de señales) sin la autorización previa del jefe de laboratorio o del docente; debe enviar al docente la solicitud de préstamo del equipo restringido y permitirle aprobarla desde la aplicación móvil.». «impedir el préstamo», «enviar ... la solicitud» y «permitirle aprobarla» son resultados separados; cada uno puede cumplirse independientemente."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe impedir el préstamo de un equipo restringido (categoría 'restringido' del inventario, p. ej. el generador de señales) sin la autorización previa del jefe de laboratorio o del docente; debe enviar al docente la solicitud de préstamo del equipo restringido y permitirle aprobarla desde la aplicación móvil.». La cláusula «desde la aplicación móvil» contradice la decisión humana C-007 que determinó aplicación web adaptable, no nativa; así redactada exige una interfaz excluida."
+   },
+   "Correcto": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe impedir el préstamo de un equipo restringido (categoría 'restringido' del inventario, p. ej. el generador de señales) sin la autorización previa del jefe de laboratorio o del docente; debe enviar al docente la solicitud de préstamo del equipo restringido y permitirle aprobarla desde la aplicación móvil.». La decisión C-007 excluye aplicación móvil nativa y el texto la exige literalmente («desde la aplicación móvil»); contradice la decisión de usuario, key C-007."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe impedir el préstamo de un equipo restringido (categoría 'restringido' del inventario, p. ej. el generador de señales) sin la autorización previa del jefe de laboratorio o del docente; debe enviar al docente la solicitud de préstamo del equipo restringido y permitirle aprobarla desde la aplicación móvil.». Incumple condición (4) de enunciado bien formado: «desde la aplicación móvil» impone detalle de interfaz. También contradice decisión C-007."
+   }
+  },
+  "REQ-C-046": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de Necesario sin que el lector deba inferir una condición esencial."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de Apropiado sin que el lector deba inferir una condición esencial."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de No Ambiguo sin que el lector deba inferir una condición esencial."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de Completo sin que el lector deba inferir una condición esencial."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de Singular sin que el lector deba inferir una condición esencial."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de Factible sin que el lector deba inferir una condición esencial."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de Verificable sin que el lector deba inferir una condición esencial."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de Correcto sin que el lector deba inferir una condición esencial."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.». La evidencia literal «El sistema debe permitir conocer si un equipo está disponible o no se encuentra en el laboratorio, considerando los equipos en mantenimiento como no disponibles para reserva.» concreta el resultado y satisface el criterio de Conforme sin que el lector deba inferir una condición esencial."
+   }
+  },
+  "REQ-C-048": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar Necesario y satisface su criterio sin inferencias adicionales."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar Apropiado y satisface su criterio sin inferencias adicionales."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar No Ambiguo y satisface su criterio sin inferencias adicionales."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar Completo y satisface su criterio sin inferencias adicionales."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar Singular y satisface su criterio sin inferencias adicionales."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar Factible y satisface su criterio sin inferencias adicionales."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar Verificable y satisface su criterio sin inferencias adicionales."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar Correcto y satisface su criterio sin inferencias adicionales."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.». La evidencia literal «El sistema debe enviar a los estudiantes un recordatorio de la devolución del equipo 24 horas (un día) antes de la fecha de vencimiento.» permite valorar Conforme y satisface su criterio sin inferencias adicionales."
+   }
+  },
+  "REQ-C-057": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» permite valorar Necesario y satisface su criterio sin inferencias adicionales."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» permite valorar Apropiado y satisface su criterio sin inferencias adicionales."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface No Ambiguo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». HEREDADO de la fuente: «los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura»; faltan nombres/mecanismos para completar la integración; la decisión sobre integraciones acepta ese supuesto sin concretarlo."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» permite valorar Singular y satisface su criterio sin inferencias adicionales."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» permite valorar Factible y satisface su criterio sin inferencias adicionales."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» permite valorar Verificable y satisface su criterio sin inferencias adicionales."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» permite valorar Correcto y satisface su criterio sin inferencias adicionales."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.». La evidencia literal «El sistema debe integrarse con el sistema de Talento Humano (TH) para validar docentes y técnicos de laboratorio; los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura.» permite valorar Conforme y satisface su criterio sin inferencias adicionales."
+   }
+  },
+  "REQ-C-058": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.». La evidencia literal «El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.» permite valorar Necesario y satisface su criterio sin inferencias adicionales."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.». «gestionar las solicitudes» no especifica cuál es el comportamiento del flujo, quién decide la aprobación ni cuándo; resulta demasiado general."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface No Ambiguo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.». HEREDADO de la fuente: «registrando su aprobación o rechazo» no identifica quién aprueba ni qué condición determina aceptación, salvo falta de equipos para un rechazo; falta el disparador de aprobación."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.». «aprobación o rechazo» establece resultados alternativos cuyas acciones/criterios pueden probarse independientemente."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.». «gestionar las solicitudes» no delimita las acciones del flujo ni las condiciones para aprobar; datos insuficientes para establecer factibilidad concreta."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.». La evidencia literal «El sistema debe gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles.» permite valorar Conforme y satisface su criterio sin inferencias adicionales."
+   }
+  },
+  "REQ-C-060": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.». La evidencia literal «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.» permite valorar Necesario y satisface su criterio sin inferencias adicionales."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.». La evidencia literal «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.» permite valorar Apropiado y satisface su criterio sin inferencias adicionales."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.». «el estudiante que lo recibió» frente a «quién usó los equipos» distingue receptor de usuario efectivo sin explicar si son la misma persona; quedan lecturas diferentes."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.». HEREDADO de las fuentes: los fragmentos dicen «mantenga el historial de uso» y «quién los usa y cuándo», pero no concretan si usuario y estudiante receptor son la misma entidad ni los datos temporales exactos."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.». El registro del uso y el historial (con los datos de préstamo/devolución) son capacidades que podrían probarse de forma independiente."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.». «quién usó» no se resuelve si es estudiante receptor o cualquier usuario efectivo; falta dato que permita evaluar esa extensión del historial."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.». La evidencia literal «El sistema debe mantener el historial de uso de cada equipo, registrando por cada uso el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió, así como quién usó los equipos y cuándo.» permite valorar Conforme y satisface su criterio sin inferencias adicionales."
+   }
+  },
+  "REQ-C-061": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.». La evidencia literal «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.» permite valorar Necesario y satisface su criterio sin inferencias adicionales."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.». La evidencia literal «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.» permite valorar Apropiado y satisface su criterio sin inferencias adicionales."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.». La evidencia literal «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.» permite valorar No Ambiguo y satisface su criterio sin inferencias adicionales."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Completo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.». «registrar el préstamo», «el registro lo realiza el personal» y «pudiendo registrarse escaneando» impone tanto resultado de registro como modo alternativo de captura; son funcionalidades independientemente comprobables."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.». La evidencia literal «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.» permite valorar Verificable y satisface su criterio sin inferencias adicionales."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.». La evidencia literal «El sistema debe registrar el préstamo de cada equipo, incluyendo la identidad del estudiante que lo recibe (identificado con su cuenta institucional) y la fecha y hora del préstamo; el registro lo realiza el personal del laboratorio y el préstamo queda a nombre del estudiante, pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos.» permite valorar Conforme y satisface su criterio sin inferencias adicionales."
+   }
+  },
+  "REQ-C-062": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar Necesario y satisface su criterio sin inferencias adicionales."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar Apropiado y satisface su criterio sin inferencias adicionales."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar No Ambiguo y satisface su criterio sin inferencias adicionales."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar Completo y satisface su criterio sin inferencias adicionales."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar Singular y satisface su criterio sin inferencias adicionales."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar Factible y satisface su criterio sin inferencias adicionales."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar Verificable y satisface su criterio sin inferencias adicionales."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar Correcto y satisface su criterio sin inferencias adicionales."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.». La evidencia literal «El sistema debe permitir que cada estudiante retire el equipo reservado identificándose con su propia cuenta.» permite valorar Conforme y satisface su criterio sin inferencias adicionales."
+   }
+  },
+  "REQ-C-063": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.». La evidencia literal «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.» permite valorar Necesario y satisface su criterio sin inferencias adicionales."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.». La evidencia literal «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.» permite valorar Apropiado y satisface su criterio sin inferencias adicionales."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.». La evidencia literal «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.» permite valorar No Ambiguo y satisface su criterio sin inferencias adicionales."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Completo; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.». «registrar ... fecha», «estado o condición» y «verificación de que el equipo esté completo» agrupan registro, valoración de condición y verificación de integridad, probables por separado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Factible; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.». La evidencia literal «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.» permite valorar Verificable y satisface su criterio sin inferencias adicionales."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La evidencia citada en el enunciado satisface Correcto; la justificación de valoración no identifica una deficiencia aplicable."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.». La evidencia literal «El sistema debe registrar la devolución (cierre) de cada préstamo cuando el equipo es entregado, incluyendo la fecha, el estado o condición en que se devuelve (incluidos los casos de devolución dañada) y la verificación de que el equipo esté completo; el registro lo realiza el personal del laboratorio.» permite valorar Conforme y satisface su criterio sin inferencias adicionales."
+   }
+  },
+  "REQ-C-067": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.». La evidencia literal «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.» permite valorar Necesario y satisface su criterio sin inferencias adicionales."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.». «identificar al estudiante mediante la lectura de un código con la cámara del celular» repite el efecto de identificar al estudiante recogido junto a su cuenta en REQ-C-061/escaneo del estudiante; función de identificación duplicada."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "Evidencia: «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.». «un código» no especifica qué código identifica al estudiante; puede ser QR, código institucional u otro, llevando a implementaciones distintas."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.». La evidencia literal «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.» permite valorar Completo y satisface su criterio sin inferencias adicionales."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.». La evidencia literal «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.» permite valorar Singular y satisface su criterio sin inferencias adicionales."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.». La evidencia literal «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.» permite valorar Factible y satisface su criterio sin inferencias adicionales."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.». La evidencia literal «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.» permite valorar Verificable y satisface su criterio sin inferencias adicionales."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La fuente vinculada dice «identificar al estudiante mediante la lectura de un código con la cámara del celular»; el requisito conserva ese comportamiento y alcance."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Evidencia: «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.». La evidencia literal «El sistema debe permitir identificar al estudiante mediante la lectura de un código con la cámara del celular.» permite valorar Conforme y satisface su criterio sin inferencias adicionales."
+   }
+  }
+ },
+ "commandcode/moonshotai/Kimi-K3": {
+  "REQ-C-006": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Declara la capacidad marco del sistema (gestión del préstamo con cobertura total); ningún otro requerimiento produce ese efecto de alcance."
+   },
+   "Apropiado": {
+    "score": 0,
+    "justificacion": "Demasiado general: \"gestionar el préstamo de los equipos\" no dice quién opera, qué operaciones concretas ni bajo qué condición; es un enunciado de alcance, no de comportamiento observable."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: cobertura de \"todas las facultades de la universidad\" y \"todos los tipos de equipo que en ellos se prestan\", alcance fijado por la decisión Q-001 (memorando) y C-001."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "No promete cantidades ni condiciones sin cerrar; el alcance (\"todas las facultades\", \"todos los tipos\") quedó cerrado por decisión del usuario (C-001)."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un solo verbo de acción (\"gestionar\") con su alcance; declara una única capacidad marco."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Plausible: gestión de préstamos en laboratorios universitarios con restricciones normales."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio formulable: dado el sistema desplegado, se verifica que el préstamo opera en todos los laboratorios y para todos los tipos de equipo (\"todas las facultades\", \"todos los tipos\")."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a las fuentes: \"gestionar el préstamo de equipos de laboratorio\" (REQ-notas-reunion-29oct-018), \"su préstamo y su uso\" (REQ-documento-organizacional-002) y \"préstamo de equipos de los laboratorios de todas las facultades... cubriendo todos los tipos\" (REQ-memorando-001); no añade alcance."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro (\"El sistema\"), obligación afirmativa (\"debe\"), sin implementación ni cláusulas abiertas; \"todas\"/\"todos\" están acotados por \"de la universidad\" y \"que en ellos se prestan\"."
+   }
+  },
+  "REQ-C-009": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La carga masiva inicial es esencial para arrancar (\"a mano son como 400 equipos\", REQ-entrevista-laboratorista-005) y no la cubre otro requerimiento."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Menciona Excel como formato de entrada fijado por las fuentes (\"el inventario existente se cargará desde las hojas de cálculo\", REQ-documento-organizacional-013) y por la decisión Q-005 (laboratorista), que fija las columnas; es regla de negocio, no decisión de diseño."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: \"uno por laboratorio, con una fila por equipo\" y columnas enumeradas."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Estructura cerrada: \"columnas nombre, categoría, código, marca, modelo, serie, ubicación y código de activo\" (decisión Q-005, laboratorista)."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una única operación: la carga masiva del inventario inicial."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Importación de hojas de cálculo es trivialmente alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un archivo por laboratorio con las columnas dadas, al cargarlo se verifica una fila por equipo importada."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Respaldado por \"Excel por laboratorio. Subir masivo (importador)\" (REQ-notas-reunion-29oct-002), REQ-documento-organizacional-013 y REQ-entrevista-laboratorista-005 con las columnas de la decisión Q-005."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable, sin cláusulas abiertas."
+   }
+  },
+  "REQ-C-010": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Obtener el código de activo desde activos fijos es exigido por la dirección (\"el director insiste\", REQ-notas-reunion-29oct-003) y decidido para la primera fase (C-002); único."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Describe el 'qué' (integrarse para tomar el código de activo) y difiere explícitamente el 'cómo': \"los nombres exactos y mecanismos de integración se definirán en la fase de arquitectura\"."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura tras la decisión Q-001 (documento-organizacional): \"el código de activo de cada equipo se obtiene del sistema de activos fijos al registrarlo o cargarlo desde el excel\"."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Cierra qué se toma (\"el código de activo\"), cuándo (\"al registrarlo o cargarlo desde el Excel\") y cuándo se integra (\"desde la primera fase\", C-002); lo diferido está declarado y decidido (Q-002 notas)."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: la obtención del código de activo desde el sistema externo."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Integración con un sistema institucional existente, dependencia declarada explícitamente."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un alta o carga de equipo, se verifica que el código de activo proviene del sistema de activos fijos."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Casi literal de la fuente: \"Integrar con activos fijos desde la primera fase (el director insiste, código de activo debe venir de allá)\" (REQ-notas-reunion-29oct-003)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable, sin imponer tecnología."
+   }
+  },
+  "REQ-C-019": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Regla de elegibilidad esencial para el préstamo; única."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Condición de elegibilidad concreta (\"matriculados en el semestre vigente\", \"contrato vigente\"), nivel 'qué'."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: habilita a estudiantes matriculados y docentes con contrato vigente, y \"debe excluir a los exalumnos\"."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Criterios de elegibilidad cerrados y verificables contra los sistemas académico y de TH (REQ-C-056, REQ-C-057)."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una única regla de elegibilidad (habilitación y su exclusión son la misma cara)."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Validación contra sistemas institucionales declarados en el propio conjunto."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un exalumno, al solicitar se verifica el rechazo; dado un matriculado, se verifica la habilitación."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Casi literal: \"que solo pida préstamos quien esté matriculado este semestre, o el docente con contrato vigente. Los exalumnos no.\" (REQ-entrevista-jefe-laboratorio-005)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable, condiciones cerradas."
+   }
+  },
+  "REQ-C-022": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El registro y seguimiento de daños es esencial (alimenta bloqueo, retiro de circulación y reportes); único."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Nivel 'qué' con datos concretos (\"qué se rompió, quién tenía el equipo y el estado de atención\"), sin imponer solución."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: registro del daño con esos datos y foto opcional adjunta."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Datos del registro cerrados; el alcance de \"atender\" quedó fijado por la decisión Q-001 (documento-organizacional): solo registra y da seguimiento."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado integrado: el registro del daño con su seguimiento (\"estado de atención\") y la fotografía como contenido del mismo registro."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Registro con adjuntos, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un daño reportado, se verifica el registro con qué se rompió, quién lo tenía, su estado de atención y la foto adjunta."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Cada parte respaldada: \"qué se rompió y quién lo tenía\" (REQ-entrevista-laboratorista-018), foto (REQ-entrevista-laboratorista-019), estado de atención (REQ-documento-organizacional-009) y frecuencia de daños (REQ-correo-vicedecano-008)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable, sin cláusulas abiertas."
+   }
+  },
+  "REQ-C-027": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El aviso previo del mantenimiento es esencial para ejecutarlo a tiempo; único (decisión Q-001 jefe)."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Notificación con destinatario, evento y anticipación; nivel 'qué'."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura tras la decisión Q-001 (jefe): \"Al técnico del laboratorio, 7 días antes... No se notifica a los estudiantes.\""
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Anticipación (\"siete (7) días\"), destinatario (\"el técnico del laboratorio\") y evento (\"la fecha programada del mantenimiento preventivo\") cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: el aviso anticipado al técnico."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Notificación programada, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un mantenimiento programado, se verifica el aviso al técnico exactamente 7 días antes y la ausencia de aviso a estudiantes."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "La fuente (\"hay que avisar cuando se acerca\", REQ-entrevista-jefe-laboratorio-011) quedó concretada por la decisión Q-001; el REQ-C la refleja literalmente."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro y obligación afirmativa; la exclusión final (\"No se notifica a los estudiantes\") delimita alcance decidido, no niega la acción principal."
+   }
+  },
+  "REQ-C-028": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La gestión del mantenimiento realizado es esencial y complementaria a la programación (REQ-C-078) sin duplicarla."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Nivel 'qué' con datos concretos (\"quién lo ejecutó, cuánto costó y su estado\"); la exclusión de repuestos delimita alcance decidido (Q-001 documento-organizacional)."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: registro del mantenimiento realizado con esos datos, sin compra de repuestos."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Datos del registro cerrados; alcance de la gestión fijado por la decisión Q-001 (documento-organizacional): registrar y dar seguimiento."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: la gestión/registro del mantenimiento; los datos son contenido del mismo."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Registro de mantenimientos, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un mantenimiento realizado, se verifica el registro de ejecutor, costo y estado."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Respaldado por \"Registramos quién lo hizo y cuánto costó\" (REQ-entrevista-jefe-laboratorio-013) y \"sin gestionar la compra de repuestos\" (REQ-documento-organizacional-010)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\" afirmativo en la acción principal; la exclusión de repuestos es delimitación de alcance."
+   }
+  },
+  "REQ-C-030": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El reporte de historial por equipo es una de las salidas pedidas explícitamente por el jefe; único."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Reporte con contenido definido (\"quién lo usó, cuándo y cómo fue devuelto\"), nivel 'qué'."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: historial por equipo con esos tres datos."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Sujeto del reporte (cada equipo) y contenido cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único reporte; los datos son su contenido."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Reporte sobre datos ya registrados (REQ-C-060), alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un equipo con usos, al generar el reporte se verifica que lista quién lo usó, cuándo y cómo fue devuelto."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Literal: \"el historial de cada equipo: quién lo usó, cuándo, cómo volvió\" (REQ-entrevista-jefe-laboratorio-014)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-033": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El reporte de indicadores es pedido explícitamente por el vicedecano para sustentar compras; único."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Nivel 'qué' con indicadores enumerados; la exportación a Excel y PDF es regla fijada por la fuente (\"Todo exportable a Excel y PDF\", REQ-correo-vicedecano-005) y la decisión Q-005 (jefe)."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: tres indicadores cerrados (\"qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron por falta de equipos disponibles; y qué equipos se dañan con más frecuencia\")."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Indicadores, propósito (\"para sustentar compras\") y formatos cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único reporte; los indicadores son su contenido, entregado junto."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Requiere datos de carrera/materia, cuya integración está declarada en el propio conjunto (REQ-C-056); alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: al generar el reporte se verifica la presencia de los tres indicadores y su exportación a Excel y PDF."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Casi literal de REQ-correo-vicedecano-005; la frecuencia de daños también en REQ-entrevista-jefe-laboratorio-016."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable, enumeración cerrada."
+   }
+  },
+  "REQ-C-034": {
+   "Necesario": {
+    "score": 0,
+    "justificacion": "Duplica el efecto de los requerimientos de reportes concretos: \"mediante reportes del estado y del uso de los equipos por laboratorio\" ya lo producen REQ-C-030, REQ-C-031 y REQ-C-032; su ausencia no dejaría al sistema deficiente."
+   },
+   "Apropiado": {
+    "score": 0,
+    "justificacion": "Demasiado general: \"proveer información confiable para decidir sobre mantenimiento y adquisiciones\" es un objetivo de negocio, no un comportamiento observable con quién, qué y condición."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "\"información confiable\" admite varias lecturas ejecutables distintas (sin errores, completa, siempre disponible) sin que el texto decida."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "No define qué reportes concretos ni qué hace \"confiable\" a la información. HEREDADO: la fuente es igual de abstracta (\"información confiable para decidir sobre mantenimiento y adquisiciones\", REQ-documento-organizacional-018)."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único propósito declarado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "El soporte mediante reportes es alcanzable."
+   },
+   "Verificable": {
+    "score": 0,
+    "justificacion": "\"confiable\" es un adjetivo de calidad sin umbral: la prueba requeriría inventar el criterio de confiabilidad. HEREDADO de la fuente."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a \"de modo que la Universidad disponga de información confiable para decidir sobre mantenimiento y adquisiciones\" (REQ-documento-organizacional-018); no añade alcance."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción declarada (\"proveer información\"), sin implementación ni cláusulas abiertas."
+   }
+  },
+  "REQ-C-036": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La exportación transversal a todos los reportes es capacidad única; REQ-C-033 solo la menciona para su propio reporte."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Formatos fijados como regla por la fuente (\"que todo se pueda sacar a Excel y a PDF\", REQ-entrevista-jefe-laboratorio-018) y la decisión Q-005 (jefe): \"aplica a todos los reportes del sistema\"."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: exportación a dos formatos, aplicable a todos los reportes."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Formatos y alcance (\"todos los reportes del sistema\") cerrados por la decisión Q-005."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una única capacidad (exportación) con dos formatos soportados."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Exportación a Excel/PDF, alcanzable con bibliotecas comunes."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado cualquier reporte del sistema, se verifica que puede exportarse a Excel y a PDF."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Respaldado por la fuente y por la decisión Q-005 que extendió la exportación a todos los reportes."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable; \"todos los reportes\" está acotado al conjunto de reportes del sistema."
+   }
+  },
+  "REQ-C-041": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La autenticación es condición de todo el sistema; única."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Nivel 'qué': mecanismo de negocio (\"únicamente con la cuenta institucional\") fijado por la fuente (REQ-correo-vicedecano-002), sin imponer tecnología."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: autenticar con cuenta institucional y distinguir los roles nombrados."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Mecanismo (cuenta institucional), restricción (\"sin crear usuarios ni contraseñas nuevas\") y roles a distinguir (\"técnico de laboratorio y jefe de laboratorio\", tras T-002) cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una única capacidad: la autenticación con determinación de identidad y rol."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Autenticación delegada al directorio institucional (REQ-C-055), dependencia declarada."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un usuario con cuenta institucional, al iniciar sesión se verifica su identidad y su rol; con otra cuenta, se verifica el rechazo."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Respaldado por \"entren únicamente con su cuenta institucional\" (REQ-correo-vicedecano-002), identidad y rol (REQ-entrevista-jefe-laboratorio-024) y los roles tras unificar \"laboratorista\"=\"técnico de laboratorio\" por T-002 (REQ-entrevista-laboratorista-029)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\" afirmativo; la restricción de no crear credenciales delimita alcance decidido."
+   }
+  },
+  "REQ-C-044": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Notificación pedida por dos fuentes independientes (REQ-chat-003, REQ-entrevista-laboratorista-024); única."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Notificación con destinatario y evento definidos; nivel 'qué'."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: avisar \"al técnico de laboratorio\" (término unificado por T-002) \"cuando un docente realice una reserva\"."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Destinatario y evento disparador cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: la notificación."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Notificación por evento, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dada una reserva de un docente, se verifica que el técnico recibe la notificación."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a \"que a mí me llegue el aviso cuando usted reserve\" (REQ-chat-003) y \"que se me avise a mí cuando alguien reserve\" (REQ-entrevista-laboratorista-024); actor unificado por T-002."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-045": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La autorización de restringidos es regla esencial de la categoría (decisiones C-003, Q-003 chat y Q-003 laboratorista); única."
+   },
+   "Apropiado": {
+    "score": 0,
+    "justificacion": "Demasiado específico: \"permitirle aprobarla desde la aplicación móvil\" fija un componente/plataforma de interfaz. La fuente dice \"desde el celular\" (REQ-chat-011) y la decisión C-007 fijó \"aplicación web adaptable al celular, no nativa\"; \"aplicación móvil\" no está respaldado como regla de negocio."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "Doble lectura en el flujo: autoriza \"el jefe de laboratorio o del docente\" pero \"debe enviar al docente la solicitud\"; no se identifica qué docente la recibe ni qué ocurre cuando autoriza el jefe. INTRODUCIDO al fusionar fuentes con autorizadores distintos (REQ-entrevista-jefe-laboratorio-003, REQ-chat-010/011) sin cerrar el destinatario."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "Falta cerrar el actor destinatario de la solicitud (\"enviar al docente\") cuando la autorización puede ser del jefe o del docente. INTRODUCIDO por la fusión sin resolver el flujo."
+   },
+   "Singular": {
+    "score": 0,
+    "justificacion": "Coordina tres acciones que se prueban por separado: \"impedir el préstamo... sin la autorización\", \"enviar al docente la solicitud\" y \"permitirle aprobarla\"; el sistema podría bloquear y fallar el envío."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Flujo de aprobación con notificación, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un equipo restringido sin autorización previa, se verifica el impedimento del préstamo; con aprobación del autorizador, se verifica que procede."
+   },
+   "Correcto": {
+    "score": 0,
+    "justificacion": "Contradice la decisión RESOLVED C-007 (\"aplicación web adaptable al celular, no nativa\"): la fuente dice \"apruebe desde el celular\" (REQ-chat-011) y el REQ-C lo convirtió en \"desde la aplicación móvil\", añadiendo una concreción no respaldada. El núcleo (impedir sin autorización del jefe o del docente) sí está respaldado (REQ-entrevista-jefe-laboratorio-003, REQ-chat-010)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\" afirmativo; \"p. ej. el generador de señales\" es ejemplo ilustrativo cerrado, no cláusula abierta."
+   }
+  },
+  "REQ-C-046": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La consulta de disponibilidad es base de préstamos y reservas; única."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Comportamiento observable: consulta del estado de disponibilidad con una regla concreta (\"los equipos en mantenimiento como no disponibles para reserva\")."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: disponible o no, con la regla de mantenimiento explícita."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Objeto (un equipo), estados (disponible / no se encuentra) y regla de exclusión (mantenimiento) cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una única consulta."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Consulta de estado derivada de préstamos y mantenimiento, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un equipo en mantenimiento, se verifica que la consulta lo muestra no disponible; dado uno libre, disponible."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a \"a veces no sé si el equipo está o no está\" (REQ-entrevista-laboratorista-003) y \"los otros 2 están en mantenimiento\" (REQ-chat-013)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-048": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El recordatorio reduce atrasos y fijó su anticipación por decisión (Q-001 chat: \"24 horas antes\"); único."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Notificación con destinatario, anticipación y evento; nivel 'qué'."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura tras la decisión Q-001 (chat): \"24 horas (un día) antes de la fecha de vencimiento\"."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Anticipación con unidad (\"24 horas\"), destinatarios (\"los estudiantes\") y evento base (\"la fecha de vencimiento\") cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: el recordatorio."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Notificación programada, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un préstamo que vence mañana, se verifica que el estudiante recibe el recordatorio 24 horas antes."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Respaldado por REQ-chat-004 y REQ-entrevista-laboratorista-023 (\"un día antes\"), con la anticipación fijada por la decisión Q-001 (chat)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable, umbral presente."
+   }
+  },
+  "REQ-C-057": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Sustenta la elegibilidad de docentes (REQ-C-019) y la validación de técnicos; único."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Describe el 'qué' (\"validar docentes y técnicos de laboratorio\") y difiere el mecanismo a arquitectura (decisión Q-002 notas)."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura; \"TH\" se expande en el propio enunciado (\"Talento Humano (TH)\"). Terminología unificada por T-002."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Sistema externo y población a validar cerrados; lo diferido declarado."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una única integración de validación."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Integración institucional declarada, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un docente o técnico, se verifica que el sistema valida su condición contra TH."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a \"TH → validar docentes y laboratoristas\" (REQ-notas-reunion-29oct-017), con \"laboratoristas\" unificado a \"técnicos de laboratorio\" por la decisión T-002."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-058": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La gestión de solicitudes de uso (con su resultado) alimenta el indicador de rechazos del vicedecano (REQ-C-033); única."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Nivel 'qué': registrar el resultado de la solicitud, incluido un motivo concreto (\"rechazo por falta de equipos disponibles\")."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "\"registrando su aprobación o rechazo\" no identifica quién o qué aprueba: lectura de aprobación humana frente a la decisión Q-002 (documento-organizacional) de confirmación automática y la decisión AREAS (\"no hay aprobación de reservas... se registra como rechazada\" si no hay equipos). HEREDADO de la fuente, que tampoco define aprobador (REQ-correo-vicedecano-009)."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "Falta el actor o criterio de aprobación de la solicitud. HEREDADO: la fuente es igual de genérica; las decisiones posteriores (Q-002 documento-organizacional, AREAS punto 6) lo aclaran pero la redacción no las incorpora."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: la solicitud gestionada con su resultado registrado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Registro de resultados de solicitud, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dada una solicitud sin equipos disponibles, se verifica que queda registrada como rechazada."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Literal de la fuente: \"gestionar las solicitudes de uso de laboratorios, registrando su aprobación o rechazo, incluido el rechazo por falta de equipos disponibles\" (REQ-correo-vicedecano-009)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-060": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El historial de uso es exigido por el documento de alcance (\"conserve el historial de uso\", REQ-documento-organizacional-004) y alimenta reportes; único."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Nivel 'qué' con datos por uso enumerados (\"el equipo, el estudiante que lo recibió, la fecha de préstamo, la fecha de devolución y el estado en que se devolvió\")."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura; la cláusula final \"quién usó los equipos y cuándo\" es redundante con los campos, no contradictoria."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Datos por uso cerrados; alcance del historial aceptado en la decisión Q-002 (memorando)."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: el historial; los campos son su contenido."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Registro histórico sobre datos de préstamos, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un uso, se verifica que el historial guarda equipo, estudiante, fechas y estado de devolución."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Respaldado por REQ-memorando-004 (\"mantenga el historial de uso de cada equipo\"), REQ-documento-organizacional-003/004 y \"se registrará quién los usa y cuándo\" (REQ-documento-organizacional-008)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-061": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El registro del préstamo es la capacidad central del sistema; única."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Nivel 'qué' con datos y actor; el escaneo como modo de captura está fijado por las fuentes (\"Escanear el equipo, escanear al estudiante y listo\", REQ-entrevista-laboratorista-011)."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: registro por el personal del laboratorio, a nombre del estudiante identificado con su cuenta institucional (decisión Q-003 memorando)."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Datos (\"la identidad del estudiante... y la fecha y hora\"), actor (\"el personal del laboratorio\") y titularidad (\"a nombre del estudiante\") cerrados por la decisión Q-003 (memorando)."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: el registro del préstamo."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Registro con escaneo, alcanzable."
+   },
+   "Verificable": {
+    "score": 0,
+    "justificacion": "La cláusula \"pudiendo registrarse escaneando el código del equipo y el del estudiante en pocos pasos\" contiene un adjetivo de calidad sin umbral (\"pocos pasos\"): la prueba exigiría inventar el número máximo de pasos. HEREDADO de la fuente (\"en pocos pasos porque ahora pico y fila\", REQ-entrevista-laboratorista-011). El núcleo del registro sí es comprobable."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Respaldado por REQ-memorando-002/005 (registro a nombre del estudiante con cuenta institucional), REQ-entrevista-laboratorista-006/007 (identidad y hora) y REQ-entrevista-laboratorista-011 (escaneo); actor fijado por la decisión Q-003 (memorando)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-062": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El retiro autoidentificado de la reserva es esencial para el flujo de reserva grupal (REQ-C-042); único."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Comportamiento observable: retiro con identificación por cuenta propia."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: \"cada estudiante retire el equipo reservado identificándose con su propia cuenta\"."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Actor (cada estudiante), acción (retirar lo reservado) y medio de identificación (\"su propia cuenta\") cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: el retiro identificado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Verificación de cuenta en el retiro, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un estudiante con reserva, se verifica que retira identificándose con su cuenta; con cuenta ajena, no."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Literal: \"que cada estudiante lo retire con su cuenta\" (REQ-chat-002)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-063": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "El cierre del préstamo es la otra mitad del ciclo; sin ella no hay atrasos, daños ni historial; única."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Nivel 'qué' con datos concretos (\"la fecha, el estado o condición en que se devuelve... y la verificación de que el equipo esté completo\") y actor decidido (C-009)."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Una sola lectura: devolución registrada por el personal al entregarse el equipo (decisión C-009: \"Solo el personal del laboratorio\")."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Momento (\"cuando el equipo es entregado\"), datos (fecha, estado/condición, completitud) y actor (\"el personal del laboratorio\") cerrados."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: el cierre del préstamo; los datos son su contenido."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Registro de devolución con verificación, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dada una entrega, se verifica el registro de fecha, estado/condición (incluida la devolución dañada) y completitud por el personal."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Respaldado por REQ-entrevista-jefe-laboratorio-025, REQ-chat-007 (\"Yo les cierro el préstamo cuando traigan\"), REQ-memorando-003/006 (estado y daños) y REQ-entrevista-laboratorista-008 (\"le arreviso que esté completo\"); actor según C-009."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  },
+  "REQ-C-067": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "La identificación del estudiante por código complementa la del equipo en el registro del préstamo (REQ-C-061); única."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Medio fijado por la fuente (\"Escanear el equipo, escanear al estudiante y listo\", REQ-entrevista-laboratorista-010); nivel 'qué'."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "\"la lectura de un código\" no especifica qué código identifica al estudiante (carné físico, credencial o código digital), dos lecturas con implementación distinta. HEREDADO: la fuente tampoco lo concreta (\"escanear al estudiante\", REQ-entrevista-laboratorista-010)."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "Falta definir la naturaleza y origen de \"un código\" que identifica al estudiante. HEREDADO de la fuente; el dato sigue ausente y el lector tendría que preguntarlo."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: la identificación del estudiante."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Lectura de código con cámara, alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Criterio: dado un estudiante con su código, al leerlo con la cámara se verifica que el sistema determina su identidad."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a \"Escanear el equipo, escanear al estudiante y listo\" (REQ-entrevista-laboratorista-010); no añade alcance."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto claro, \"debe\", acción observable."
+   }
+  }
+ },
+ "commandcode/Qwen/Qwen3.8-Flash": {
+  "REQ-C-006": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Declara el alcance global (\"de todas las facultades de la universidad, cubriendo todos los tipos de equipo\"), efecto que ningún otro requerimiento individual produce."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Describe el \"qué\" (gestión del préstamo con alcance universitario) sin imponer tecnología ni solución de diseño."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "El alcance \"todas las facultades de la universidad\" quedó acotado por las decisiones Q-001 y C-001; una sola lectura."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Actor (el sistema), entidad (préstamo de equipos) y alcance acotado presentes; no hay cantidades sin unidad ni umbrales implícitos."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una sola capacidad (\"gestionar el préstamo\"); \"cubriendo todos los tipos de equipo\" acota el alcance, no añade un segundo resultado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcance plausible para un sistema institucional; sin cifras ni dependencias improbables."
+   },
+   "Verificable": {
+    "score": 0,
+    "justificacion": "\"gestionar el préstamo\" no define un resultado observable: para escribir el criterio de prueba habría que inventar qué verifica Z (registro, aprobación, bloqueo); el enunciado no lo dice."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a sus fuentes: notas-018 (\"gestionar el préstamo de equipos de laboratorio\") y organizacional-002; el alcance de \"todas las facultades\" lo respaldan memorando-001 y las decisiones Q-001 y C-001 (\"Todas las facultades, empezando por Ingeniería\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto (\"El sistema\"), obligación (\"debe gestionar\"), acción observable, sin cláusulas abiertas; los cuantificadores \"todas/todos\" están acotados a las facultades de la universidad."
+   }
+  },
+  "REQ-C-009": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única capacidad de carga masiva inicial; no duplica a 008 (registro individual)."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "La estructura de columnas es regla fijada por la fuente laboratorista-005 y por la decisión Q-005, no una decisión de diseño impuesta."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "\"archivos Excel (hojas de cálculo), uno por laboratorio\" tiene una sola lectura; columnas enumeradas y cerradas."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Formato, granularidad (\"una fila por equipo\") y columnas concretas presentes; actor definido."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: la importación del inventario inicial; las columnas describen su contenido."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Importación de hojas de cálculo es capacidad habitual; laboratorista-005 cita \"como 400 equipos\", volumen razonable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un archivo con \"nombre, categoría, código, marca, modelo, serie, ubicación y código de activo\", se verifica la creación del inventario por laboratorio."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a notas-002 (\"Excel por laboratorio\"), organizacional-013 (\"hojas de cálculo de cada laboratorio\") y laboratorista-005; las columnas las respalda la decisión Q-005."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado; \"Excel\" es regla de negocio fijada por la fuente y la decisión Q-005."
+   }
+  },
+  "REQ-C-010": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único requerimiento que fija la procedencia del código de activo vía integración desde la primera fase."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Describe la obligación funcional (\"tomando de allí el código de activo\") y difiere el cómo a la fase de arquitectura, como decidió el usuario (Q-002)."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "\"desde la primera fase\" y el disparador (\"al registrarlo o cargarlo desde el Excel\") tienen una lectura; la decisión C-002 cerró el conflicto de momento."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Actor, sistema externo, dato y momento definidos; el aplazamiento de mecanismos es decisión explícita (Q-002), no información ausente."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una sola capacidad: obtener el código de activo del sistema de activos fijos."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Integración con un sistema institucional existente; plausible."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado el alta de un equipo, se verifica que el código de activo provenga del sistema de activos fijos."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a notas-003 (\"Integrar con activos fijos desde la primera fase... código de activo debe venir de allá\") y a las decisiones C-002 (\"Desde la primera fase\") y Q-001 (el código se obtiene del sistema de activos fijos)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto, obligación (\"debe integrarse\"), acción observable; la cláusula de diferimiento no introduce detalles de implementación."
+   }
+  },
+  "REQ-C-019": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única regla de elegibilidad del solicitante de préstamos."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Condición de negocio observable; sin cómo."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Sujetos elegibles (\"matriculados en el semestre vigente\", \"docentes con contrato vigente\") y excluidos (\"exalumnos\") únicos."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Condiciones con valor (semestre vigente, contrato vigente) y actores definidos."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una regla de elegibilidad; la exclusión de exalumnos es su reverso, no un segundo resultado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Validación posible vía los sistemas declarados en 056 y 057."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un no matriculado, cuando solicita préstamo, se verifica el rechazo."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a jefe-005 (\"solo pida préstamos quien esté matriculado este semestre, o el docente con contrato vigente. Los exalumnos no\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-022": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único registro integral del daño (qué, quién lo tenía, estado, fotografía)."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Contenido del registro como regla de negocio; sin solución impuesta."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "\"atender\" quedó resuelto por la decisión Q-001 (solo registro y seguimiento, no flujo completo de órdenes); los campos están enumerados."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Datos del registro y actor presentes; el cierre de la atención lo define 020 (\"hasta que el técnico cierre el caso\")."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un único resultado: el registro de daño con su estado; \"qué se rompió, quién tenía el equipo... y una fotografía\" es contenido del mismo registro."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Registro con adjunto fotográfico es estándar."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un daño, se verifica el registro con \"qué se rompió\", \"quién tenía el equipo\", \"estado de atención\" y fotografía adjunta."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a laboratorista-018 (\"que se rompió y quién lo tenía\"), laboratorista-019 (fotografía del daño), organizacional-009 y correo-008."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado; enumeración cerrada, sin cláusulas abiertas."
+   }
+  },
+  "REQ-C-027": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único aviso anticipado del mantenimiento preventivo."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Regla con métrica y destinatario; sin cómo."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Destinatario (\"al técnico del laboratorio\") y anticipación (\"siete (7) días antes\") fijados por la decisión Q-001; \"No se notifica a los estudiantes\" cierra el alcance."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Cantidad con unidad (días), actor y disparador (fecha programada) presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: el aviso; la segunda frase es una exclusión, no otro resultado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Recordatorio por fecha es trivial."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dada una fecha de preventivo programada, 7 días antes se verifica el aviso al técnico y la ausencia de aviso a estudiantes."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a jefe-011 (\"hay que avisar cuando se acerca\"), enriquecido por la decisión Q-001, que fijó destinatario y anticipación."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-028": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único registro del mantenimiento realizado con ejecutor, costo y estado."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Campos como regla de negocio; exclusión de repuestos explícita."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "\"gestionar\" queda acotado por la cláusula \"registrando... quién lo ejecutó, cuánto costó y su estado\" y por la decisión Q-001 (solo registro y seguimiento)."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Datos con actor presente; el costo es campo a registrar, no umbral sin unidad."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: el registro del mantenimiento realizado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un mantenimiento, se verifica el registro con ejecutor, costo y estado."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a jefe-013 (\"Registramos quién lo hizo y cuánto costó\") y organizacional-010 (\"sin gestionar la compra de repuestos\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-030": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único reporte de historial por equipo."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Contenido del reporte como regla de negocio."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Campos (\"quién lo usó, cuándo y cómo fue devuelto\") únicas y cerradas."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Datos presentes; \"cada equipo\" acotado al inventario."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un reporte; los campos son contenido de un mismo resultado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable sobre los datos de 060."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un equipo, se verifica que el reporte lista usuario, fecha y forma de devolución."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a jefe-014 (\"el historial de cada equipo: quién lo usó, cuándo, cómo volvió\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-033": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único reporte de indicadores de gestión; 036 cubre solo la exportación, no estos indicadores."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Indicadores como reglas de negocio; los formatos de exportación los fija la fuente y la decisión Q-005."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Indicadores enumerados y cerrados; \"usan más\" y \"con más frecuencia\" se leen como rankings, única lectura operativa."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Cada indicador tiene su magnitud definida; sin umbrales implícitos."
+   },
+   "Singular": {
+    "score": 0,
+    "justificacion": "Declara dos resultados que se prueban por separado: \"generar un reporte con los siguientes indicadores\" y \"todo exportable a Excel y PDF\"; el sistema podría generar el reporte y fallar la exportación (esta además ya la cubre 036)."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable con los datos del conjunto (solicitudes, daños, uso)."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado el periodo, se verifica el reporte con los tres indicadores listados: carreras y materias de mayor uso, rechazos por falta de equipos y equipos dañados con más frecuencia."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a correo-005 (\"qué carreras y qué materias usan más los laboratorios; cuántas solicitudes se rechazaron... Todo exportable a Excel y PDF\") y jefe-016 (equipos que se dañan más)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado; enumeración cerrada, sin cláusulas abiertas."
+   }
+  },
+  "REQ-C-034": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única declaración del soporte a decisiones por laboratorio; respaldada por la decisión Q-004 (supuesto por defecto aceptado)."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Describe el qué (reportes del estado y del uso por laboratorio)."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "\"información confiable\" admite lecturas (exacta, completa, oportuna) sin criterio; dos lectores competentes no la aplicarían igual."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Actor, medio (\"mediante reportes del estado y del uso de los equipos por laboratorio\") y finalidad presentes; no hay cantidades sin unidad."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: proveer los reportes de apoyo a decisiones."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 0,
+    "justificacion": "Solo admite juicio subjetivo: \"confiable\" es un adjetivo de calidad sin umbral; no puede escribirse el criterio de prueba con lo que dice el texto."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a organizacional-018 (\"información confiable para decidir sobre mantenimiento y adquisiciones\") sin añadir alcance."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Sujeto, obligación (\"debe proveer\"), acción observable (\"mediante reportes...\"); sin cláusulas abiertas ni implementación."
+   }
+  },
+  "REQ-C-036": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única regla general de exportación aplicable a todos los reportes."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Formatos como regla de negocio fijada por la fuente (jefe-018) y la decisión Q-005."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "\"todos los reportes del sistema\" acotado por la decisión Q-005 (\"aplica a todos los reportes\"); una lectura."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Formatos (Excel, PDF) y alcance presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una capacidad (exportar) con dos formatos alternativos elegidos por el usuario, no resultados independientes simultáneos."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Exportación a Excel y PDF es estándar."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado cualquier reporte, se verifica la descarga en formato Excel y en formato PDF."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a jefe-018 (\"que todo se pueda sacar a Excel y a PDF\") y a la decisión Q-005."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado; \"todos\" está acotado por decisión explícita del usuario."
+   }
+  },
+  "REQ-C-041": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única regla de autenticación y determinación de identidad y rol."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "La restricción de cuenta institucional es regla de negocio fijada por correo-002; el mecanismo se difiere con respaldo (Q-002)."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "\"distinguiendo los roles de técnico de laboratorio y jefe de laboratorio\" admite dos lecturas: que solo existan esos dos roles, o que se distingan esos dos además de otros; el propio conjunto reconoce estudiante, docente y autoridad de facultad (019, 042, 062, 080) y correo-002 habla del inicio de sesión de los estudiantes."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Actor, condición (\"antes de permitirles acceder\") y datos (identidad, rol) presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: autenticación con determinación de identidad y rol; las cláusulas describen la misma capacidad."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Federación con cuenta institucional es práctica común (055)."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un usuario con cuenta institucional, se verifica el acceso según su rol y que no existen cuentas ni contraseñas locales creadas en el sistema."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a jefe-024 (identidad y rol antes de acceder), correo-002 (\"sin crear usuarios ni contraseñas nuevas\") y laboratorista-029 (roles)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado; oración larga pero con sujeto, obligación y acción observable."
+   }
+  },
+  "REQ-C-044": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único aviso al técnico cuando un docente reserva."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Qué, sin cómo; el canal no se impone, coherente con la decisión C-007."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Disparador y destinatario únicos; la decisión T-002 unificó \"laboratorista\" en \"técnico de laboratorio\" y el enunciado usa el término canónico."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Actor, evento y destinatario presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: la notificación."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dada una reserva de un docente, se verifica el aviso al técnico de laboratorio."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a chat-003 (\"que a mí me llegue el aviso cuando usted reserve\") y laboratorista-024 (\"que se me avise a mí cuando alguien reserve\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-045": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única regla de autorización previa de equipos restringidos."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Flujo de autorización como regla de negocio; el canal de aprobación no es regla fijada (ver Conforme)."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Categoría (\"restringido\"), autorizantes (\"jefe de laboratorio o del docente\") y disparador únicos; las decisiones Q-003 y C-003 cerraron la definición de restringido."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Condición, autorizantes y flujo presentes."
+   },
+   "Singular": {
+    "score": 0,
+    "justificacion": "Declara resultados separables: \"impedir el préstamo... sin la autorización previa\" y \"enviar al docente la solicitud... y permitirle aprobarla\"; el sistema podría bloquear el préstamo sin enviar la solicitud, y hay que probarlos por separado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Flujo de aprobación alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un préstamo de equipo restringido sin autorización, se verifica el bloqueo; dada la solicitud enviada al docente, se verifica la aprobación."
+   },
+   "Correcto": {
+    "score": 0,
+    "justificacion": "Contradice una decisión RESOLVED: el texto \"permitirle aprobarla desde la aplicación móvil\" choca con la decisión C-007 (\"Aplicación web adaptable al celular, no nativa\") y con su propio fragmento de origen chat-011 (\"usted apruebe desde el celular\"); la revisión UC-006 corrigió expresamente esa formulación. La capacidad de autorizar sí está respaldada (jefe-003: \"nadie se los lleva sin que yo o el profesor lo autoricen\")."
+   },
+   "Conforme": {
+    "score": 0,
+    "justificacion": "Impone un detalle de implementación (plataforma \"aplicación móvil\") que la decisión C-007 excluyó; falla la condición 4 del enunciado bien formado."
+   }
+  },
+  "REQ-C-046": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única regla de consulta de disponibilidad con la regla de mantenimiento."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Qué observable; sin cómo."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "La decisión UC-010 precisó los estados mostrados (disponible, prestado, en mantenimiento, fuera de circulación); una lectura."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Condición (\"equipos en mantenimiento\") y resultado (\"no disponibles para reserva\") presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: conocer la disponibilidad del equipo."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable sobre los estados del conjunto."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un equipo en mantenimiento, se verifica que figura no disponible para reserva."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a laboratorista-003 (\"a veces no sé si el equipo está o no está\") y chat-013 (\"los otros 2 están en mantenimiento\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-048": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único recordatorio previo al vencimiento de devolución."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Regla con métrica; sin cómo."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "\"24 horas (un día) antes de la fecha de vencimiento\" único; la decisión Q-001 cerró la duda 48 vs 24."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Cantidad con unidad, destinatario (\"a los estudiantes\") y disparador presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: el recordatorio."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un préstamo con vencimiento al día siguiente, se verifica el envío del recordatorio al estudiante."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a chat-004 (\"el recordatorio de devolución\") y laboratorista-023 (\"un día antes\"), con la anticipación fijada por la decisión Q-001 (\"24 horas antes\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-057": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única validación de docentes y técnicos vía Talento Humano."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Qué; cómo diferido."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Finalidad cerrada; la decisión T-002 convirtió \"laboratoristas\" en el término canónico \"técnicos de laboratorio\" y el enunciado lo usa."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Población validada presente; mecanismos diferidos por decisión Q-002."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Una integración."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Sistema TH institucional existente."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dada la validación de un docente o técnico, se verifica el contraste con el sistema de Talento Humano."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a notas-017 (\"TH → validar docentes y laboratoristas\") aplicada con la terminología decidida en T-002."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-058": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único registro de solicitudes rechazadas por falta de equipos, insumo del indicador de 033."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Qué observable; sin cómo."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "La decisión AREAS (punto 6) identificó la solicitud con la reserva de UC-010 y cerró su flujo (\"si no hay equipos disponibles, la solicitud se registra como rechazada\"); una lectura."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Estados registrados y condición de rechazo (\"falta de equipos disponibles\") presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: el registro de solicitudes con su desenlace."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dada una solicitud sin equipos disponibles, se verifica que queda registrada como rechazada."
+   },
+   "Correcto": {
+    "score": 0,
+    "justificacion": "Mantiene un alcance que el usuario excluyó: \"registrando su aprobación o rechazo\" contradice la decisión RESOLVED AREAS/UC-010 (\"no hay aprobación de reservas\"); su fuente correo-009 solo respalda el rechazo (\"cuántas solicitudes se rechazaron por falta de equipos disponibles\"), no la aprobación."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-060": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único registro del historial de uso; 030 solo lo reporta."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Campos del asiento como regla de negocio."
+   },
+   "No Ambiguo": {
+    "score": 0,
+    "justificacion": "Dos lecturas sobre la cobertura: \"el estudiante que lo recibió\" restringe el historial a estudiantes, mientras \"así como quién usó los equipos\" lo abre a cualquier usuario; con docentes prestatarios (019), el enunciado no cierra quién queda registrado."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Campos enumerados (equipo, estudiante, fechas, estado) con actor; la decisión Q-002 concretó el contenido del historial por defecto."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: el asiento de historial; la cláusula final (\"así como quién usó los equipos y cuándo\") repite contenido del mismo registro, no añade otro."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un préstamo cerrado, se verifica el asiento con equipo, usuario, fecha de préstamo, fecha de devolución y estado devuelto."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a memorando-004 (campos del historial), organizacional-004 y organizacional-008 (\"quién los usa y cuándo\"); la omisión de matices entre fuentes fusionadas no es defecto de Correcto."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado; enumeración cerrada."
+   }
+  },
+  "REQ-C-061": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único registro del préstamo con identidad del receptor y fecha/hora."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "El escaneo es medio fijado por las fuentes (laboratorista-011: \"Escanear el equipo, escanear al estudiante\"); no impone tecnología concreta."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Quién registra (\"el personal del laboratorio\"), a nombre de quién (\"el estudiante\") y con qué datos, únicos; la decisión Q-003 lo respalda."
+   },
+   "Completo": {
+    "score": 0,
+    "justificacion": "\"en pocos pasos\" es una cantidad sin valor: no se dice cuántos pasos ni qué cuenta como paso; el lector tendría que preguntarlo. Atribución: HEREDADO de la fuente, cuyo fragmento tampoco concretaba el dato (\"Escanear el equipo, escanear al estudiante y listo, en pocos pasos porque ahora pico y fila\")."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: el asiento del préstamo; el escaneo es una vía alternativa del mismo registro, no otro resultado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable con 066 y 067."
+   },
+   "Verificable": {
+    "score": 0,
+    "justificacion": "El atributo \"en pocos pasos\" no puede comprobarse objetivamente sin inventar el umbral; el resto del enunciado (identidad, fecha y hora) sí lo es, pero el conjunto no admite criterio completo. Atribución: HEREDADO (laboratorista-011 es igualmente vago)."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a memorando-002/005, laboratorista-006/007/011 y a la decisión Q-003 (el personal registra; préstamo a nombre del estudiante con cuenta institucional)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado; \"pocos pasos\" es vaguedad medida en Completo/Verificable, no un defecto de formación del enunciado."
+   }
+  },
+  "REQ-C-062": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único retiro personal del equipo reservado por el estudiante."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Qué observable; sin cómo."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Sujeto (\"cada estudiante\"), objeto (\"el equipo reservado\") y medio (\"su propia cuenta\") únicos; \"cuenta\" se resuelve en el conjunto como cuenta institucional (041, 055)."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Identificación definida por el conjunto (041)."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: el retiro identificado."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado un estudiante con reserva, se verifica que retira el equipo autenticado con su propia cuenta."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a chat-002 (\"que cada estudiante lo retire con su cuenta\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  },
+  "REQ-C-063": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Único registro de devolución con estado y verificación de completitud."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "Campos como regla de negocio; quién registra lo fija la decisión C-009 (\"Solo el personal del laboratorio\")."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Disparador (\"cuando el equipo es entregado\") y contenido (\"fecha, el estado o condición... y la verificación de que el equipo esté completo\") únicos."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Fecha, estado/condición, verificación de completitud y actor presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: el asiento de devolución; los campos son contenido de ese mismo registro."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dada una devolución dañada o incompleta, se verifica el registro con fecha, estado y resultado de la verificación de completitud."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a jefe-025 (fecha y estado), chat-007 (\"Yo les cierro el préstamo cuando traigan\"), memorando-003/006 (registrar la devolución, \"regresen dañados sin que quede constancia\"), laboratorista-008 (\"le arreviso que esté completo\") y a la decisión C-009 (solo el personal; verificar completitud y estado porque de eso dependen daños y bloqueo)."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado; enumeración cerrada."
+   }
+  },
+  "REQ-C-067": {
+   "Necesario": {
+    "score": 1,
+    "justificacion": "Única identificación del estudiante por lectura de código."
+   },
+   "Apropiado": {
+    "score": 1,
+    "justificacion": "El medio (cámara del celular) lo fija la fuente como regla operativa."
+   },
+   "No Ambiguo": {
+    "score": 1,
+    "justificacion": "Objeto (\"al estudiante\") y medio (\"lectura de un código con la cámara del celular\") únicos."
+   },
+   "Completo": {
+    "score": 1,
+    "justificacion": "Actor y medio presentes."
+   },
+   "Singular": {
+    "score": 1,
+    "justificacion": "Un resultado: la identificación."
+   },
+   "Factible": {
+    "score": 1,
+    "justificacion": "Alcanzable."
+   },
+   "Verificable": {
+    "score": 1,
+    "justificacion": "Dado el código del estudiante, se verifica que su lectura lo identifica."
+   },
+   "Correcto": {
+    "score": 1,
+    "justificacion": "Fiel a laboratorista-010 (\"Escanear el equipo, escanear al estudiante y listo\")."
+   },
+   "Conforme": {
+    "score": 1,
+    "justificacion": "Bien formado."
+   }
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+  "actividades": [
+    {
+      "actividad": "Preguntas de la elicitacion",
+      "intervenciones": 24,
+      "espera_s": 1862.329,
+      "via": {
+        "user_answer": 24
+      }
+    },
+    {
+      "actividad": "Conflictos entre fuentes",
+      "intervenciones": 13,
+      "espera_s": 1086.006,
+      "via": {
+        "user_answer": 13
+      }
+    },
+    {
+      "actividad": "Confirmacion de areas, con cambios al modelo",
+      "intervenciones": 1,
+      "espera_s": 1547.061,
+      "via": {
+        "user_answer": 1
+      }
+    },
+    {
+      "actividad": "Casos de uso, primera revision",
+      "intervenciones": 24,
+      "espera_s": 975.502,
+      "via": {
+        "batch_exception": 8,
+        "batch_default": 16
+      }
+    },
+    {
+      "actividad": "Casos de uso, segunda revision",
+      "intervenciones": 9,
+      "espera_s": 263.903,
+      "via": {
+        "batch_default": 9
+      }
+    },
+    {
+      "actividad": "Especificaciones, primera revision",
+      "intervenciones": 8,
+      "espera_s": 513.286,
+      "via": {
+        "batch_exception": 4,
+        "batch_default": 4
+      }
+    },
+    {
+      "actividad": "Especificaciones, segunda revision",
+      "intervenciones": 4,
+      "espera_s": 95.465,
+      "via": {
+        "batch_default": 4
+      }
+    },
+    {
+      "actividad": "Eleccion de la propuesta de servicios",
+      "intervenciones": 1,
+      "espera_s": 301.828,
+      "via": {
+        "user_answer": 1
+      }
+    },
+    {
+      "actividad": "Responsables de los datos",
+      "intervenciones": 1,
+      "espera_s": 480.625,
+      "via": {
+        "user_answer": 1
+      }
+    }
+  ],
+  "total_s": 7126.005,
+  "total_informado_s": 7126.005
+}
