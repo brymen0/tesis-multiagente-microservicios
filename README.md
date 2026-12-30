@@ -17,7 +17,7 @@ gestión de laboratorios de la DTIC de la Universidad de Cuenca.
 | `gestion-laboratorios-final/diagramas` | Diagramas de casos de uso y de arquitectura generados |
 | `evaluacion/diseno` | Requisitos, conflictos, casos de uso, servicios y contratos obtenidos |
 | `evaluacion/fuentes` | Dificultades introducidas en las fuentes y guion de la entrevista grabada |
-| `evaluacion/validacion-oe1` | Calidad de los requisitos: muestra, respuestas y análisis |
+| `evaluacion/validacion-oe1` | Calidad de los requisitos: valoraciones de los jueces, muestra, respuestas y análisis |
 | `evaluacion/validacion-oe2` | Completitud funcional: instrumento, respuestas y análisis |
 | `evaluacion/oe3` | Modularidad |
 | `evaluacion/oe4` | Costo, tiempo e intervención humana |
